@@ -44,6 +44,96 @@ export const CATEGORY_LABELS: Record<GalleryCategory, { en: string }> = {
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
+    "id": 102,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/spark-night-sky-telescope.jpg",
+    "description": "Night sky gazing through telescope under Project SPARK.",
+    "featured": true
+  },
+  {
+    "id": 103,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/spark-digital-coding.jpg",
+    "description": "Digital education and basics of coding session.",
+    "featured": true
+  },
+  {
+    "id": 104,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/spark-summer-camp-3d-glasses.jpg",
+    "description": "Summer camp 3D science DIY activity.",
+    "featured": true
+  },
+  {
+    "id": 105,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/spark-community-science-exhibition.jpg",
+    "description": "Community-level science and mathematics exhibition.",
+    "featured": true
+  },
+  {
+    "id": 106,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/spark-winter-camp-magnet.jpg",
+    "description": "Winter camp hands-on science experiment.",
+    "featured": true
+  },
+  {
+    "id": 107,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/gyanjyot-sports-day-inauguration.jpg",
+    "description": "Annual Sports Day inauguration under Project Gyanjyot.",
+    "featured": true
+  },
+  {
+    "id": 108,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/gyanjyot-sports-day-awards.jpg",
+    "description": "Annual Sports Day celebration under Project Gyanjyot.",
+    "featured": true
+  },
+  {
+    "id": 109,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/vidhyajyot-victor-childrens-day.jpg",
+    "description": "Children's Day creative mask activity at Anganwadi.",
+    "featured": true
+  },
+  {
+    "id": 110,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/vidhyajyot-sutrapada-safety-week.jpg",
+    "description": "Safety week awareness session at school.",
+    "featured": true
+  },
+  {
     "id": 87,
     "title": "Education Initiative",
     "category": "Education",

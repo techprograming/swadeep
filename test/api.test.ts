@@ -154,7 +154,7 @@ describe("Swadeep Shikshan Vikas Sanstha — Test Suite", () => {
       assert.strictEqual(validAddress.country, "India");
     });
 
-    test("Photo Gallery preserves the six exact original category names and all 101 images", () => {
+    test("Photo Gallery preserves the six exact original category names and all 110 images", () => {
       const visibleCategories = CATEGORIES.filter((c) => c !== "All").map(
         (c) => CATEGORY_LABELS[c].en
       );
@@ -166,7 +166,7 @@ describe("Swadeep Shikshan Vikas Sanstha — Test Suite", () => {
         "Disaster",
         "Media",
       ]);
-      assert.strictEqual(GALLERY_ITEMS.length, 101);
+      assert.strictEqual(GALLERY_ITEMS.length, 110);
       const missing = GALLERY_ITEMS.filter(
         (item) => !fs.existsSync(path.join(process.cwd(), "public", decodeURIComponent(item.image)))
       );

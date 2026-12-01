@@ -49,7 +49,7 @@ const NAV_ITEMS: NavItem[] = [
     href: "/gallery",
     labelEn: "Photo Gallery",
     
-    badgeEn: "101 Field Photos",
+    badgeEn: "110 Field Photos",
     
     icon: CameraIcon,
   },
