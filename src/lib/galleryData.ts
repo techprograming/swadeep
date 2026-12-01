@@ -44,6 +44,246 @@ export const CATEGORY_LABELS: Record<GalleryCategory, { en: string }> = {
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
+    "id": 146,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-spark-30.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 147,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-spark-31.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 148,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-spark-32.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 149,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-spark-33.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 150,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-gyanjyot-34.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 151,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-gyanjyot-35.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 152,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-gyanjyot-36.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 153,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-gyanjyot-37.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 154,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-udan-38.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 155,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-udan-39.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 156,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-balsarthi-40.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 157,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-balsarthi-41.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 158,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-balsarthi-42.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 159,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-balsarthi-43.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 160,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-victorvelan-44.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 161,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-victorvelan-45.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 162,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-mandvi-46.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 163,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-mandvi-47.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 164,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-sutrapada-48.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 165,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-sutrapada-49.jpg",
+    "description": "Swadeep 2025-26 field documentation.",
+    "featured": true
+  },
+  {
+    "id": 166,
+    "title": "Health Program",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-dental-health-7.jpg",
+    "description": "Dental Health Project 2025-26.",
+    "featured": true
+  },
+  {
+    "id": 167,
+    "title": "Health Program",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-dental-health-8.jpg",
+    "description": "Dental Health Project 2025-26.",
+    "featured": true
+  },
+  {
+    "id": 168,
+    "title": "Health Program",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-dental-health-9.jpg",
+    "description": "Dental Health Project 2025-26.",
+    "featured": true
+  },
+  {
+    "id": 169,
+    "title": "Health Program",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/2025-26-dental-health-10.jpg",
+    "description": "Dental Health Project 2025-26.",
+    "featured": true
+  },
+  {
     "id": 111,
     "title": "Education Initiative",
     "category": "Education",
