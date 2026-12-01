@@ -201,35 +201,23 @@ export default function Navbar() {
             className="container-wide section-padding flex items-center justify-between gap-1.5 sm:gap-4"
             aria-label="Main Navigation"
           >
-            {/* Logo & Professional Branding with Smooth Scale Animation */}
+            {/* Official Swadeep Logo */}
             <Link
               href="/"
-              className="group flex items-center space-x-1.5 xs:space-x-2.5 sm:space-x-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron rounded-2xl p-0.5 sm:p-1 transition-transform duration-200 hover:scale-[1.01] shrink-0"
+              className="group flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron rounded-xl p-0.5 transition-transform duration-200 hover:scale-[1.02] shrink-0"
               aria-label={`${SITE_CONFIG.name} Home`}
             >
-              <div
+              <Image
+                src="/images/swadeep-logo.png"
+                alt="Swadeep Shikshan Vikas Sanstha"
+                width={200}
+                height={72}
+                priority
                 className={cn(
-                  "relative rounded-xl overflow-hidden shadow-xs border border-forest/20 bg-white p-0.5 shrink-0 group-hover:shadow-md group-hover:border-forest/40 transition-all duration-300",
-                  isScrolled ? "w-8 h-8 sm:w-9 sm:h-9" : "w-8 h-8 sm:w-10 sm:h-10"
+                  "w-auto object-contain transition-all duration-300",
+                  isScrolled ? "h-8 sm:h-9" : "h-9 sm:h-11"
                 )}
-              >
-                <Image
-                  src="/images/favicon.png"
-                  alt="Swadeep Emblem"
-                  fill
-                  sizes="40px"
-                  className="object-contain"
-                  priority
-                />
-              </div>
-              <span
-                className={cn(
-                  "font-heading font-black tracking-tight text-forest-dark group-hover:text-forest transition-all duration-300 leading-none",
-                  isScrolled ? "text-base sm:text-xl" : "text-lg sm:text-2xl"
-                )}
-              >
-                <span className="text-[#F47B2A]">S</span>wadeep
-              </span>
+              />
             </Link>
 
             {/* Desktop Navigation Links with Solid Dropdown Menus */}
