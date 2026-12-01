@@ -44,6 +44,156 @@ export const CATEGORY_LABELS: Record<GalleryCategory, { en: string }> = {
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
+    "id": 87,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/spark-science-fair-bherai.jpg",
+    "description": "Block Level Science Fair under Project SPARK.",
+    "featured": true
+  },
+  {
+    "id": 88,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/spark-science-fair-devpara.jpg",
+    "description": "Block Level Science Fair student project presentation.",
+    "featured": true
+  },
+  {
+    "id": 89,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/spark-national-science-day-rampara.jpg",
+    "description": "National Science Day material distribution.",
+    "featured": true
+  },
+  {
+    "id": 90,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/spark-activity-learning-diwlo.jpg",
+    "description": "Activity-based learning session in school.",
+    "featured": true
+  },
+  {
+    "id": 91,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/spark-teachers-meeting.jpg",
+    "description": "Project SPARK teachers meeting.",
+    "featured": false
+  },
+  {
+    "id": 92,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/gyanjyot-icds-workshop.jpg",
+    "description": "Anganwadi worker workshop under Gyanjyot.",
+    "featured": true
+  },
+  {
+    "id": 93,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/gyanjyot-lrc-activity.jpg",
+    "description": "Learning Resource Centre classroom activity.",
+    "featured": true
+  },
+  {
+    "id": 94,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/balsarthi-anganwadi-activity.jpg",
+    "description": "Pre-primary Anganwadi learning activity.",
+    "featured": true
+  },
+  {
+    "id": 95,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/udan-classroom-visit.jpg",
+    "description": "Udan classroom learning session.",
+    "featured": true
+  },
+  {
+    "id": 96,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/vidhyajyot-mandvi-children.jpg",
+    "description": "Vidhyajyot Mandvi children activity.",
+    "featured": true
+  },
+  {
+    "id": 97,
+    "title": "Health Program",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/health-adolescent-awareness-1.jpg",
+    "description": "Adolescent health awareness camp.",
+    "featured": true
+  },
+  {
+    "id": 98,
+    "title": "Health Program",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/health-adolescent-awareness-2.jpg",
+    "description": "Adolescent health awareness session.",
+    "featured": true
+  },
+  {
+    "id": 99,
+    "title": "Livelihood Program",
+    "category": "Livelihood",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/livelihood-community-event.jpg",
+    "description": "Community cultural and livelihood event.",
+    "featured": true
+  },
+  {
+    "id": 100,
+    "title": "Livelihood Program",
+    "category": "Livelihood",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/livelihood-women-sewing-distribution.jpg",
+    "description": "Women livelihood sewing machine distribution.",
+    "featured": true
+  },
+  {
+    "id": 101,
+    "title": "Livelihood Program",
+    "category": "Livelihood",
+    "location": "Gujarat, India",
+    "date": "2025-26",
+    "image": "/img/best-2025-26/livelihood-fisheries-bicycle-kit.jpg",
+    "description": "Fisheries livelihood bicycle and insulated box support.",
+    "featured": true
+  },
+  {
     "id": 1,
     "title": "Education Initiative",
     
