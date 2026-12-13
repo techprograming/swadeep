@@ -1,16 +1,5 @@
 [
   {
-    "id": "part-1",
-    "name": "Coastal Gujarat Power Limited (Tata Power)",
-    "shortName": "CGPL (Tata Power)",
-    "category": "Corporate CSR Partner",
-    "role": "Integrated Fishermen Development Program 'Sagarbandhu'",
-    "description": "CGPL's partnership with SWADEEP is based on Specific Community Development Principles aligned with Social Sustainability Strategic intents to serve coastal fishing communities across Mundra and Jafrabad through co-creation, livelihood enhancement, and solar-powered coastal infrastructure.",
-    "url": "https://www.swadeep.org/wp-content/uploads/2021/12/Coastal-Gujarat-Power-Litd.-CGPL.jpg",
-    "localFile": "coastal-gujarat-power-cgpl.jpg",
-    "logo": "/images/partners/coastal-gujarat-power-cgpl.jpg"
-  },
-  {
     "id": "part-2",
     "name": "American India Foundation (AIF)",
     "shortName": "AIF",
@@ -20,17 +9,6 @@
     "url": "https://www.swadeep.org/wp-content/uploads/2021/12/American-India-Foundation-AIF.jpg",
     "localFile": "american-india-foundation-aif.jpg",
     "logo": "/images/partners/american-india-foundation-aif.jpg"
-  },
-  {
-    "id": "part-3",
-    "name": "APM Terminals - Gujarat Pipavav Port Ltd.",
-    "shortName": "APM Terminals Pipavav",
-    "category": "Corporate CSR Partner",
-    "role": "Youth Career Guidance, Skill Development & Coastal Community Support",
-    "description": "Collaborating with Swadeep to conduct youth employment counseling, vocational skills training, community infrastructure development, and education enhancement near Pipavav port area.",
-    "url": "https://www.swadeep.org/wp-content/uploads/2021/12/APM-Terminals-Gujarat-Pipavav-Port-Ltd..jpg",
-    "localFile": "apm-terminals-pipavav.jpg",
-    "logo": "/images/partners/apm-terminals-pipavav.jpg"
   },
   {
     "id": "part-4",
@@ -44,26 +22,26 @@
     "logo": "/images/partners/ghcl-foundation.jpg"
   },
   {
-    "id": "part-5",
-    "name": "Balmer Lawrie & Co. Ltd.",
-    "shortName": "Balmer Lawrie",
-    "category": "Public Sector Undertaking (Govt. of India)",
-    "role": "Rural Education Infrastructure, Drinking Water & Sanitation",
-    "description": "Supporting community drinking water installations, school sanitization, educational equipment, and basic rural infrastructure in aspirational and underserved blocks.",
-    "url": "https://www.swadeep.org/wp-content/uploads/2021/12/Balmer-Lawrie-Co-Ltd.jpg",
-    "localFile": "balmer-lawrie.jpg",
-    "logo": "/images/partners/balmer-lawrie.jpg"
+    "id": "part-1",
+    "name": "Coastal Gujarat Power Limited (Tata Power)",
+    "shortName": "CGPL (Tata Power)",
+    "category": "Corporate CSR Partner",
+    "role": "Integrated Fishermen Development Program 'Sagarbandhu'",
+    "description": "CGPL's partnership with SWADEEP is based on Specific Community Development Principles aligned with Social Sustainability Strategic intents to serve coastal fishing communities across Mundra and Jafrabad through co-creation, livelihood enhancement, and solar-powered coastal infrastructure.",
+    "url": "https://www.swadeep.org/wp-content/uploads/2021/12/Coastal-Gujarat-Power-Litd.-CGPL.jpg",
+    "localFile": "coastal-gujarat-power-cgpl.jpg",
+    "logo": "/images/partners/coastal-gujarat-power-cgpl.jpg"
   },
   {
-    "id": "part-6",
-    "name": "Oil and Natural Gas Corporation (ONGC)",
-    "shortName": "ONGC",
-    "category": "Maharatna PSU (Govt. of India)",
-    "role": "Disaster Response, Community Health & Rural Community Assets",
-    "description": "Mobilizing critical CSR funding for health screening camps, disaster preparedness, medical equipment, and community welfare interventions in coastal and rural Gujarat.",
-    "url": "https://www.swadeep.org/wp-content/uploads/2021/12/ONGC.jpg",
-    "localFile": "ongc.jpg",
-    "logo": "/images/partners/ongc.jpg"
+    "id": "part-3",
+    "name": "APM Terminals - Gujarat Pipavav Port Ltd.",
+    "shortName": "APM Terminals Pipavav",
+    "category": "Corporate CSR Partner",
+    "role": "Youth Career Guidance, Skill Development & Coastal Community Support",
+    "description": "Collaborating with Swadeep to conduct youth employment counseling, vocational skills training, community infrastructure development, and education enhancement near Pipavav port area.",
+    "url": "https://www.swadeep.org/wp-content/uploads/2021/12/APM-Terminals-Gujarat-Pipavav-Port-Ltd..jpg",
+    "localFile": "apm-terminals-pipavav.jpg",
+    "logo": "/images/partners/apm-terminals-pipavav.jpg"
   },
   {
     "id": "part-7",
@@ -77,6 +55,17 @@
     "logo": "/images/partners/pipavav-railway-prcl.jpg"
   },
   {
+    "id": "part-6",
+    "name": "Oil and Natural Gas Corporation (ONGC)",
+    "shortName": "ONGC",
+    "category": "Maharatna PSU (Govt. of India)",
+    "role": "Disaster Response, Community Health & Rural Community Assets",
+    "description": "Mobilizing critical CSR funding for health screening camps, disaster preparedness, medical equipment, and community welfare interventions in coastal and rural Gujarat.",
+    "url": "https://www.swadeep.org/wp-content/uploads/2021/12/ONGC.jpg",
+    "localFile": "ongc.jpg",
+    "logo": "/images/partners/ongc.jpg"
+  },
+  {
     "id": "part-8",
     "name": "Tata Chemicals Society for Rural Development (TCSRD)",
     "shortName": "TCSRD",
@@ -86,6 +75,17 @@
     "url": "https://www.swadeep.org/wp-content/uploads/2021/12/TCSRD.jpg",
     "localFile": "tcsrd-tata-chemicals.jpg",
     "logo": "/images/partners/tcsrd-tata-chemicals.jpg"
+  },
+  {
+    "id": "part-5",
+    "name": "Balmer Lawrie & Co. Ltd.",
+    "shortName": "Balmer Lawrie",
+    "category": "Public Sector Undertaking (Govt. of India)",
+    "role": "Rural Education Infrastructure, Drinking Water & Sanitation",
+    "description": "Supporting community drinking water installations, school sanitization, educational equipment, and basic rural infrastructure in aspirational and underserved blocks.",
+    "url": "https://www.swadeep.org/wp-content/uploads/2021/12/Balmer-Lawrie-Co-Ltd.jpg",
+    "localFile": "balmer-lawrie.jpg",
+    "logo": "/images/partners/balmer-lawrie.jpg"
   },
   {
     "id": "part-9",
@@ -108,28 +108,6 @@
     "url": "https://www.swadeep.org/wp-content/uploads/2021/12/WREL-TATA-Power.jpg",
     "localFile": "wrel-tata-power.jpg",
     "logo": "/images/partners/wrel-tata-power.jpg"
-  },
-  {
-    "id": "part-11",
-    "name": "Integrated Child Development Services (ICDS)",
-    "shortName": "ICDS (Govt. of Gujarat)",
-    "category": "State Government Department",
-    "role": "277+ Anganwadi Transformation, Toddler Nutrition & BaLA Learning Models",
-    "description": "Official collaboration with Women & Child Development Department across 277 ICDS centers in Bhavnagar district for early childhood education, preschool learning kits, and toddler nutritional monitoring.",
-    "url": "https://www.swadeep.org/wp-content/uploads/2022/04/ICDS-Logo.png",
-    "localFile": "icds-gujarat.png",
-    "logo": "/images/partners/icds-gujarat.png"
-  },
-  {
-    "id": "part-12",
-    "name": "Samagra Shiksha / Sarva Shiksha Abhiyan (SSA)",
-    "shortName": "Samagra Shiksha (SSA)",
-    "category": "Education Department (Govt. of Gujarat)",
-    "role": "Government Primary School Pedagogical Interventions & Drop-out Prevention",
-    "description": "State education department partner implementing remedial coaching, foundational literacy and numeracy (FLN), and child-friendly learning environments across 100+ rural schools.",
-    "url": "https://www.swadeep.org/wp-content/uploads/2022/04/ssa.png",
-    "localFile": "samagra-shiksha-ssa.png",
-    "logo": "/images/partners/samagra-shiksha-ssa.png"
   },
   {
     "id": "part-13",
@@ -185,5 +163,37 @@
     "url": "https://www.swadeep.org/wp-content/uploads/2026/01/coromandal-768x427-1.webp",
     "localFile": "coromandel-international.webp",
     "logo": "/images/partners/coromandel-international.webp"
+  },
+  {
+    "id": "part-18",
+    "name": "SEW-EURODRIVE",
+    "shortName": "SEW-EURODRIVE",
+    "category": "Corporate CSR Partner",
+    "role": "Education & Community Development Support",
+    "description": "Corporate CSR partner supporting Swadeep Shikshan Vikas Sanstha in grassroots education and community development initiatives across Gujarat.",
+    "localFile": "sew-eurodrive.png",
+    "logo": "/images/partners/sew-eurodrive.png"
+  },
+  {
+    "id": "part-11",
+    "name": "Integrated Child Development Services (ICDS)",
+    "shortName": "ICDS (Govt. of Gujarat)",
+    "category": "State Government Department",
+    "role": "277+ Anganwadi Transformation, Toddler Nutrition & BaLA Learning Models",
+    "description": "Official collaboration with Women & Child Development Department across 277 ICDS centers in Bhavnagar district for early childhood education, preschool learning kits, and toddler nutritional monitoring.",
+    "url": "https://www.swadeep.org/wp-content/uploads/2022/04/ICDS-Logo.png",
+    "localFile": "icds-gujarat.png",
+    "logo": "/images/partners/icds-gujarat.png"
+  },
+  {
+    "id": "part-12",
+    "name": "Samagra Shiksha / Sarva Shiksha Abhiyan (SSA)",
+    "shortName": "Samagra Shiksha (SSA)",
+    "category": "Education Department (Govt. of Gujarat)",
+    "role": "Government Primary School Pedagogical Interventions & Drop-out Prevention",
+    "description": "State education department partner implementing remedial coaching, foundational literacy and numeracy (FLN), and child-friendly learning environments across 100+ rural schools.",
+    "url": "https://www.swadeep.org/wp-content/uploads/2022/04/ssa.png",
+    "localFile": "samagra-shiksha-ssa.png",
+    "logo": "/images/partners/samagra-shiksha-ssa.png"
   }
 ]
