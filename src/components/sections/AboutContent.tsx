@@ -97,23 +97,23 @@ export default function AboutContent() {
 
             {/* Visual Media Card */}
             <div className="lg:col-span-5 relative">
-              <div className="relative h-96 sm:h-[450px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+              <div className="rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-forest-dark">
                 <Image
-                  src="/images/projects-hero.jpg"
+                  src="/images/swadeep-field-work.jpeg"
                   alt="Swadeep Field Work"
-                  fill
+                  width={1280}
+                  height={720}
                   sizes="(max-width: 768px) 100vw, 450px"
-                  className="object-cover"
+                  className="w-full h-auto block"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-forest-dark/80 via-transparent to-transparent" />
-                <div className="absolute bottom-6 left-6 right-6 text-white space-y-1">
-                  <span className="text-xs uppercase tracking-wider font-semibold text-saffron bg-forest-dark/90 px-3 py-1 rounded-full inline-block">
+                <div className="p-5 sm:p-6 bg-forest-dark text-white space-y-1">
+                  <span className="text-xs uppercase tracking-wider font-semibold text-saffron bg-white/10 px-3 py-1 rounded-full inline-block">
                     {"Grassroots Leadership"}
                   </span>
-                  <h3 className="font-heading font-bold text-xl">
+                  <h3 className="font-heading font-bold text-lg sm:text-xl pt-1">
                     {SITE_CONFIG.name}
                   </h3>
-                  <p className="text-sm text-cream/95">
+                  <p className="text-xs sm:text-sm text-cream/90">
                     {"Ahmedabad, Gujarat – Serving Communities Since 2005"}
                   </p>
                 </div>

@@ -44,6 +44,16 @@ export const CATEGORY_LABELS: Record<GalleryCategory, { en: string }> = {
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
+    "id": 170,
+    "title": "Swadeep Field Work & Leadership",
+    "category": "Media",
+    "location": "Ahmedabad, Gujarat",
+    "date": "Field Documentation",
+    "image": "/images/swadeep-field-work.jpeg",
+    "description": "Swadeep Shikshan Vikas Sanstha field work and community leadership.",
+    "featured": true
+  },
+  {
     "id": 146,
     "title": "Education Initiative",
     "category": "Education",

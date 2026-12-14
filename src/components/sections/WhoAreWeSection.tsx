@@ -67,24 +67,26 @@ export default function WhoAreWeSection() {
           </div>
 
           <div className="lg:col-span-5 relative">
-            <div className="group relative h-96 sm:h-[450px] rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-forest-900">
-              <Image
-                src="/images/projects-hero.jpg"
-                alt="Swadeep Field Work"
-                fill
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 600px"
-                className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
-                quality={95}
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/25 to-transparent pointer-events-none" />
-              <div className="absolute bottom-6 left-6 right-6 text-white space-y-1 z-10">
-                <span className="text-xs uppercase tracking-wider font-semibold text-saffron bg-forest-dark/90 px-3 py-1 rounded-full inline-block border border-white/10 shadow-xs">
+            <div className="group relative rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-forest-dark">
+              <div className="relative overflow-hidden">
+                <Image
+                  src="/images/swadeep-field-work.jpeg"
+                  alt="Swadeep Field Work"
+                  width={1280}
+                  height={720}
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 600px"
+                  className="w-full h-auto block transition-transform duration-700 ease-out group-hover:scale-105"
+                  quality={95}
+                />
+              </div>
+              <div className="p-5 sm:p-6 bg-forest-dark text-white space-y-1">
+                <span className="text-xs uppercase tracking-wider font-semibold text-saffron bg-white/10 px-3 py-1 rounded-full inline-block border border-white/10 shadow-xs">
                   {"Field Leadership"}
                 </span>
-                <h3 className="font-heading font-bold text-xl drop-shadow-sm">
+                <h3 className="font-heading font-bold text-lg sm:text-xl pt-1">
                   {SITE_CONFIG.name}
                 </h3>
-                <p className="text-sm text-cream/95 drop-shadow-sm">
+                <p className="text-xs sm:text-sm text-cream/90">
                   {"Ahmedabad, Gujarat – Serving Communities Since 2005"}
                 </p>
               </div>
