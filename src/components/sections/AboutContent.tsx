@@ -55,7 +55,7 @@ export default function AboutContent() {
           
 
           <p className="font-body text-cream/90 text-base sm:text-lg leading-relaxed max-w-3xl mx-auto pt-2">
-            {"Non-profit organization in Ahmedabad, Gujarat founded in 2005."}
+            {"Non-profit organization in Bhavnagar, Gujarat founded in 2005."}
           </p>
         </div>
       </section>
@@ -198,10 +198,10 @@ export default function AboutContent() {
                   {"FOUNDATION"}
                 </div>
                 <h3 className="font-heading font-extrabold text-xl text-forest-dark">
-                  {"Establishment in Ahmedabad, Gujarat"}
+                  {"Establishment in Bhavnagar, Gujarat"}
                 </h3>
                 <p className="font-body text-charcoal/80 text-sm sm:text-base leading-relaxed">
-                  {"Founded in Ahmedabad with the clear urge and smart strategies to empower vulnerable communities through education and social service."}
+                  {"Founded in Bhavnagar with the clear urge and smart strategies to empower vulnerable communities through education and social service."}
                 </p>
               </div>
             </div>

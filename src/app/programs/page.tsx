@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import { FOCUS_AREAS } from "@/lib/constants";
+import ImpactStats from "@/components/sections/ImpactStats";
+import Partners from "@/components/sections/Partners";
+import Testimonials from "@/components/sections/Testimonials";
 import AnimatedSection from "@/components/ui/AnimatedSection";
 import SectionHeading from "@/components/ui/SectionHeading";
 import {
@@ -28,7 +32,7 @@ export default function ProgramsPage() {
       {/* 1. Hero Banner */}
       <section
         aria-labelledby="programs-hero-heading"
-        className="relative py-20 lg:py-28 bg-gradient-to-br from-forest-dark via-forest to-forest-900 text-cream overflow-hidden"
+        className="relative pt-28 pb-16 sm:pt-32 sm:pb-20 lg:pt-36 lg:pb-24 bg-gradient-to-br from-forest-dark via-forest to-forest-900 text-cream overflow-hidden"
       >
         {/* Enhanced Background Image */}
         <div className="absolute inset-0 z-0 pointer-events-none opacity-25">
@@ -61,49 +65,78 @@ export default function ProgramsPage() {
           
 
           <p className="font-body text-cream/90 text-base sm:text-lg leading-relaxed max-w-3xl mx-auto pt-2">
-            At Swadeep, we concentrate our efforts on deprived communities by working on thematic areas of Development.
+            For society, it is always feels less no matter how much we do! Currently, our focus is concentrated on underprivileged communities in different areas of Gujarat, Dadra and Nagar Haveli on the thematic areas as described below in detail.
           </p>
         </div>
       </section>
 
-      {/* Quick Nav Anchor Bar */}
-      <nav
-        aria-label="Programs quick navigation"
-        className="sticky top-20 z-30 bg-white/95 backdrop-blur-md border-b border-forest/10 shadow-xs py-3"
-      >
-        <div className="container-wide flex items-center justify-center gap-2 sm:gap-4 overflow-x-auto no-scrollbar text-xs sm:text-sm font-bold">
-          <a
-            href="#education"
-            className="px-4 py-2 rounded-full bg-cream hover:bg-forest hover:text-white transition-colors whitespace-nowrap text-forest-dark"
-          >
-            Education
-          </a>
-          <a
-            href="#health"
-            className="px-4 py-2 rounded-full bg-cream hover:bg-forest hover:text-white transition-colors whitespace-nowrap text-forest-dark"
-          >
-            Health
-          </a>
-          <a
-            href="#livelihood"
-            className="px-4 py-2 rounded-full bg-cream hover:bg-forest hover:text-white transition-colors whitespace-nowrap text-forest-dark"
-          >
-            Livelihood
-          </a>
-          <a
-            href="#infrastructure"
-            className="px-4 py-2 rounded-full bg-cream hover:bg-forest hover:text-white transition-colors whitespace-nowrap text-forest-dark"
-          >
-            Rural Infrastructure
-          </a>
-          <a
-            href="#disaster"
-            className="px-4 py-2 rounded-full bg-cream hover:bg-forest hover:text-white transition-colors whitespace-nowrap text-forest-dark"
-          >
-            Disaster Management
-          </a>
+      {/* ============================================================ */}
+      {/* THEMATIC OVERVIEW CARDS (Matching swadeep.org/what-we-do/)   */}
+      {/* ============================================================ */}
+      <section className="section-padding py-14 lg:py-20 bg-white border-b border-forest/10" aria-labelledby="thematic-overview-heading">
+        <div className="container-wide max-w-6xl mx-auto space-y-10">
+          <div className="text-center max-w-2xl mx-auto space-y-2">
+            <span className="text-xs font-bold uppercase tracking-wider text-saffron bg-saffron-50 px-3.5 py-1.5 rounded-full border border-saffron-200">
+              THEMATIC INTERVENTIONS
+            </span>
+            <h2 id="thematic-overview-heading" className="font-heading text-2xl sm:text-3xl lg:text-4xl font-extrabold text-forest-dark">
+              Our Five Core Focus Areas
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {FOCUS_AREAS.map((area, idx) => (
+              <div
+                key={area.id}
+                className="group bg-cream/40 rounded-3xl overflow-hidden border border-forest/10 shadow-xs hover:shadow-lg hover:border-forest/25 transition-all duration-300 flex flex-col justify-between"
+              >
+                <div>
+                  <div className="relative h-52 w-full overflow-hidden bg-forest-900">
+                    <Image
+                      src={area.image}
+                      alt={area.title}
+                      fill
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 380px"
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent" />
+                    <span className="absolute bottom-3 left-4 text-[11px] font-bold uppercase tracking-wider text-white bg-[#F47B2A] px-3 py-1 rounded-full shadow-xs">
+                      0{idx + 1} • {area.stats}
+                    </span>
+                  </div>
+
+                  <div className="p-6 space-y-2.5">
+                    <h3 className="font-heading text-xl font-extrabold text-forest-dark group-hover:text-forest transition-colors">
+                      {area.title}
+                    </h3>
+                    <p className="font-body text-sm text-charcoal/80 leading-relaxed line-clamp-4">
+                      {area.description}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="px-6 pb-6 pt-2 flex items-center justify-between border-t border-forest/10">
+                  <Link
+                    href={`/programs/${area.id}`}
+                    className="inline-flex items-center text-xs sm:text-sm font-bold text-[#F47B2A] hover:text-[#E06A1B] transition-colors"
+                  >
+                    <span>Read More</span>
+                    <svg className="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                  </Link>
+                  <a
+                    href={`#${area.id}`}
+                    className="text-xs font-semibold text-forest hover:text-forest-dark underline underline-offset-4"
+                  >
+                    Program Details ↓
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
-      </nav>
+      </section>
 
       {/* ============================================================ */}
       {/* 1. EDUCATION */}
@@ -649,6 +682,15 @@ export default function ProgramsPage() {
           </div>
         </div>
       </section>
+
+      {/* Our Achievements (Matching swadeep.org/what-we-do/) */}
+      <ImpactStats />
+
+      {/* Our Partners (Matching swadeep.org/what-we-do/) */}
+      <Partners />
+
+      {/* What They Say About Us / Testimonials (Matching swadeep.org/what-we-do/) */}
+      <Testimonials />
 
       {/* CTA Bottom Banner */}
       <section className="py-16 bg-forest-dark text-cream text-center">

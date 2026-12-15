@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import GetInvolvedSubNav from "@/components/ui/GetInvolvedSubNav";
 import { CheckCircleIcon } from "@/components/ui/Icons";
@@ -270,25 +269,6 @@ export default function VolunteerContent() {
       {/* Main Content & Form Area */}
       <section className="py-12 sm:py-16">
         <div className="container-wide max-w-4xl mx-auto px-4 sm:px-6 space-y-10">
-
-          {/* Authentic Original Photograph Card */}
-          <div className="bg-white rounded-3xl overflow-hidden border border-forest/15 shadow-sm">
-            <div className="relative w-full h-64 sm:h-80">
-              <Image
-                src="/images/help-us-help-them.jpg"
-                alt="Help Us Help Them - Swadeep Shikshan Vikas Sanstha Volunteer Community"
-                fill
-                priority
-                className="object-cover"
-                sizes="(max-width: 768px) 100vw, 896px"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-6">
-                <span className="text-white text-sm font-semibold tracking-wide drop-shadow-md">
-                  Swadeep Shikshan Vikas Sanstha — Community Volunteering
-                </span>
-              </div>
-            </div>
-          </div>
 
           {/* Volunteer Form Card */}
           <div className="bg-white rounded-3xl p-6 sm:p-10 shadow-md border border-forest/15">

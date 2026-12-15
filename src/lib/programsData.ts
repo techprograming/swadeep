@@ -35,12 +35,12 @@ export interface ProgramDetail {
 export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
   education: {
     slug: "education",
-    title: "Education & Foundational Learning",
+    title: "Education",
     
     eyebrow: "Early Childhood to High School",
     
     summary:
-      "Education is one of the most powerful instruments for reducing poverty and inequality. Starting the efforts from pre-primary education (Anganwadis), Swadeep has extended through primary to higher secondary schools, ensuring children from vulnerable communities build strong foundational literacy and complete their schooling.",
+      "Education is one of the most powerful instruments for reducing poverty and inequality as it lays the foundation for sustained development. As sustainability is concerned, Swadeep believes in to build a strong base for a long lasting age of the building of knowledge and well-being. Starting the efforts from pre-primary education (Anganwadis), we have now reached to higher secondary schools with the vision to support children complete their schooling. Making the learning more joyful and more fruitful with developing different strategies according to the needs of the classrooms especially after the COVID-19 pandemic.",
     
     image: "/images/education.jpg",
     statsBanner: [
@@ -140,12 +140,12 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
 
   health: {
     slug: "health",
-    title: "Healthcare, Dental Care & Safety",
+    title: "Health",
     
     eyebrow: "Awareness • Prevention • Cure",
     
     summary:
-      "Awareness – Prevention – Cure – more Prevention is Swadeep's operational philosophy. We bring essential healthcare, dental hygiene camps, malnutrition screening, and health and safety workshops to underprivileged rural and coastal communities.",
+      "Once a wise man said, “Take care of your body, it is the only place you have to live.” The COVID-19 has also taught and proved that prevention is undoubtedly better than cure. Not only for protecting people from disease, Swadeep is also making efforts to make hygiene a routine in everyday life for vulnerable communities. We are also standing strong to provide basic health check-ups, cure and aids. Awareness- Prevention- Cure- more Prevention is our working method with the aim for better health of the people.",
     
     image: "/images/health.jpg",
     statsBanner: [
@@ -243,12 +243,12 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
 
   livelihood: {
     slug: "livelihood",
-    title: "Livelihood & Coastal Fishermen Development",
+    title: "Livelihood",
     
     eyebrow: "Sagarbandhu Project • Sustainable Incomes",
     
     summary:
-      "Swadeep empowers coastal fishermen communities in Mundra (Kutch) and Jafrabad (Amreli) through technical training, safety gear, fisheries information centres, and women Self-Help Groups (SHGs). In partnership with Coastal Gujarat Power Limited (Tata Power), project 'Sagarbandhu' fosters sustainable marine livelihoods.",
+      "Swadeep has been working on one of the key thematic interventions under the Livelihoods portfolio which is fisheries livelihood development. Swadeep is standing strong with the community to provide basic amenities of everyday life and to help them achieve a better livelihood. Not limited with just fishermen livelihood, Swadeep also carries other livelihood initiatives to help community anyway possible.",
     
     image: "/images/livelihood.jpg",
     statsBanner: [
@@ -360,12 +360,12 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
 
   infrastructure: {
     slug: "infrastructure",
-    title: "Rural Infrastructure & Community Transformation",
+    title: "Rural Infrastructure Development",
     
     eyebrow: "Schools • Anganwadis • Solar Energy",
     
     summary:
-      "A healthy, inspiring physical environment motivates learning and community progress. Swadeep enhances school grounds, transforms Anganwadis through Building as Learning Aid (BaLA) educational wall art, and installs solar street lights across rural villages.",
+      "A good infrastructure not only provides the comfort but also it visually makes a very positive effect in individual. Swadeep has worked in this area for the betterment of villages, schools, Anganwadis and hostels also. Because, everyone deserves a little comfort and massive happiness level!",
     
     image: "/images/infrastructure.jpg",
     statsBanner: [
@@ -470,12 +470,12 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
 
   disaster: {
     slug: "disaster",
-    title: "Disaster Preparedness, Relief & Rehabilitation",
+    title: "Disaster Management",
     
     eyebrow: "Rapid Emergency Response Since 2005",
     
     summary:
-      "Serving humankind physically, socially, emotionally, and economically during natural calamities. Swadeep's disaster management team has responded in the frontline during the Kutch earthquake, Kashmir earthquake, Nagapattinam Tsunami, Surat flood, COVID-19 pandemic, and Cyclone Tauktae.",
+      "When nature shows its destructive side in India and especially in Gujarat, Swadeep strongly count it as a duty to serve the humankind; who might have lost their everything in fraction of seconds or have suffered for the days. Swadeep believe to be at the site which has faced the calamity to serve the society socially, physically, mentally, emotionally and economically. Swadeep always takes this kind of situation at priority to share one’s sorrows and help all the lives in any possible way.",
     
     image: "/images/safety.jpg",
     statsBanner: [

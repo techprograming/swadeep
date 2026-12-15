@@ -214,7 +214,7 @@ export default function Hero() {
                       {"ESTABLISHED 2005"}
                     </span>
                     <span className="text-xs text-white/70 font-semibold">
-                      Ahmedabad, Gujarat
+                      Bhavnagar, Gujarat
                     </span>
                   </div>
                   <h2 className="text-base sm:text-lg font-bold font-heading text-white pt-1">

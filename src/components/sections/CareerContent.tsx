@@ -6,6 +6,30 @@ import { CheckCircleIcon, BriefcaseIcon, FileTextIcon, UploadIcon } from "@/comp
 
 const CURRENT_OPENINGS = [
   {
+    title: "Co-ordinator - ICDS",
+    location: "Position based in Gujarat. Contact us to know more.",
+  },
+  {
+    title: "Co-ordinator - Science Education",
+    location: "Position based in Gujarat. Contact us to know more.",
+  },
+  {
+    title: "Co-ordinator - Program",
+    location: "Position based in Gujarat. Contact us to know more.",
+  },
+  {
+    title: "Co-ordinator - Education",
+    location: "Position based in Gujarat. Contact us to know more.",
+  },
+  {
+    title: "Program Manager",
+    location: "Position based in Gujarat. Contact us to know more.",
+  },
+  {
+    title: "Documentation Officer",
+    location: "Position based in Gujarat. Contact us to know more.",
+  },
+  {
     title: "Co-ordinator- Education Project",
     location: "Position based in Gujarat. Contact us to know more.",
   },
@@ -13,30 +37,18 @@ const CURRENT_OPENINGS = [
     title: "Co-ordinator- Fisheries Project",
     location: "Position based in Gujarat. Contact us to know more.",
   },
-  {
-    title: "Co-ordinator",
-    location: "Position based in Gujarat. Contact us to know more.",
-  },
-  {
-    title: "Co-ordinator",
-    location: "Position based in Gujarat. Contact us to know more.",
-  },
-  {
-    title: "Teacher",
-    location: "Position based in Gujarat. Contact us to know more.",
-  },
-  {
-    title: "Teacher",
-    location: "Position based in Gujarat. Contact us to know more.",
-  },
 ];
 
 const POSITION_OPTIONS = [
   "Select Position",
+  "Co-ordinator - ICDS",
+  "Co-ordinator - Science Education",
+  "Co-ordinator - Program",
+  "Co-ordinator - Education",
+  "Program Manager",
+  "Documentation Officer",
   "Co-ordinator- Education Project",
   "Co-ordinator- Fisheries Project",
-  "Co-ordinator",
-  "Teacher",
 ];
 
 export default function CareerContent() {

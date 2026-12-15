@@ -109,14 +109,6 @@ export default function DonateContent() {
           >
             Donation
           </h1>
-
-          <p className="font-body text-cream/90 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed pt-2">
-            Swadeep is a non-profit organization and hence, any donation given to organization is liable for tax exemption.
-          </p>
-
-          <p className="font-body text-cream/80 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
-            You may either transfer donation directly to organization bank account or send cheque/draft in favour of Swadeep Shikshan Vikas Sanstha at 21, Abhinandan Park Society, Opp. Vastrapur Railway Station, Butbhavani Railway Crossing, Vejalpur – Ahmedabad -380051. Contact: kalyan Dangar 09428309408.
-          </p>
         </div>
       </section>
 

@@ -34,7 +34,6 @@ export default function Testimonials() {
           if (data.success && Array.isArray(data.reviews) && data.reviews.length > 0) {
             if (isMounted) {
               const loadedReviews: ReviewItem[] = data.reviews
-                .filter((r: any) => r.category !== "Swadeep Staff" && !String(r.category || "").toLowerCase().includes("staff"))
                 .map((r: any) => ({
                   id: r.id,
                   name: r.name,
@@ -115,7 +114,7 @@ export default function Testimonials() {
           </div>
 
           <h2 className="font-heading text-2xl sm:text-4xl lg:text-5xl font-extrabold text-forest-dark tracking-tight leading-tight">
-            {"Partner & Institutional Testimonials"}
+            {"What They Say About Us"}
           </h2>
 
           
@@ -160,7 +159,7 @@ export default function Testimonials() {
 
             <footer className="pt-6 border-t border-cream-dark flex items-center justify-between gap-4">
               <div className="flex items-center gap-3.5 sm:gap-4">
-                {currentTestimonial.image && (
+                {currentTestimonial.image ? (
                   <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden bg-forest/5 border-2 border-[#F47B2A]/40 shrink-0 relative shadow-sm">
                     <Image
                       src={currentTestimonial.image}
@@ -169,6 +168,10 @@ export default function Testimonials() {
                       className="object-cover"
                       sizes="56px"
                     />
+                  </div>
+                ) : (
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#174B38] text-white font-heading font-extrabold text-lg flex items-center justify-center border-2 border-[#F47B2A]/40 shrink-0 shadow-sm">
+                    {currentTestimonial.name.charAt(0).toUpperCase()}
                   </div>
                 )}
                 <div>

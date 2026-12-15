@@ -97,7 +97,618 @@ export default function ProgramDetailPage() {
 
       {/* 2. Main Content Grid */}
       <div className="container-wide section-padding max-w-6xl mx-auto py-12 sm:py-16 space-y-16">
-        {/* Section A: Community Need & Problem Addressed */}
+        {normalizedSlug === "education" ? (
+          <>
+            {/* 1. Pre-Primary Education: (Work With Anganwadi) */}
+            <section className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-forest/10 space-y-8">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div className="lg:col-span-7 space-y-4">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+                    STAGE 01 • PRE-PRIMARY
+                  </span>
+                  <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
+                    Pre-Primary Education: (Work With Anganwadi)
+                  </h2>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    While &lsquo;primary education provides the fundamentals of all formal learning&rsquo;, pre-primary learning may be called the foundation for both education and personal development. The information of formal pre-primary education in rural India is comparatively less, although the family and community function as a broader arena for holistic learning. Swadeep aims to strengthen pre-primary education system through Capacity Building of Stakeholders. The approach is to make pre-primary education more joyful for the ICDS Toddlers by introducing a multi-level learning support program. We have created a well-structured curriculum and provided resource materials which cover eight key aspects of Pre-primary education:
+                  </p>
+                </div>
+                <div className="lg:col-span-5">
+                  <div className="rounded-2xl overflow-hidden shadow-lg border border-forest/10 bg-cream">
+                    <Image
+                      src="/images/education/pre-primary-education.jpg"
+                      alt="Pre-Primary Education - Work With Anganwadi"
+                      width={800}
+                      height={533}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                {[
+                  "Approaches to Learning",
+                  "Social and Emotional Development",
+                  "Mathematics",
+                  "Creativity",
+                  "Science and Technology",
+                  "Social Studies",
+                  "Language, Literacy and Communication",
+                  "Physical Development & Health",
+                ].map((aspect) => (
+                  <div
+                    key={aspect}
+                    className="flex items-center space-x-2.5 p-3.5 rounded-xl bg-cream/70 border border-forest/10"
+                  >
+                    <CheckCircleIcon size={16} className="text-[#174B38] shrink-0" />
+                    <span className="text-xs sm:text-sm font-semibold text-[#0B3025]">
+                      {aspect}
+                    </span>
+                  </div>
+                ))}
+              </div>
+
+              <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed bg-forest-50/70 p-5 rounded-2xl border border-forest/10">
+                The strategy is to join hands with Anganwadi Workers/Helpers and Parents of ICDS Children as both plays an important role. Efforts are made to help the AWW and AWH with adequate pre-primary pedagogy and support with educational aids so they can carry out some well thought, well planned pre-primary educational activities with ease and according to the need of classroom.
+              </p>
+            </section>
+
+            {/* 2. Elementary Education */}
+            <section className="space-y-8">
+              <div className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-forest/10 space-y-4">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+                  STAGE 02 • ELEMENTARY EDUCATION
+                </span>
+                <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
+                  Elementary Education
+                </h2>
+                <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                  A study suggests that over 95% of Indian children in the age group 6 to 14 are enrolled in schools. Although these children have been in school for several years, many have not acquired the foundational skills like basic reading and arithmetic which are essential and very much crucial to be in the flow of academic main stream. The real challenge is to identify and enable those children to acquire foundational literacy and numeracy in a quick and sustainable way so that they get a real chance to complete the elementary stage in a meaningful way. An educational support program is launched by Swadeep in public primary schools to improve the academic level of students suffering from this problem as well as to increase and maintain the quality of education for main stream learners.
+                </p>
+              </div>
+
+              {/* Learning Resource Centers (LRC) & Digital Education */}
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-forest/10 flex flex-col">
+                  <div className="relative overflow-hidden bg-cream">
+                    <Image
+                      src="/images/education/learning-resource-center.jpg"
+                      alt="Learning Resource Centers (LRC)"
+                      width={800}
+                      height={533}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                  <div className="p-6 sm:p-8 space-y-3 flex-1">
+                    <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#0B3025]">
+                      Learning Resource Centers (LRC)
+                    </h3>
+                    <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                      A dedicated team of skilled teachers has been formed and made available at every identified school by Swadeep. The team addresses learning deficits of children by creating a learning intervention encompassing the diversified learning needs of primary grade children. The LRC focuses on basic education support, particularly in the areas of literacy and numeracy, with the help of activity based learning methods like; group project works, games, art &amp; craft, stories, rhymes, action songs and many more with the use of appropriate high quality teaching learning materials. The team also tries to check the learning levels of children after certain period of time to provide a better and personalized learning experience. This whole package aims to bring students at least to their age appropriate academic levels.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-forest/10 flex flex-col">
+                  <div className="relative overflow-hidden bg-cream">
+                    <Image
+                      src="/images/education/digital-literacy.jpg"
+                      alt="Digital Education"
+                      width={800}
+                      height={533}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                  <div className="p-6 sm:p-8 space-y-3 flex-1">
+                    <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#0B3025]">
+                      Digital Education
+                    </h3>
+                    <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                      The penetration of digital education into the hinterland and rural areas is evolving fast. The outreach of educational programs is improving day by day with the digitalization of education. Swadeep, to promote digital education in rural area provides the platform where students get the opportunity to learn digitally. Under various field based projects Swadeep established smart classes for govt. school children with necessary technical equipment and grade wise educational content in it. The teachers of these identified schools are trained to operate and use the smart class according to classroom needs. The scope is also open for students to learn individually by smart class.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            {/* 3. Beyond Elementary */}
+            <section className="space-y-8">
+              <div className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-forest/10 space-y-4">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+                  STAGE 03 • BEYOND ELEMENTARY
+                </span>
+                <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
+                  Beyond Elementary
+                </h2>
+                <div className="pt-2 space-y-2">
+                  <h3 className="font-heading text-xl font-bold text-[#174B38]">
+                    High School Support
+                  </h3>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    Secondary high school education serves as a link between the elementary and higher education. This phase is comparatively very much crucial and vulnerable as it needs to work with the adolescents, whom are very much trying to be aware of themself and to explore the world full of new things. At this stage of academics, Swadeep is trying to help them to get better learning and to better shape themselves for future opportunities. Swadeep is running some educational projects which provide teachers support, tutor classes, educational materials, career counseling and much more.
+                  </p>
+                </div>
+              </div>
+
+              {/* Adult Literacy & Open Schooling */}
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-forest/10 flex flex-col">
+                  <div className="relative overflow-hidden bg-cream">
+                    <Image
+                      src="/images/education/adult-literacy.jpg"
+                      alt="Adult Literacy"
+                      width={800}
+                      height={533}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                  <div className="p-6 sm:p-8 space-y-3 flex-1">
+                    <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#0B3025]">
+                      Adult Literacy
+                    </h3>
+                    <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                      Is basic formal education is only for the children? Not really! Some reports say that most women are unable to read or write in rural areas. Hence they are unable to read any signs, health warnings, general information, even basic number operations seems difficult to them. Some cases of exploitation are also in front of our opened eyes because of not being aware of the rights of an individual in the working area. Adult Literacy class aims to overcome this roadblock by providing quality literacy programs to the women in remote rural areas. Touching a milestone of teaching reading and writing of 5th-grade level, women are empowered with the knowledge like habit of saving money, importance of girls&rsquo; education, finding &amp; keeping sustainable employment.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-forest/10 flex flex-col">
+                  <div className="relative overflow-hidden bg-cream">
+                    <Image
+                      src="/images/education/open-schooling.jpg"
+                      alt="Open Schooling"
+                      width={800}
+                      height={533}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                  <div className="p-6 sm:p-8 space-y-3 flex-1">
+                    <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#0B3025]">
+                      Open Schooling
+                    </h3>
+                    <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                      Open schooling aims towards to provide an opportunity to children who are unable to attend conventional schools access for any reason. It provides the same education as those who do attend traditional schools. Swadeep observed that the school dropout ratio was very high in a particular concentrated under privileged area in Gujarat and tried to transform the mindset of community by motivating the youth to complete their studies from institutions which promotes Open Schooling such as &lsquo;Baba sahib Ambedkar Open University&rsquo;, &lsquo;National Institute of Open Schooling&rsquo; etc. Swadeep identified the potential youth from village and helped them with admission as well as preparation of exams. Swadeep continued this effort which turned surprisingly positive as the results came out. The youth is now achieving more traditional academic levels and motivating others to do so.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-forest-50/80 border border-forest/15 rounded-3xl p-6 sm:p-8 text-center">
+                <p className="font-body text-forest-dark font-medium text-sm sm:text-base max-w-4xl mx-auto leading-relaxed">
+                  We would love to expand our scope of work with other states to share our expertise in for school level computer literacy, Science-Mathematics on wheel, Self-defense training for women and of course, in the field of training and capacity building.
+                </p>
+              </div>
+            </section>
+          </>
+        ) : normalizedSlug === "health" ? (
+          <>
+            {/* 1. Project 'Arogya' */}
+            <section className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-forest/10 space-y-6">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div className="lg:col-span-7 space-y-4">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+                    COMMUNITY HEALTH • PROJECT AROGYA
+                  </span>
+                  <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
+                    Project &lsquo;Arogya&rsquo;:
+                  </h2>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    Under the project Arogya, Swadeep started special initiatives to promote good health among the village community by conducting BCC (Behaviour base Community Change) Programs, Activities that promote Health Awareness, Health Camps and Strengthening of ICDS centres of project area. During the project period, we organised total 10 health camps, covered 5 ICDS centers and engaged the community of 5 villages in different BCC Programs.
+                  </p>
+                  <p className="font-body text-forest-dark font-semibold text-sm sm:text-base">
+                    The project implemented in 3 villages which are Dhama, Fatepura and Khirsara from Surendranagar and Kutch districts.
+                  </p>
+                </div>
+                <div className="lg:col-span-5">
+                  <div className="rounded-2xl overflow-hidden shadow-lg border border-forest/10 bg-cream">
+                    <Image
+                      src="/images/programs/health-arogya.jpg"
+                      alt="Project Arogya - Swadeep Health Camp"
+                      width={800}
+                      height={533}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <ul className="space-y-3 bg-forest-50/70 p-6 rounded-2xl border border-forest/10">
+                <li className="flex items-start space-x-3 text-sm sm:text-base text-charcoal/85">
+                  <CheckCircleIcon size={18} className="text-[#174B38] shrink-0 mt-1" />
+                  <span>The community change programs covered almost 9626 peoples from 5 villages of Project area by conducting specially planned activities with community.</span>
+                </li>
+                <li className="flex items-start space-x-3 text-sm sm:text-base text-charcoal/85">
+                  <CheckCircleIcon size={18} className="text-[#174B38] shrink-0 mt-1" />
+                  <span>10 different types of Health Camps were organised during the project period which benefited almost 1895 people from these villages with free check-ups and medicines.</span>
+                </li>
+                <li className="flex items-start space-x-3 text-sm sm:text-base text-charcoal/85">
+                  <CheckCircleIcon size={18} className="text-[#174B38] shrink-0 mt-1" />
+                  <span>The efforts were made towards Strengthening of ICDS with the help of conducting various programs and activities. The material was also provided at ICDS to better achieve the health goals for the children which benefited total 5 ICDS, 80 Children and 8 ICDS workers and helpers.</span>
+                </li>
+              </ul>
+            </section>
+
+            {/* 2. Dental Hygiene */}
+            <section className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-forest/10 space-y-8">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div className="lg:col-span-5">
+                  <div className="rounded-2xl overflow-hidden shadow-lg border border-forest/10 bg-cream">
+                    <Image
+                      src="/images/programs/dental-hygiene.jpg"
+                      alt="Dental Hygiene Awareness Program"
+                      width={800}
+                      height={533}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                </div>
+                <div className="lg:col-span-7 space-y-4">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+                    ORAL HEALTH • MOBILE DENTAL VAN
+                  </span>
+                  <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
+                    Dental Hygiene:
+                  </h2>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    Swadeep has envisaged the Dental Hygiene Awareness Program for an affordable, accessible and equitable oral health care delivery in a well-coordinated manner for bringing about &lsquo;optimal oral health&rsquo; for rural community. The program is running in Rajula, Amreli district and Mahuva, Bhavnagar. The Dental Hygiene Awareness Program promotes oral health activities designed to encourage good oral health practices and increase awareness of the importance of oral health and preventive care. The Dental Hygiene Awareness Program collaborates with oral health resources available for local health departments, schools, Anganwadis, community and others concerned with oral health awareness activities.
+                  </p>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    A well-equipped and specially designed mobile van is also developed to conduct the dental check-up camps especially in the hinterland to help people get the easy access of the service.
+                  </p>
+                </div>
+              </div>
+
+              <div className="space-y-4 pt-2 border-t border-forest/10">
+                <p className="font-body text-charcoal/90 font-semibold text-sm sm:text-base">
+                  We are trying our best to sensitize the community on health and hygiene. Currently we are deeply into different activities in identified rural areas of Gujarat, Dadra &amp; Nagar Haveli as well.
+                </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                  {[
+                    "Dispose of solid and liquid waste",
+                    "Promotion of use of toilets",
+                    "Proper hand wash technique",
+                    "Cleanliness of surrounding",
+                    "Safe drinking water",
+                    "Health check-up camps",
+                    "Medical assistance",
+                    "Personal hygiene kit for students",
+                    "Cleanliness drives in schools and villages",
+                    "Promotion of better health practices",
+                    "Information and guidance of Govt. health care schemes",
+                    "Distribution of masks and sanitizers",
+                    "Dental hygiene",
+                    "Workshop for better mental health",
+                  ].map((item) => (
+                    <div
+                      key={item}
+                      className="flex items-center space-x-2.5 p-3 rounded-xl bg-cream/70 border border-forest/10"
+                    >
+                      <CheckCircleIcon size={16} className="text-[#174B38] shrink-0" />
+                      <span className="text-xs sm:text-sm font-medium text-[#0B3025]">{item}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div className="bg-forest-50/80 border border-forest/15 rounded-2xl p-5 text-center">
+                <p className="font-body text-forest-dark font-medium text-sm sm:text-base">
+                  We consider the Health as one of our core competency and looking forward to join hands with Corporates, Non-corporates and NGOs to work collaborate in Gujarat as well as other states.
+                </p>
+              </div>
+            </section>
+          </>
+        ) : normalizedSlug === "livelihood" ? (
+          <>
+            {/* Overview & Gujarat Coastline */}
+            <section className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-forest/10 space-y-6">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div className="lg:col-span-7 space-y-4">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+                    COASTAL &amp; FISHERIES LIVELIHOOD
+                  </span>
+                  <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
+                    Fisheries Livelihood Development
+                  </h2>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    The fishery sector has witnessed serious crises during the last decade owing to its limitations to adjust to the changing environment. It is caught in a net of interrelated problems like lack of finance, lack of storage facilities, lack of awareness of market information, uncertain quality of fish, low level of education among fishermen, lack of availability of other and alternative profitable occupations, inadequate income, relatively high level of expenditure, extremes of climate and many more.
+                  </p>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    Gujarat is India&rsquo;s largest marine fish producer, mostly due to its 1640 km long coastline supports four lakh population of fishermen and women. Three fishing communities are predominant in Gujarat. They are Kharvas, Kolis and Macchiyaras. Swadeep has been working since year 2013 for the upliftment of fishermen community in Mundra, Kutch and later at Jafrabad Taluka in Amreli. The objective of fisheries livelihood project is to ensure holistic development of livelihood option for fishermen.
+                  </p>
+                </div>
+                <div className="lg:col-span-5">
+                  <div className="rounded-2xl overflow-hidden shadow-lg border border-forest/10 bg-cream">
+                    <Image
+                      src="/images/programs/livelihood-main.jpg"
+                      alt="Livelihood - Coastal Fishermen Development"
+                      width={800}
+                      height={533}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            {/* Fisheries Information Center & Training / Capacity Building */}
+            <section className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-forest/10 flex flex-col">
+                <div className="bg-cream">
+                  <Image
+                    src="/images/programs/fisheries-info-center.jpg"
+                    alt="Fisheries Information Center at Tragadi Port"
+                    width={800}
+                    height={533}
+                    className="w-full h-auto block"
+                  />
+                </div>
+                <div className="p-6 sm:p-8 space-y-4 flex-1">
+                  <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#0B3025]">
+                    Fisheries Information Center:
+                  </h3>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    Swadeep has provided a one stop solution at just some foot steps away from their residences to get the proper scientific information about the fishing, types of fishes, the method of drying for better quality, product branding, market linkages and better price of the product. It has now also become a great resource for meeting and training accommodation at Tragadi port.
+                  </p>
+                  <div className="pt-2 border-t border-forest/10 space-y-2">
+                    <h4 className="font-heading text-lg font-bold text-[#174B38]">
+                      Providing aids and fishing equipment:
+                    </h4>
+                    <p className="font-body text-charcoal/85 text-sm leading-relaxed">
+                      Swadeep identified the problems of fishermen community at Tragadi port and tried to better equip the fishermen with Ice box, solar dryer, solar boat light, tarpaulin, toilet facility, Individual first aid box, boat first aid box, instruments for packaging, gloves, and many more.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-forest/10 flex flex-col">
+                <div className="bg-cream">
+                  <Image
+                    src="/images/programs/fishermen-training.jpg"
+                    alt="Training and Capacity Building of Fishermen and Women"
+                    width={800}
+                    height={533}
+                    className="w-full h-auto block"
+                  />
+                </div>
+                <div className="p-6 sm:p-8 space-y-4 flex-1">
+                  <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#0B3025]">
+                    Training and Capacity Building of Fishermen/Women:
+                  </h3>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    To strengthen the women of fishermen community at Tragadi port, 3 SHGs (Self Help Group) has been formed and the women are trained enough to develop quality products, packaging and marketing at their own. The trainings are conducted regularly for the topics like fish drying, formation of micro enterprise, saving of money, coastal security and awareness of education for parents.
+                  </p>
+                  <div className="pt-2 border-t border-forest/10 space-y-2">
+                    <h4 className="font-heading text-lg font-bold text-[#174B38]">
+                      Government Scheme and collaborations:
+                    </h4>
+                    <p className="font-body text-charcoal/85 text-sm leading-relaxed">
+                      The govt. is providing so many schemes for fishermen community at Tragadi port to help them in different areas. Swadeep is providing the connections between these two ends by spreading awareness of the related schemes, helping them in official paper works and being with them in any difficulty anyway in the procedure. Swadeep organizes the camps at Tragadi port to help them get the documents like Fishing license, Boat license, PAN card, Aadhar card, E-Shram card and Kissan credit card.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            {/* Sagar Shala & COVID-19 Livelihood Support */}
+            <section className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-forest/10 space-y-8">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div className="lg:col-span-5">
+                  <div className="rounded-2xl overflow-hidden shadow-lg border border-forest/10 bg-cream">
+                    <Image
+                      src="/images/programs/sagar-shala.jpg"
+                      alt="Sagar Shala at Tragadi Port"
+                      width={800}
+                      height={533}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                </div>
+                <div className="lg:col-span-7 space-y-6">
+                  <div className="space-y-2">
+                    <h3 className="font-heading text-2xl font-extrabold text-[#0B3025]">
+                      Sagar Shala:
+                    </h3>
+                    <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                      Sagarshala is functioning in coordination with Sarva Shiksha Abhiyan for the children of the families of fishermen living on Tragadi port. In which children are taught by teachers for STP class from government education department. Children&rsquo;s educational materials and in-school infrastructure supports are provided by CGPL with the implementation support of Swadeep. Total 120 students are registered in Sagarshala.
+                    </p>
+                  </div>
+                  <div className="pt-4 border-t border-forest/10 space-y-2">
+                    <h3 className="font-heading text-xl font-bold text-[#174B38]">
+                      Helping the community affected by COVID-19:
+                    </h3>
+                    <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                      Swadeep understands the importance of single earning resource which holds the full financial responsibility to feed a full family. During COVID-19 pandemic, small businesses are hit badly. Swadeep is standing strong by them to help them grow. We have provided livelihood resources to 10 people associated with the occupation of vegetable sellers, fruit sellers and cutlery vendors. The number might look small at this moment but for the families of these people, these resources have brought a new hope with a little touch of joy to be financially stabilized again. The ration kits were also distributed to the needy ones at the time of lockdown.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </>
+        ) : normalizedSlug === "infrastructure" ? (
+          <>
+            {/* 1. School Infrastructure */}
+            <section className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-forest/10 space-y-6">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div className="lg:col-span-7 space-y-4">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+                    INFRASTRUCTURE • SCHOOLS &amp; HOSTELS
+                  </span>
+                  <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
+                    School infrastructure:
+                  </h2>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    The appearance of school is one of the major things that attract children towards school. Who would not love a school at first sight which looks like it is made by keeping only children at focus? Swadeep is having a vast experience of transforming the appearance of building and developing a child-friendly playground. We lay a special emphasis on providing playground equipment (indoor and outdoor), school library and beautification of school grounds including painting work, plantation of trees and much more. The project is currently implemented in 29 schools of Rajula taluka in Amreli district of Gujarat.
+                  </p>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    Swadeep has also raised a helping hand for intellectual and implementation support for the development of some user specific infrastructure and educational facilities for Bhavnagar Railway School.
+                  </p>
+                  <p className="font-body text-forest-dark font-semibold text-sm sm:text-base bg-forest-50/70 p-4 rounded-xl border border-forest/10">
+                    The Bedding facility was provided for the Rampara School hostel with capacity of 100 children.
+                  </p>
+                </div>
+                <div className="lg:col-span-5">
+                  <div className="rounded-2xl overflow-hidden shadow-lg border border-forest/10 bg-cream">
+                    <Image
+                      src="/images/programs/infrastructure-1.jpg"
+                      alt="School Infrastructure and Playground Development"
+                      width={800}
+                      height={533}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            {/* 2. Beautification of Anganwadi & Solar Street Lights */}
+            <section className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-forest/10 space-y-6">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div className="lg:col-span-5">
+                  <div className="rounded-2xl overflow-hidden shadow-lg border border-forest/10 bg-cream">
+                    <Image
+                      src="/images/programs/infrastructure-2.jpg"
+                      alt="Beautification of Anganwadi and Solar Street Lights"
+                      width={800}
+                      height={533}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                </div>
+                <div className="lg:col-span-7 space-y-6">
+                  <div className="space-y-3">
+                    <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
+                      Beautification of Anganwadi:
+                    </h2>
+                    <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                      Painting the walls of Anganwadi center with educational content which is not just visually beautiful but it also helps children grab the basic academic level of their age. Till the date, we have well-provided a beauty touch to Anganwadi centers with the drawings of basic learning topics like vegetables, flowers, fruits, vehicles, animals, colors, shapes, numbers, alphabets, etc. The experience of seeing the favorite cartoon character on the wall of their learning place makes children more comfortable in the building.
+                    </p>
+                  </div>
+
+                  <div className="pt-4 border-t border-forest/10 space-y-3">
+                    <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
+                      Installation of Solar Street Lights:
+                    </h2>
+                    <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                      Swadeep does not stop working only for the educational buildings. We also provide the solutions for infrastructure development for community with always keeping environment at the first priority. Under a project, the successful Installation of solar street lights is completed in the interior villages of Rajula taluka.
+                    </p>
+                    <p className="font-body text-forest-dark font-medium text-sm sm:text-base">
+                      We also hold the expertise and would surely love to work for the development of roads, Panchayats and installation of solar lights to better serve the community.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </>
+        ) : normalizedSlug === "disaster" ? (
+          <>
+            {/* 1. Disaster Experience & Images */}
+            <section className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-forest/10 space-y-8">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div className="lg:col-span-6 space-y-4">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+                    DISASTER RESPONSE TRACK RECORD
+                  </span>
+                  <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
+                    Field Experience Across Major Calamities
+                  </h2>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    Director and Senior team members of Swadeep are having great experience of work in following disasters:
+                  </p>
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    {[
+                      "Kutch earthquake - 2001",
+                      "Kashmir earthquake - 2005",
+                      "Nagapattanam Tsunami - 2004",
+                      "Surat & Navsari flood - 2006",
+                      "Koshi flood, Bihar - 2008",
+                      "COVID-19 Pandemic - 2020",
+                      "Tauktae cyclone – 2021",
+                    ].map((d) => (
+                      <li
+                        key={d}
+                        className="flex items-center space-x-2.5 p-3 rounded-xl bg-cream/70 border border-forest/10 text-sm font-semibold text-[#0B3025]"
+                      >
+                        <CheckCircleIcon size={16} className="text-[#F47B2A] shrink-0" />
+                        <span>{d}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div className="rounded-2xl overflow-hidden shadow-lg border border-forest/10 bg-cream">
+                    <Image
+                      src="/images/programs/disaster-1.jpg"
+                      alt="Swadeep Disaster Management Relief Work"
+                      width={600}
+                      height={450}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                  <div className="rounded-2xl overflow-hidden shadow-lg border border-forest/10 bg-cream">
+                    <Image
+                      src="/images/programs/disaster-2.jpg"
+                      alt="Swadeep Community Relief Distribution"
+                      width={600}
+                      height={450}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed bg-forest-50/70 p-5 rounded-2xl border border-forest/10">
+                Apart from this, Swadeep has been actively working in the underserviced areas during latest calamities Gujarat and U/T Dadra Nagar Haveli has faced in last some years. These activities were performed with the support of some social groups and individuals. The major highlights of work are as below:
+              </p>
+
+              {/* COVID-19 & Tauktae Cyclone Highlights */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="p-6 rounded-2xl bg-cream/60 border border-forest/10 space-y-3">
+                  <h3 className="font-heading text-xl font-bold text-[#0B3025]">
+                    COVID-19
+                  </h3>
+                  <ul className="space-y-2 text-sm text-charcoal/85">
+                    <li className="flex items-start space-x-2.5">
+                      <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
+                      <span>32,000 masks distributed in 5 district of Gujarat and U/T Dadra Nagar Haveli</span>
+                    </li>
+                    <li className="flex items-start space-x-2.5">
+                      <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
+                      <span>6000 educational kits were distributed by collaboration with Sesame Workshop India during COVID-19 lockdown</span>
+                    </li>
+                    <li className="flex items-start space-x-2.5">
+                      <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
+                      <span>COVID-19 Awareness work and ration kit distributions in rural areas of Gujarat.</span>
+                    </li>
+                    <li className="flex items-start space-x-2.5">
+                      <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
+                      <span>Workshops for better mental health for community.</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div className="p-6 rounded-2xl bg-cream/60 border border-forest/10 space-y-3">
+                  <h3 className="font-heading text-xl font-bold text-[#0B3025]">
+                    Tauktae Cyclone:
+                  </h3>
+                  <ul className="space-y-2 text-sm text-charcoal/85">
+                    <li className="flex items-start space-x-2.5">
+                      <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
+                      <span>3,000 ration kits were distributed in the majorly affected areas of Rajula taluka of Amreli District.</span>
+                    </li>
+                    <li className="flex items-start space-x-2.5">
+                      <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
+                      <span>500 solar lights, 150 tarpaulin and 50 full-fledged kitchen kits were provided to the needy ones.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+          </>
+        ) : (
+          <>
+            {/* Section A: Community Need & Problem Addressed */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           <div className="lg:col-span-7 space-y-5">
             <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
@@ -209,6 +820,8 @@ export default function ProgramDetailPage() {
             </div>
           </div>
         </section>
+          </>
+        )}
 
         {/* Section D: Verified Outcomes */}
         <section className="space-y-6">
@@ -306,53 +919,6 @@ export default function ProgramDetailPage() {
             </div>
           </section>
         )}
-
-        {/* Section F: Inter-Program Navigation Bar */}
-        <section aria-label="Explore other programs" className="pt-8 border-t border-forest/15 space-y-4">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-              {"EXPLORE ALL 5 PROGRAMS"}
-            </span>
-            <Link
-              href="/programs"
-              className="text-xs font-bold text-forest hover:text-[#F47B2A] transition-colors"
-            >
-              {"View All Five Programs Overview →"}
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
-            {[
-              { slug: "education", title: "Education",  },
-              { slug: "health", title: "Health",  },
-              { slug: "livelihood", title: "Livelihood",  },
-              { slug: "infrastructure", title: "Rural Infrastructure",  },
-              { slug: "disaster", title: "Disaster Management",  },
-            ].map((p) => {
-              const isCurrent = p.slug === normalizedSlug;
-              return (
-                <Link
-                  key={p.slug}
-                  href={`/programs/${p.slug}`}
-                  className={`p-3.5 rounded-2xl text-center border transition-all duration-200 block ${
-                    isCurrent
-                      ? "bg-[#0B3025] text-white border-[#0B3025] shadow-md font-bold"
-                      : "bg-white text-forest-dark border-forest/15 hover:border-forest hover:bg-forest-50/50 font-semibold"
-                  }`}
-                >
-                  <span className="block text-xs font-bold leading-tight">
-                    {p.title}
-                  </span>
-                  {isCurrent && (
-                    <span className="text-[10px] text-[#F47B2A] block mt-0.5 font-bold">
-                      {"Current"}
-                    </span>
-                  )}
-                </Link>
-              );
-            })}
-          </div>
-        </section>
 
         {/* Section G: Action & Collaboration Banner */}
         <section className="rounded-3xl bg-gradient-to-r from-[#0B3025] to-[#174B38] text-white p-8 sm:p-12 text-center space-y-6 shadow-xl">
