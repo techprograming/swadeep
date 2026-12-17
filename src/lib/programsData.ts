@@ -46,8 +46,8 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
     statsBanner: [
       { label: "Children Benefited", value: "60,000+",  },
       { label: "Villages Covered", value: "200+",  },
-      { label: "ICDS Centres Supported", value: "300",  },
-      { label: "Schools Reached", value: "130",  },
+      { label: "ICDS Centres Supported", value: "300+",  },
+      { label: "Schools Reached", value: "130+",  },
     ],
     communityNeed: {
       title: "The Grassroots Challenge",
@@ -122,14 +122,14 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
       {
         metric: "ICDS Centres Strengthened",
         
-        value: "300",
+        value: "300+",
         details: "Equipped with educational wall art (BaLA) and worker training.",
         
       },
       {
         metric: "Schools Covered",
         
-        value: "130",
+        value: "130+",
         details: "100 primary schools and 30 secondary schools supported.",
         
       },
@@ -149,10 +149,10 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
     
     image: "/images/health.jpg",
     statsBanner: [
-      { label: "Dental Health Beneficiaries", value: "13,000",  },
-      { label: "Health & Safety Participants", value: "14,000",  },
-      { label: "General Health Camps", value: "2,000",  },
-      { label: "Villages Reached", value: "100",  },
+      { label: "Dental Health Beneficiaries", value: "13,000+",  },
+      { label: "Health & Safety Participants", value: "14,000+",  },
+      { label: "General Health Camps", value: "2,000+",  },
+      { label: "Villages Reached", value: "100+",  },
     ],
     communityNeed: {
       title: "Healthcare Realities in Underserved Areas",
@@ -218,21 +218,21 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
       {
         metric: "Dental Patients Examined",
         
-        value: "13,000",
+        value: "13,000+",
         details: "Screened and provided preventative oral hygiene kits.",
         
       },
       {
         metric: "Health & Safety Participants",
         
-        value: "14,000",
+        value: "14,000+",
         details: "Workshops covering occupational safety, hygiene, and wellness.",
         
       },
       {
         metric: "General Medical Camps Conducted",
         
-        value: "2,000",
+        value: "2,000+",
         details: "Organized across 100 rural villages in Gujarat.",
         
       },
@@ -252,10 +252,10 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
     
     image: "/images/livelihood.jpg",
     statsBanner: [
-      { label: "Fishermen Supported", value: "500",  },
-      { label: "Coastal Villages", value: "10",  },
-      { label: "Women in Self-Help Groups", value: "100",  },
-      { label: "Youth Trained", value: "200",  },
+      { label: "Fishermen Supported", value: "500+",  },
+      { label: "Coastal Villages", value: "10+",  },
+      { label: "Women in Self-Help Groups", value: "100+",  },
+      { label: "Youth Trained", value: "200+",  },
     ],
     communityNeed: {
       title: "Challenges in Traditional Marine Fisheries",
@@ -328,28 +328,28 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
       {
         metric: "Fishermen Households Supported",
         
-        value: "500",
+        value: "500+",
         details: "Direct equipment, safety, and capacity enhancement.",
         
       },
       {
         metric: "Coastal Villages Covered",
         
-        value: "10",
+        value: "10+",
         details: "Active interventions across Kutch and Amreli coast.",
         
       },
       {
         metric: "Women In Self-Help Groups",
         
-        value: "100",
+        value: "100+",
         details: "Organized across 3 sustainable SHGs with micro-credit.",
         
       },
       {
         metric: "Children Enrolled in Sagar Shala",
         
-        value: "130",
+        value: "130+",
         details: "Continued learning during seasonal coastal migration.",
         
       },
@@ -369,10 +369,10 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
     
     image: "/images/infrastructure.jpg",
     statsBanner: [
-      { label: "Solar Street Lights Installed", value: "1,050",  },
-      { label: "Villages Transformed", value: "40",  },
-      { label: "School Grounds Developed", value: "30",  },
-      { label: "ICDS Beautifications", value: "100",  },
+      { label: "Solar Street Lights Installed", value: "1,050+",  },
+      { label: "Villages Transformed", value: "40+",  },
+      { label: "School Grounds Developed", value: "30+",  },
+      { label: "ICDS Beautifications", value: "100+",  },
     ],
     communityNeed: {
       title: "Infrastructure Gaps in Rural Gujarat",
@@ -438,28 +438,28 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
       {
         metric: "Solar Street Lights Installed",
         
-        value: "1,050",
+        value: "1,050+",
         details: "Clean solar illumination installed across 40 villages.",
         
       },
       {
         metric: "Villages Transformed",
         
-        value: "40",
+        value: "40+",
         details: "Benefiting thousands of rural citizens every night.",
         
       },
       {
         metric: "School Grounds Developed",
         
-        value: "30",
+        value: "30+",
         details: "Safe, levelled playgrounds encouraging rural athletics.",
         
       },
       {
         metric: "Children Benefited from BaLA",
         
-        value: "7,000",
+        value: "7,000+",
         details: "Enrolled in 100 newly beautified Anganwadis.",
         
       },
@@ -479,9 +479,9 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
     
     image: "/images/safety.jpg",
     statsBanner: [
-      { label: "COVID-19 Protective Masks", value: "1,00,000",  },
-      { label: "Cyclone Tauktae Villages", value: "27",  },
-      { label: "Emergency Ration Kits", value: "1,000",  },
+      { label: "COVID-19 Protective Masks", value: "1,00,000+",  },
+      { label: "Cyclone Tauktae Villages", value: "27+",  },
+      { label: "Emergency Ration Kits", value: "1,000+",  },
       { label: "Livelihood Restorations", value: "20+",  },
     ],
     communityNeed: {
@@ -548,21 +548,21 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
       {
         metric: "Villages Supported in Cyclone Tauktae",
         
-        value: "27",
+        value: "27+",
         details: "Immediate rescue, debris clearing, and emergency provisions.",
         
       },
       {
         metric: "Households Provided Emergency Rations",
         
-        value: "1,000",
+        value: "1,000+",
         details: "Wholesome food grains and cooking supplies distributed.",
         
       },
       {
         metric: "Masks Distributed During COVID-19",
         
-        value: "1,00,000",
+        value: "1,00,000+",
         details: "Produced by village women SHGs and distributed free.",
         
       },

@@ -120,7 +120,7 @@ export default function Partners() {
           <div className="space-y-3 max-w-2xl">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-saffron-50 text-saffron border border-saffron-200 text-xs font-bold uppercase tracking-wider shadow-xs">
               <HandshakeIcon size={16} />
-              <span>SWADEEP SHIKSHAN VIKAS SANSTHA</span>
+              <span>OUR COLLABORATORS</span>
             </div>
 
             <h2

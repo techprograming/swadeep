@@ -2,7 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
-import { SITE_CONFIG, ACHIEVEMENTS, TESTIMONIALS } from "@/lib/constants";
+import { SITE_CONFIG, ACHIEVEMENTS } from "@/lib/constants";
 import SectionHeading from "@/components/ui/SectionHeading";
 import OurTrustees from "@/components/sections/OurTrustees";
 import Partners from "@/components/sections/Partners";
@@ -12,10 +12,6 @@ import { useLanguage } from "@/context/LanguageContext";
 export default function AboutContent() {
 
   const { isGujarati, t } = useLanguage();
-
-  const fundingPartnersTestimonials = TESTIMONIALS.filter(
-    (item) => item.category === "Funding Partners"
-  );
 
   return (
     <main id="main-content" className="flex-1 bg-cream">
@@ -68,7 +64,7 @@ export default function AboutContent() {
             {/* Story Text */}
             <div className="lg:col-span-7 space-y-6">
               <span className="text-xs font-bold uppercase tracking-wider text-saffron bg-saffron-50 px-3.5 py-1.5 rounded-full border border-saffron-200">
-                {"SWADEEP SHIKSHAN VIKAS SANSTHA"}
+                {"ABOUT US"}
               </span>
 
               <h2 className="font-heading text-3xl sm:text-4xl font-extrabold text-forest-dark tracking-tight">
@@ -439,45 +435,6 @@ export default function AboutContent() {
 
       {/* 6. Our Partners */}
       <Partners />
-
-      {/* 7. What They Say About Us */}
-      <section className="section-padding py-20 lg:py-24 bg-cream" aria-label="What They Say About Us">
-        <div className="container-wide max-w-5xl mx-auto space-y-14">
-          <SectionHeading
-            badge={"SWADEEP SHIKSHAN VIKAS SANSTHA"}
-            
-            title={"What They Say About Us"}
-            subtitle={
-              "Words of trust and collaboration from our esteemed partners and dedicated staff members."
-            }
-            align="center"
-          />
-
-          {/* Funding Partners Quotes */}
-          <div className="space-y-6">
-            <h3 className="font-heading text-2xl font-bold text-forest-dark border-l-4 border-saffron pl-4">
-              {"Funding Partners"}
-            </h3>
-            <div className="space-y-6">
-              {fundingPartnersTestimonials.map((tItem, idx) => (
-                <div key={idx} className="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-forest/10 space-y-4">
-                  <p className="font-body text-charcoal/85 text-base sm:text-lg italic leading-relaxed">
-                    &ldquo;{tItem.quote}&rdquo;
-                  </p>
-                  <div className="pt-2 border-t border-cream-dark flex items-center justify-between">
-                    <div>
-                      <div className="font-heading font-bold text-lg text-forest-dark">{tItem.name}</div>
-                      <div className="text-sm text-charcoal/70">{tItem.role}</div>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-
-        </div>
-      </section>
     </main>
   );
 }

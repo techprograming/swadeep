@@ -221,9 +221,6 @@ export default function Hero() {
                   <h2 className="text-base sm:text-lg font-bold font-heading text-white pt-1">
                     Grassroots Development Impact
                   </h2>
-                  <p className="text-xs text-white/80">
-                    {t("heroDesc")}
-                  </p>
                 </div>
 
                 {/* 3 Compact Program Cards linking to corresponding pages */}

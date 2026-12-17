@@ -19,7 +19,7 @@ export default function WhoAreWeSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 space-y-6">
             <span className="text-xs font-bold uppercase tracking-wider text-saffron bg-saffron-50 px-3.5 py-1.5 rounded-full border border-saffron-200">
-              {SITE_CONFIG.name}
+              {"ABOUT SWADEEP"}
             </span>
 
             <h2

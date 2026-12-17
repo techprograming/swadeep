@@ -174,7 +174,7 @@ export default function Testimonials() {
         {/* Section Header */}
         <div className="text-center mb-10 sm:mb-14 space-y-3">
           <div className="inline-flex items-center space-x-2 bg-saffron-100 text-saffron-dark px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
-            <span>SWADEEP SHIKSHAN VIKAS SANSTHA</span>
+            <span>COMMUNITY &amp; PARTNER VOICES</span>
           </div>
 
           <h2 className="font-heading text-2xl sm:text-4xl lg:text-5xl font-extrabold text-forest-dark tracking-tight leading-tight">

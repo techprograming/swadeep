@@ -2,9 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { FOCUS_AREAS } from "@/lib/constants";
-import ImpactStats from "@/components/sections/ImpactStats";
-import Partners from "@/components/sections/Partners";
-import Testimonials from "@/components/sections/Testimonials";
 
 export const metadata: Metadata = {
   title: "What We Do | Swadeep Shikshan Vikas Sanstha",
@@ -26,13 +23,13 @@ export default function ProgramsPage() {
         {/* Enhanced Background Image */}
         <div className="absolute inset-0 z-0 pointer-events-none opacity-45">
           <Image
-            src="/images/education.jpg"
+            src="/images/projects-hero.jpg"
             alt=""
             fill
             priority
             quality={100}
             sizes="100vw"
-            className="object-cover filter contrast-[1.06] saturate-[1.15]"
+            className="object-cover object-center filter contrast-[1.06] saturate-[1.15]"
           />
         </div>
         <div
@@ -72,11 +69,11 @@ export default function ProgramsPage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="flex flex-wrap justify-center gap-6">
             {FOCUS_AREAS.map((area, idx) => (
               <div
                 key={area.id}
-                className="group bg-cream/40 rounded-3xl overflow-hidden border border-forest/10 shadow-xs hover:shadow-lg hover:border-forest/25 transition-all duration-300 flex flex-col justify-between"
+                className="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] group bg-cream/40 rounded-3xl overflow-hidden border border-forest/10 shadow-xs hover:shadow-lg hover:border-forest/25 transition-all duration-300 flex flex-col justify-between"
               >
                 <div>
                   <div className="relative h-52 w-full overflow-hidden bg-forest-900">
@@ -119,15 +116,6 @@ export default function ProgramsPage() {
           </div>
         </div>
       </section>
-
-      {/* Our Achievements (Matching swadeep.org/what-we-do/) */}
-      <ImpactStats />
-
-      {/* Our Partners (Matching swadeep.org/what-we-do/) */}
-      <Partners />
-
-      {/* What They Say About Us / Testimonials (Matching swadeep.org/what-we-do/) */}
-      <Testimonials />
 
       {/* CTA Bottom Banner */}
       <section className="py-16 bg-forest-dark text-cream text-center">

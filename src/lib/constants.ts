@@ -221,7 +221,7 @@ export const FOCUS_AREAS = [
       "Awareness- Prevention- Cure- more Prevention is our working method with the aim for better health of the people. Making efforts to make hygiene a routine in everyday life for vulnerable communities, alongside basic health check-ups, dental hygiene camps, and medical assistance.",
     icon: "health",
     image: "/images/health.jpg",
-    stats: "100 Villages • 13,000 Dental Health",
+    stats: "100+ Villages • 13,000+ Dental Health",
     highlights: [
       "100 Villages Covered",
       "13,000 Dental Health Beneficiaries",
@@ -237,7 +237,7 @@ export const FOCUS_AREAS = [
       "Fisheries livelihood development for coastal communities in Mundra (Kutch) and Jafrabad (Amreli). Providing fisheries information center at Tragadi port, fishing equipment, 3 women Self Help Groups (SHGs), government scheme linkages, and Sagar Shala for children.",
     icon: "livelihood",
     image: "/images/livelihood.jpg",
-    stats: "10 Villages • 500 Fishermen",
+    stats: "10+ Villages • 500+ Fishermen",
     highlights: [
       "10 Coastal Villages",
       "500 Fishermen Supported",
@@ -253,7 +253,7 @@ export const FOCUS_AREAS = [
       "A good infrastructure not only provides comfort but visually makes a positive effect on individuals. School infrastructure across 29 schools of Rajula taluka, beautification of Anganwadis with educational wall art, and solar street light installations.",
     icon: "infrastructure",
     image: "/images/infrastructure.jpg",
-    stats: "40 Villages • 1050 Solar Lights",
+    stats: "40+ Villages • 1050+ Solar Lights",
     highlights: [
       "40 Villages Transformed",
       "30 School Grounds Developed",
@@ -269,7 +269,7 @@ export const FOCUS_AREAS = [
       "Serving humankind socially, physically, mentally, emotionally and economically during natural calamities. Proven field work in Kutch earthquake, Kashmir earthquake, Nagapattinam Tsunami, Surat flood, COVID-19 pandemic, and Cyclone Tauktae.",
     icon: "safety",
     image: "/images/safety.jpg",
-    stats: "27 Villages • 1,00,000 Masks",
+    stats: "27+ Villages • 1,00,000+ Masks",
     highlights: [
       "27 Villages in Cyclone Tauktae",
       "1,000 Households Supported with Tauktae Relief",
@@ -284,55 +284,55 @@ export const ACHIEVEMENTS = {
     title: "Education",
     
     items: [
-      { label: "Villages",  count: "200" },
-      { label: "ICDS",  count: "300" },
-      { label: "Secondary Schools",  count: "30" },
-      { label: "Children",  count: "60,000" },
-      { label: "Primary Schools",  count: "100" },
+      { label: "Villages",  count: "200+" },
+      { label: "ICDS",  count: "300+" },
+      { label: "Secondary Schools",  count: "30+" },
+      { label: "Children",  count: "60,000+" },
+      { label: "Primary Schools",  count: "100+" },
     ],
   },
   health: {
     title: "Health",
     
     items: [
-      { label: "Villages",  count: "100" },
-      { label: "Dental Health",  count: "13,000" },
-      { label: "Health & Safety",  count: "14,000" },
-      { label: "General Health Camps",  count: "2,000" },
-      { label: "Individuals",  count: "6,600" },
+      { label: "Villages",  count: "100+" },
+      { label: "Dental Health",  count: "13,000+" },
+      { label: "Health & Safety",  count: "14,000+" },
+      { label: "General Health Camps",  count: "2,000+" },
+      { label: "Individuals",  count: "6,600+" },
     ],
   },
   livelihood: {
     title: "Livelihood",
     
     items: [
-      { label: "Villages",  count: "10" },
-      { label: "Fishermen",  count: "500" },
-      { label: "Women",  count: "100" },
-      { label: "Youth",  count: "200" },
-      { label: "Children",  count: "130" },
+      { label: "Villages",  count: "10+" },
+      { label: "Fishermen",  count: "500+" },
+      { label: "Women",  count: "100+" },
+      { label: "Youth",  count: "200+" },
+      { label: "Children",  count: "130+" },
     ],
   },
   infrastructure: {
     title: "Rural Infrastructure Development",
     
     items: [
-      { label: "Villages",  count: "40" },
-      { label: "School Ground Development",  count: "30" },
-      { label: "Solar Lights",  count: "1,050" },
-      { label: "ICDS Beautification",  count: "100" },
-      { label: "Children",  count: "7,000" },
+      { label: "Villages",  count: "40+" },
+      { label: "School Ground Development",  count: "30+" },
+      { label: "Solar Lights",  count: "1,050+" },
+      { label: "ICDS Beautification",  count: "100+" },
+      { label: "Children",  count: "7,000+" },
     ],
   },
   disaster: {
     title: "Disaster Management",
     
     items: [
-      { label: "Villages",  count: "27" },
-      { label: "Households (Tauktae)",  count: "1,000" },
-      { label: "Mask Distribution",  count: "1,00,000" },
-      { label: "Ration Kits",  count: "1,000" },
-      { label: "Households (Livelihood Support)",  count: "20" },
+      { label: "Villages",  count: "27+" },
+      { label: "Households (Tauktae)",  count: "1,000+" },
+      { label: "Mask Distribution",  count: "1,00,000+" },
+      { label: "Ration Kits",  count: "1,000+" },
+      { label: "Households (Livelihood Support)",  count: "20+" },
     ],
   },
 } as const;

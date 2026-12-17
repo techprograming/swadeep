@@ -47,7 +47,7 @@ export default function ImpactStats() {
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto space-y-2 sm:space-y-3">
           <div className="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-md px-3 py-1 sm:px-4 sm:py-1 rounded-full text-[10px] sm:text-xs font-bold tracking-wider uppercase text-saffron-light border border-white/15">
-            <span>SWADEEP SHIKSHAN VIKAS SANSTHA</span>
+            <span>VERIFIED IMPACT</span>
           </div>
 
           <h2
@@ -60,57 +60,6 @@ export default function ImpactStats() {
           <p className="text-xs sm:text-base md:text-lg text-cream/80 max-w-xl mx-auto leading-relaxed">
             {"Verifiable grassroots impact across education, community health, coastal livelihoods, infrastructure, and relief."}
           </p>
-        </div>
-
-        {/* 4 Verified High-Level Headline Impact Metrics */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 max-w-5xl mx-auto pt-2">
-          <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 sm:p-6 text-center border border-white/15">
-            <div className="font-heading font-black text-3xl sm:text-4xl lg:text-5xl text-saffron tracking-tight">
-              60,000+
-            </div>
-            <div className="font-body text-xs sm:text-sm font-semibold text-white mt-1">
-              {"Children Reached"}
-            </div>
-            <div className="text-[11px] text-cream/70 mt-0.5">
-              {"Across 200+ Villages"}
-            </div>
-          </div>
-
-          <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 sm:p-6 text-center border border-white/15">
-            <div className="font-heading font-black text-3xl sm:text-4xl lg:text-5xl text-saffron tracking-tight">
-              200+
-            </div>
-            <div className="font-body text-xs sm:text-sm font-semibold text-white mt-1">
-              {"Villages Covered"}
-            </div>
-            <div className="text-[11px] text-cream/70 mt-0.5">
-              {"Gujarat Rural Footprint"}
-            </div>
-          </div>
-
-          <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 sm:p-6 text-center border border-white/15">
-            <div className="font-heading font-black text-3xl sm:text-4xl lg:text-5xl text-saffron tracking-tight">
-              500+
-            </div>
-            <div className="font-body text-xs sm:text-sm font-semibold text-white mt-1">
-              {"Fishermen Supported"}
-            </div>
-            <div className="text-[11px] text-cream/70 mt-0.5">
-              {"Across 10 Coastal Villages"}
-            </div>
-          </div>
-
-          <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 sm:p-6 text-center border border-white/15">
-            <div className="font-heading font-black text-3xl sm:text-4xl lg:text-5xl text-saffron tracking-tight">
-              20+
-            </div>
-            <div className="font-body text-xs sm:text-sm font-semibold text-white mt-1">
-              {"Years of Grassroots Work"}
-            </div>
-            <div className="text-[11px] text-cream/70 mt-0.5">
-              {"Serving Since 2005"}
-            </div>
-          </div>
         </div>
 
         {/* Tab Buttons — Smooth touch scroll on mobile, flex-wrap centered on desktop */}
