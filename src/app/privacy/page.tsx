@@ -125,9 +125,18 @@ export default function PrivacyPolicyPage() {
               </h3>
               <p className="text-sm">
                 <strong>Swadeep Shikshan Vikas Sanstha</strong><br />
-                Operating Headquarters: {OFFICE_LOCATIONS.operating.fullAddress}<br />
+                Operating Headquarters:{" "}
+                <a
+                  href={OFFICE_LOCATIONS.operating.mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-forest underline font-bold hover:text-saffron transition-colors"
+                >
+                  {OFFICE_LOCATIONS.operating.fullAddress}
+                </a>
+                <br />
                 Attention: Kalyan Dangar<br />
-                Telephone: <a href="tel:+919428309408" className="text-forest underline font-bold">+91-942-830-9408</a><br />
+                Telephone: <a href="tel:+917990256687" className="text-forest underline font-bold">+91 79902 56687</a><br />
                 Email: <a href="mailto:swadeepindiango@gmail.com" className="text-forest underline font-bold">swadeepindiango@gmail.com</a>
               </p>
             </div>

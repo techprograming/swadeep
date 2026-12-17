@@ -10,7 +10,7 @@ import {
   YoutubeIcon,
 } from "@/components/ui/Icons";
 
-export type MediaTabId = "resources" | "publications" | "gallery" | "videos";
+export type MediaTabId = "resources" | "publications" | "case-study" | "gallery" | "videos";
 
 interface MediaSubNavProps {
   activeTab: MediaTabId;
@@ -40,9 +40,16 @@ const NAV_ITEMS: NavItem[] = [
     href: "/publications",
     labelEn: "Publications",
     
-    badgeEn: "5 Books & Guides",
+    badgeEn: "12 Books & Guides",
     
     icon: BookOpenIcon,
+  },
+  {
+    id: "case-study",
+    href: "/case-study",
+    labelEn: "Case Study",
+    badgeEn: "Field Stories",
+    icon: ReceiptTextIcon,
   },
   {
     id: "gallery",

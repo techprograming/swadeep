@@ -23,6 +23,20 @@ export default function Testimonials() {
   const [isPaused, setIsPaused] = useState(false);
   const touchStartXRef = useRef<number | null>(null);
 
+  // Review submission form state
+  const [showForm, setShowForm] = useState(false);
+  const [formData, setFormData] = useState({
+    name: "",
+    role: "",
+    email: "",
+    category: "Community Review",
+    rating: 5,
+    quote: "",
+    website: "", // Honeypot
+  });
+  const [submitStatus, setSubmitStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
+  const [submitMessage, setSubmitMessage] = useState("");
+
   // Fetch verified reviews on mount
   useEffect(() => {
     let isMounted = true;
@@ -93,6 +107,56 @@ export default function Testimonials() {
       goToPrev();
     }
     touchStartXRef.current = null;
+  };
+
+  const handleReviewSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSubmitStatus("submitting");
+    setSubmitMessage("");
+
+    try {
+      const res = await fetch("/api/reviews", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
+      const data = await res.json();
+
+      if (res.ok && data.success) {
+        if (data.review) {
+          const created: ReviewItem = {
+            id: data.review.id,
+            name: data.review.name,
+            role: data.review.role || "Community Supporter",
+            category: data.review.category || "Community Review",
+            quote: data.review.quote,
+            rating: data.review.rating || 5,
+            created_at: data.review.created_at,
+          };
+          setReviewsList((prev) => [created, ...prev]);
+          setCurrentIndex(0);
+        }
+        setSubmitStatus("success");
+        setSubmitMessage(
+          data.message || "Thank you! Your review has been published and is now visible to all visitors."
+        );
+        setFormData({
+          name: "",
+          role: "",
+          email: "",
+          category: "Community Review",
+          rating: 5,
+          quote: "",
+          website: "",
+        });
+      } else {
+        setSubmitStatus("error");
+        setSubmitMessage(data.error || "Unable to submit review. Please check your details.");
+      }
+    } catch {
+      setSubmitStatus("error");
+      setSubmitMessage("Network error while submitting review. Please try again.");
+    }
   };
 
   const currentTestimonial = reviewsList[currentIndex] || reviewsList[0] || TESTIMONIALS[0];
@@ -228,6 +292,175 @@ export default function Testimonials() {
             </div>
           </div>
         </div>
+
+        {/* Share a Review Toggle & Form */}
+        <div className="mt-8 text-center">
+          <button
+            type="button"
+            onClick={() => {
+              setShowForm((prev) => !prev);
+              setSubmitStatus("idle");
+              setSubmitMessage("");
+            }}
+            aria-expanded={showForm}
+            className="inline-flex items-center justify-center px-7 py-3 rounded-full text-sm font-bold text-white bg-[#174B38] hover:bg-[#0B3025] shadow-md hover:shadow-lg transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F47B2A]"
+          >
+            <span>{showForm ? "Close Review Form" : "Write a Review"}</span>
+          </button>
+        </div>
+
+        {showForm && (
+          <div className="mt-6 bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-forest/15">
+            <div className="mb-6 space-y-1">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
+                SHARE YOUR EXPERIENCE
+              </span>
+              <h3 className="font-heading text-xl sm:text-2xl font-extrabold text-[#0B3025]">
+                Submit a Review for Swadeep
+              </h3>
+              <p className="font-body text-xs sm:text-sm text-charcoal/70">
+                Your feedback will appear in the testimonials carousel for all visitors.
+              </p>
+            </div>
+
+            {submitStatus === "success" && (
+              <div
+                role="status"
+                className="mb-6 p-4 rounded-2xl bg-green-50 border border-green-200 text-green-900 text-sm font-medium"
+              >
+                {submitMessage}
+              </div>
+            )}
+
+            {submitStatus === "error" && (
+              <div
+                role="alert"
+                className="mb-6 p-4 rounded-2xl bg-rose-50 border border-rose-200 text-rose-800 text-sm font-medium"
+              >
+                {submitMessage}
+              </div>
+            )}
+
+            <form onSubmit={handleReviewSubmit} className="space-y-4">
+              {/* Hidden Honeypot */}
+              <input
+                type="text"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                value={formData.website}
+                onChange={(e) => setFormData({ ...formData, website: e.target.value })}
+                className="hidden"
+                aria-hidden="true"
+              />
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label htmlFor="review-name" className="block text-xs font-bold text-[#0B3025] mb-1.5">
+                    Full Name <span className="text-rose-600">*</span>
+                  </label>
+                  <input
+                    id="review-name"
+                    type="text"
+                    required
+                    minLength={2}
+                    maxLength={100}
+                    value={formData.name}
+                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                    placeholder="Your full name"
+                    className="w-full px-4 py-2.5 rounded-xl bg-cream/40 border border-forest/20 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-[#F47B2A]"
+                  />
+                </div>
+
+                <div>
+                  <label htmlFor="review-role" className="block text-xs font-bold text-[#0B3025] mb-1.5">
+                    Role / Organization / City
+                  </label>
+                  <input
+                    id="review-role"
+                    type="text"
+                    maxLength={100}
+                    value={formData.role}
+                    onChange={(e) => setFormData({ ...formData, role: e.target.value })}
+                    placeholder="e.g. Volunteer, Partner, Ahmedabad"
+                    className="w-full px-4 py-2.5 rounded-xl bg-cream/40 border border-forest/20 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-[#F47B2A]"
+                  />
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 items-end">
+                <div>
+                  <label htmlFor="review-email" className="block text-xs font-bold text-[#0B3025] mb-1.5">
+                    Email (Optional)
+                  </label>
+                  <input
+                    id="review-email"
+                    type="email"
+                    value={formData.email}
+                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                    placeholder="you@example.com"
+                    className="w-full px-4 py-2.5 rounded-xl bg-cream/40 border border-forest/20 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-[#F47B2A]"
+                  />
+                </div>
+
+                <div>
+                  <span className="block text-xs font-bold text-[#0B3025] mb-1.5">
+                    Rating
+                  </span>
+                  <div className="flex items-center space-x-1.5 py-2">
+                    {[1, 2, 3, 4, 5].map((star) => (
+                      <button
+                        key={star}
+                        type="button"
+                        onClick={() => setFormData({ ...formData, rating: star })}
+                        aria-label={`Rate ${star} out of 5 stars`}
+                        className="p-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F47B2A] rounded"
+                      >
+                        <svg
+                          className={`w-6 h-6 transition-colors ${
+                            star <= formData.rating
+                              ? "text-amber-400 fill-amber-400"
+                              : "text-gray-300 fill-gray-300 hover:text-amber-300"
+                          }`}
+                          viewBox="0 0 20 20"
+                        >
+                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <label htmlFor="review-quote" className="block text-xs font-bold text-[#0B3025] mb-1.5">
+                  Your Review <span className="text-rose-600">*</span>
+                </label>
+                <textarea
+                  id="review-quote"
+                  required
+                  minLength={5}
+                  maxLength={1500}
+                  rows={4}
+                  value={formData.quote}
+                  onChange={(e) => setFormData({ ...formData, quote: e.target.value })}
+                  placeholder="Share your experience with Swadeep Shikshan Vikas Sanstha..."
+                  className="w-full px-4 py-3 rounded-xl bg-cream/40 border border-forest/20 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-[#F47B2A]"
+                />
+              </div>
+
+              <div className="flex justify-end pt-2">
+                <button
+                  type="submit"
+                  disabled={submitStatus === "submitting"}
+                  className="px-8 py-3 rounded-full text-sm font-bold text-white bg-[#F47B2A] hover:bg-[#E06A1B] shadow-md transition-all disabled:opacity-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F47B2A]"
+                >
+                  {submitStatus === "submitting" ? "Submitting..." : "Submit Review"}
+                </button>
+              </div>
+            </form>
+          </div>
+        )}
       </div>
     </section>
   );

@@ -28,7 +28,7 @@ export async function runSeed(): Promise<{ success: boolean; message: string }> 
     const metrics = [
       { key: "children", en: "Children Benefited", gu: "લાભાર્થી બાળકો", val: "60,000+", subEn: "Across 200 Villages", subGu: "૨૦૦થી વધુ ગામોમાં" },
       { key: "villages", en: "Villages Covered", gu: "સહાયક ગામડાંઓ", val: "200+", subEn: "Rural & Coastal", subGu: "ગ્રામીણ અને સાગરકાંઠો" },
-      { key: "icds", en: "ICDS Centres Supported", gu: "આંગણવાડી કેન્દ્રો", val: "277", subEn: "Pre-primary Education", subGu: "પૂર્વ-પ્રાથમિક શિક્ષણ" },
+      { key: "icds", en: "ICDS Centres Supported", gu: "આંગણવાડી કેન્દ્રો", val: "300", subEn: "Pre-primary Education", subGu: "પૂર્વ-પ્રાથમિક શિક્ષણ" },
       { key: "schools", en: "Schools Reached", gu: "શાળાઓ", val: "130", subEn: "100 Primary + 30 Secondary", subGu: "૧૦૦ પ્રાથમિક + ૩૦ માધ્યમિક" },
       { key: "dental", en: "Dental Beneficiaries", gu: "દાંત આરોગ્ય લાભાર્થી", val: "13,000", subEn: "Across 100 Villages", subGu: "૧૦૦ ગામોમાં" },
       { key: "fishermen", en: "Fishermen Supported", gu: "માછીમારો", val: "500", subEn: "10 Coastal Villages", subGu: "૧૦ સાગરકાંઠા ગામો" },

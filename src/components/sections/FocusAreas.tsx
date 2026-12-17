@@ -80,79 +80,42 @@ export default function FocusAreas() {
         <div className="space-y-6">
           {/* 1. FEATURED CARD: Education */}
           <div className="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-forest/15 transition-all duration-300 group">
-            <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-              {/* Image Side */}
-              <div className="lg:col-span-7 relative min-h-[300px] sm:min-h-[380px] lg:min-h-full overflow-hidden">
-                <Image
-                  src={education.image}
-                  alt={education.title}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 60vw"
-                  className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-forest-dark/85 via-forest-dark/30 to-transparent" />
+            <div className="relative min-h-[340px] sm:min-h-[420px] lg:min-h-[480px] w-full overflow-hidden">
+              <Image
+                src={education.image}
+                alt={education.title}
+                fill
+                quality={100}
+                sizes="(max-width: 1024px) 100vw, 1280px"
+                className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-forest-dark/90 via-forest-dark/30 to-transparent" />
 
-                {/* Badge on Image */}
-                <div className="absolute top-5 left-5 z-10 flex flex-wrap gap-2">
-                  <span className="bg-[#F47B2A] text-white text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full shadow-md">
-                    ★ {"01 • FEATURED PROGRAM"}
-                  </span>
-                  <span className="bg-forest-dark/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-full border border-white/20">
-                    {education.stats}
-                  </span>
-                </div>
-
-                {/* Bottom Overlay on Image */}
-                <div className="absolute bottom-5 left-5 right-5 z-10 text-white">
-                  
-                  <h3 className="font-heading font-extrabold text-2xl sm:text-3xl text-white">
-                    {education.title}
-                  </h3>
-                </div>
+              {/* Badge on Image */}
+              <div className="absolute top-5 left-5 z-10 flex flex-wrap gap-2">
+                <span className="bg-[#F47B2A] text-white text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full shadow-md">
+                  ★ {"01 • FEATURED PROGRAM"}
+                </span>
+                <span className="bg-forest-dark/85 backdrop-blur-md text-white text-xs font-bold px-3.5 py-1.5 rounded-full border border-white/20">
+                  {education.stats}
+                </span>
               </div>
 
-              {/* Content Side */}
-              <div className="lg:col-span-5 p-7 sm:p-9 lg:p-10 flex flex-col justify-between space-y-6 bg-white">
-                <div className="space-y-4">
-                  <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-forest">
-                    <BookOpenIcon className="w-5 h-5 text-[#F47B2A]" />
-                    <span>FOUNDATIONAL &amp; SCHOOL EDUCATION</span>
-                  </div>
+              {/* Bottom Overlay on Image: Title + Explore Education Program Button */}
+              <div className="absolute bottom-6 left-6 right-6 z-10 flex flex-col sm:flex-row sm:items-end justify-between gap-4 text-white">
+                <h3 className="font-heading font-extrabold text-2xl sm:text-4xl text-white drop-shadow-sm">
+                  {education.title}
+                </h3>
 
-                  <p className="font-body text-charcoal/80 text-sm sm:text-base leading-relaxed">
-                    {education.description}
-                  </p>
-
-                  {/* Highlights Grid */}
-                  <div className="pt-2 grid grid-cols-2 gap-2.5">
-                    {education.highlights?.map((h, idx) => (
-                      <div
-                        key={idx}
-                        className="bg-cream/60 p-2.5 rounded-xl border border-forest/10 text-xs font-semibold text-forest-dark flex items-center gap-2"
-                      >
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#F47B2A] shrink-0" />
-                        <span className="line-clamp-2">{h}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Action CTA */}
-                <div className="pt-4 border-t border-forest/10 flex items-center justify-between">
-                  <Link
-                    href={`/programs/${education.id}`}
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-bold text-white bg-forest hover:bg-forest-light transition-all shadow-md hover:shadow-lg group-hover:scale-102 focus:outline-none focus-visible:ring-2 focus-visible:ring-forest"
-                  >
-                    <span>{"Explore Education Program"}</span>
-                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                    </svg>
-                  </Link>
-
-                  <span className="text-xs text-charcoal/50 font-bold uppercase hidden sm:inline">
-                    200+ Villages
-                  </span>
-                </div>
+                <Link
+                  href={`/programs/${education.id}`}
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full text-sm font-bold text-white bg-forest hover:bg-[#F47B2A] border border-white/25 transition-all shadow-lg hover:shadow-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F47B2A] self-start sm:self-auto shrink-0"
+                >
+                  <span>{"Explore Education Program"}</span>
+                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </Link>
               </div>
             </div>
           </div>

@@ -11,6 +11,13 @@ function getReports(): Array<any> {
     if (fs.existsSync(DATA_FILE)) {
       const data = JSON.parse(fs.readFileSync(DATA_FILE, "utf8"));
       if (Array.isArray(data) && data.length > 0) {
+        const existingIds = new Set(data.map((r: any) => r.id));
+        const missing = VERIFIED_REPORTS.filter((v) => !existingIds.has(v.id));
+        if (missing.length > 0) {
+          const merged = [...missing, ...data];
+          saveReports(merged);
+          return merged;
+        }
         return data;
       }
     }

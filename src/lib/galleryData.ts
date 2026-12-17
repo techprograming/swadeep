@@ -44,6 +44,897 @@ export const CATEGORY_LABELS: Record<GalleryCategory, { en: string }> = {
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
+    "id": 171,
+    "title": "Media Coverage",
+    "category": "Media",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Media/WhatsApp%20Image%202026-12-15%20at%209.43.27%20PM1.jpeg",
+    "description": "Field documentation and media coverage of Swadeep initiatives."
+  },
+  {
+    "id": 172,
+    "title": "Media Coverage",
+    "category": "Media",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Media/WhatsApp%20Image%202026-12-15%20at%209.43.27%20PM11.jpeg",
+    "description": "Field documentation and media coverage of Swadeep initiatives."
+  },
+  {
+    "id": 173,
+    "title": "Media Coverage",
+    "category": "Media",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Media/WhatsApp%20Image%202026-12-16%20at%204.36.00%20AM.jpeg",
+    "description": "Field documentation and media coverage of Swadeep initiatives."
+  },
+  {
+    "id": 174,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%2010.19.34%20PM%20%281%29.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 175,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%2010.19.34%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 176,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%2010.19.35%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 177,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%2010.19.37%20PM%20%281%29.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 178,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%2010.19.37%20PM%20%282%29.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 179,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%2010.19.37%20PM%20%283%29.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 180,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%2010.19.37%20PM%20%284%29.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 181,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%2010.19.37%20PM%20%285%29.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 182,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%2010.19.37%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 183,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%2010.19.38%20PM%20%281%29.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 184,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%2010.19.38%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 185,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.45%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 186,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.47%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 187,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.48%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 188,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.49%20PM%20%281%29.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 189,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.49%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 190,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.50%20PM%20%281%29.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 191,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.50%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 192,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.51%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 193,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.52%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 194,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.53%20PM%20%281%29.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 195,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.53%20PM%20%282%29.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 196,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.53%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 197,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.54%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 198,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.54%20PM1.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 199,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.55%20PM11.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 200,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.56.31%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 201,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.56.32%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 202,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.57.44%20PM.jpeg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 203,
+    "title": "Livelihood Program",
+    "category": "Livelihood",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Livelihood/111.jpeg",
+    "description": "Empowering coastal fishermen, women SHGs, and rural livelihoods across Gujarat."
+  },
+  {
+    "id": 204,
+    "title": "Livelihood Program",
+    "category": "Livelihood",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Livelihood/WhatsApp%20Image%202026-12-15%20at%2010.09.00%20PM.jpeg",
+    "description": "Empowering coastal fishermen, women SHGs, and rural livelihoods across Gujarat."
+  },
+  {
+    "id": 205,
+    "title": "Livelihood Program",
+    "category": "Livelihood",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Livelihood/WhatsApp%20Image%202026-12-15%20at%2010.09.42%20PM11.jpeg",
+    "description": "Empowering coastal fishermen, women SHGs, and rural livelihoods across Gujarat."
+  },
+  {
+    "id": 206,
+    "title": "Livelihood Program",
+    "category": "Livelihood",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Livelihood/WhatsApp%20Image%202026-12-15%20at%2010.10.02%20PM.jpeg",
+    "description": "Empowering coastal fishermen, women SHGs, and rural livelihoods across Gujarat."
+  },
+  {
+    "id": 207,
+    "title": "Livelihood Program",
+    "category": "Livelihood",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Livelihood/WhatsApp%20Image%202026-12-15%20at%2010.11.11%20PM.jpeg",
+    "description": "Empowering coastal fishermen, women SHGs, and rural livelihoods across Gujarat."
+  },
+  {
+    "id": 208,
+    "title": "Livelihood Program",
+    "category": "Livelihood",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Livelihood/WhatsApp%20Image%202026-12-15%20at%2010.11.11%20PM11.jpeg",
+    "description": "Empowering coastal fishermen, women SHGs, and rural livelihoods across Gujarat."
+  },
+  {
+    "id": 209,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.48.57%20PM%20%281%29.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 210,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.48.57%20PM%20%282%29.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 211,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.48.57%20PM%20%283%29.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 212,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.48.57%20PM.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 213,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.49.23%20PM.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 214,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.49.24%20PM%20%281%29.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 215,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.49.24%20PM.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 216,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.49.51%20PM%20%281%29.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 217,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.49.51%20PM.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 218,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.50.06%20PM.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 219,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.50.07%20PM.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 220,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.51.22%20PM%20%281%29.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 221,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.51.22%20PM.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 222,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.51.50%20PM.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 223,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.51.51%20PM%20%281%29.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 224,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.51.51%20PM.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 225,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.54.06%20PM%20%281%29.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 226,
+    "title": "Health Initiative",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.54.06%20PM.jpeg",
+    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
+  },
+  {
+    "id": 227,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202026-12-15%20at%2010.55.33%20PM.jpeg",
+    "description": "Strengthening Anganwadis, Learning Resource Centres, and school education."
+  },
+  {
+    "id": 228,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202026-12-15%20at%2010.55.34%20PM.jpeg",
+    "description": "Strengthening Anganwadis, Learning Resource Centres, and school education."
+  },
+  {
+    "id": 229,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202026-12-15%20at%2010.55.57%20PM.jpeg",
+    "description": "Strengthening Anganwadis, Learning Resource Centres, and school education."
+  },
+  {
+    "id": 230,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202026-12-15%20at%2010.55.58%20PM.jpeg",
+    "description": "Strengthening Anganwadis, Learning Resource Centres, and school education."
+  },
+  {
+    "id": 231,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202026-12-15%20at%2010.56.23%20PM.jpeg",
+    "description": "Strengthening Anganwadis, Learning Resource Centres, and school education."
+  },
+  {
+    "id": 232,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202026-12-15%20at%2010.56.24%20PM%20%281%29.jpeg",
+    "description": "Strengthening Anganwadis, Learning Resource Centres, and school education."
+  },
+  {
+    "id": 233,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202026-12-15%20at%2010.56.24%20PM.jpeg",
+    "description": "Strengthening Anganwadis, Learning Resource Centres, and school education."
+  },
+  {
+    "id": 234,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202026-12-15%20at%2010.57.27%20PM.jpeg",
+    "description": "Strengthening Anganwadis, Learning Resource Centres, and school education."
+  },
+  {
+    "id": 235,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202026-12-15%20at%2010.57.27%20PM11.jpeg",
+    "description": "Strengthening Anganwadis, Learning Resource Centres, and school education."
+  },
+  {
+    "id": 236,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202026-12-15%20at%2010.57.27%20PM12.jpeg",
+    "description": "Strengthening Anganwadis, Learning Resource Centres, and school education."
+  },
+  {
+    "id": 237,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202026-12-15%20at%2010.58.12%20PM.jpeg",
+    "description": "Strengthening Anganwadis, Learning Resource Centres, and school education."
+  },
+  {
+    "id": 238,
+    "title": "Education Initiative",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202026-12-15%20at%2010.58.12%20PM11.jpeg",
+    "description": "Strengthening Anganwadis, Learning Resource Centres, and school education."
+  },
+  {
+    "id": 239,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.35.09%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 240,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.36.00%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 241,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.39.52%20AM%20%281%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 242,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.39.52%20AM%20%282%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 243,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.39.52%20AM%20%283%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 244,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.39.52%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 245,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.39.53%20AM%20%281%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 246,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.39.53%20AM%20%282%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 247,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.39.53%20AM%20%283%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 248,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.39.53%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 249,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.45.00%20AM%20%281%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 250,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.45.00%20AM%20%282%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 251,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.45.00%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 252,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.45.36%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 253,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.45.59%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 254,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.52.03%20AM%20%281%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 255,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.52.03%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 256,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.52.53%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 257,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.52.54%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 258,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.53.25%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 259,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.54.01%20AM%20%281%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 260,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.54.01%20AM%20%282%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 261,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.54.01%20AM%20%283%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 262,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.54.01%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 263,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.54.49%20AM%20%281%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 264,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.54.49%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 265,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.55.14%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 266,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.55.57%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 267,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.57.19%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 268,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.57.20%20AM%20%281%29.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
+    "id": 269,
+    "title": "Disaster Management",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.57.20%20AM.jpeg",
+    "description": "Emergency relief, cyclone response, and community rehabilitation work."
+  },
+  {
     "id": 170,
     "title": "Swadeep Field Work & Leadership",
     "category": "Media",

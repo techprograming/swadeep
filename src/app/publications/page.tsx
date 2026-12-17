@@ -16,13 +16,12 @@ import {
   SparklesIcon,
 } from "@/components/ui/Icons";
 import DocumentPreviewModal, { PreviewDocument } from "@/components/ui/DocumentPreviewModal";
-import MediaSubNav from "@/components/ui/MediaSubNav";
 
 /* ─── 5 Verified Original Publications with Authentic Cover Images ─── */
 const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
   groupCategory: "storybooks" | "manuals";
   groupCategoryEn: string;
-  coverImage: string;
+  coverImage?: string;
   badgeEn: string;
 })[] = [
   {
@@ -115,6 +114,97 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
       "Official institutional standard operating procedures, personnel policies, field management frameworks, and transparency protocols.",
     
   },
+  {
+    id: "pub-children-activity-1",
+    title: "Children Activity Book – Part 1",
+    category: "Early Childhood Activity",
+    groupCategory: "storybooks",
+    groupCategoryEn: "Storybooks & Children's Literature",
+    size: "4.57 MB",
+    fileUrl: "/publications/Children-Activity-book-1.pdf",
+    coverImage: "/publications/covers/Children-Activity-book-1.jpg",
+    badgeEn: "Activity Book 1",
+    description:
+      "Engaging activity workbook with drawing, coloring, matching, and foundational learning exercises for young children.",
+  },
+  {
+    id: "pub-children-activity-2",
+    title: "Children Activity Book – Part 2",
+    category: "Early Childhood Activity",
+    groupCategory: "storybooks",
+    groupCategoryEn: "Storybooks & Children's Literature",
+    size: "4.64 MB",
+    fileUrl: "/publications/Children-Activity-book-2.pdf",
+    coverImage: "/publications/covers/Children-Activity-book-2.jpg",
+    badgeEn: "Activity Book 2",
+    description:
+      "Continuation workbook featuring interactive puzzles, counting games, and creative skill-building tasks for primary learners.",
+  },
+  {
+    id: "pub-ramta-ramata",
+    title: "Ramta-Ramata Activity Book",
+    category: "Play-Based Learning",
+    groupCategory: "storybooks",
+    groupCategoryEn: "Storybooks & Children's Literature",
+    size: "4.57 MB",
+    fileUrl: "/publications/Ramta-Ramata-book.pdf",
+    coverImage: "/publications/covers/Ramta-Ramata-book.jpg",
+    badgeEn: "Play & Learn",
+    description:
+      "Playful Gujarati learning-by-doing booklet designed to spark curiosity and joyful classroom engagement.",
+  },
+  {
+    id: "pub-dh-compiled",
+    title: "Dental Health Activity by Children (Compiled)",
+    category: "Child Health & Storytelling",
+    groupCategory: "manuals",
+    groupCategoryEn: "Teaching & Training Manuals",
+    size: "12.60 MB",
+    fileUrl: "/publications/DH-Activity-by-Children-Compiled.pdf",
+    coverImage: "/publications/covers/DH-Activity-by-Children-Compiled.jpg",
+    badgeEn: "Compiled Activities",
+    description:
+      "Compilation of student-created dental hygiene drawings, stories, and awareness activities from field schools.",
+  },
+  {
+    id: "pub-iec-dh",
+    title: "IEC Materials – Dental Health Project",
+    category: "Pedagogy & Healthcare",
+    groupCategory: "manuals",
+    groupCategoryEn: "Teaching & Training Manuals",
+    size: "1.74 MB",
+    fileUrl: "/publications/IEC-materials-DH-Project.pdf",
+    coverImage: "/publications/covers/IEC-materials-DH-Project.jpg",
+    badgeEn: "IEC Toolkit",
+    description:
+      "Information, Education, and Communication (IEC) posters and visual aids used in Swadeep's rural dental hygiene drives.",
+  },
+  {
+    id: "pub-lamp",
+    title: "LAMP Project Publication",
+    category: "Education & Livelihood",
+    groupCategory: "manuals",
+    groupCategoryEn: "Teaching & Training Manuals",
+    size: "2.63 MB",
+    fileUrl: "/publications/Lamp-Project.pdf",
+    coverImage: "/publications/covers/Lamp-Project.jpg",
+    badgeEn: "Project Booklet",
+    description:
+      "Documentation and field insights from Swadeep's Learning and Mentoring Program (LAMP) initiatives.",
+  },
+  {
+    id: "pub-sagarmitra",
+    title: "Sagarmitra Introductory Booklet",
+    category: "Coastal Livelihood & Fisheries",
+    groupCategory: "manuals",
+    groupCategoryEn: "Teaching & Training Manuals",
+    size: "21.85 MB",
+    fileUrl: "/publications/Sagarmitra-Introductory-booklet.pdf",
+    coverImage: "/publications/covers/Sagarmitra-Introductory-booklet.jpg",
+    badgeEn: "Coastal Program",
+    description:
+      "Introductory guide to Swadeep's coastal community empowerment, marine safety, and fishermen livelihood initiatives.",
+  },
 ];
 
 /* ─── Premium Editorial Book Card ─── */
@@ -141,13 +231,25 @@ function PublicationCard({
         {/* Paper page layers on right edge */}
         <div className="absolute right-0 top-3 bottom-3 w-1 bg-cream/90 border-l border-neutral-300/40 z-10 pointer-events-none" />
 
-        <Image
-          src={pub.coverImage}
-          alt={displayTitle}
-          fill
-          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
-        />
+        {pub.coverImage ? (
+          <Image
+            src={pub.coverImage}
+            alt={displayTitle}
+            fill
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+          />
+        ) : (
+          <div className="absolute inset-0 bg-gradient-to-br from-[#0B3025] via-[#174B38] to-[#205943] p-6 flex flex-col justify-end text-white">
+            <div className="w-12 h-12 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center mb-4">
+              <BookOpenIcon size={24} className="text-[#F47B2A]" />
+            </div>
+            <p className="font-heading text-lg font-extrabold leading-snug line-clamp-3">
+              {displayTitle}
+            </p>
+            <p className="text-xs text-white/75 mt-1">{pub.category}</p>
+          </div>
+        )}
 
         {/* Subtle dark gradient overlay */}
         <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
@@ -339,9 +441,6 @@ export default function PublicationsPage() {
         </div>
       </section>
 
-      {/* Shared Media Sub-Navigation */}
-      <MediaSubNav activeTab="publications" />
-
       {/* Main Container */}
       <div className="container-wide section-padding max-w-6xl mx-auto space-y-10 sm:space-y-12 mt-8 sm:mt-10">
 
@@ -370,7 +469,7 @@ export default function PublicationsPage() {
                 <div className="absolute left-0 top-0 bottom-0 w-3 bg-gradient-to-r from-black/25 via-black/10 to-transparent z-10" />
 
                 <Image
-                  src={featuredPublication.coverImage}
+                  src={featuredPublication.coverImage || "/publications/covers/Story-Book-Arti-Tooth-Fairy.jpg"}
                   alt={featuredPublication.title}
                   fill
                   priority

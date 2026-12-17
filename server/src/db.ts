@@ -99,7 +99,7 @@ export const inMemoryFallback = {
   metrics: [
     { key: "children", value: "60,000+", label_en: "Children Benefited", label_gu: "લાભાર્થી બાળકો" },
     { key: "villages", value: "200+", label_en: "Villages Reached", label_gu: "સહાયક ગામડાંઓ" },
-    { key: "icds", value: "277", label_en: "ICDS Centres Supported", label_gu: "આંગણવાડી કેન્દ્રો" },
+    { key: "icds", value: "300", label_en: "ICDS Centres Supported", label_gu: "આંગણવાડી કેન્દ્રો" },
     { key: "solar", value: "1,050", label_en: "Solar Street Lights", label_gu: "સોલાર લાઇટ્સ" },
     { key: "fishermen", value: "500+", label_en: "Fishermen Supported", label_gu: "માછીમારો" },
     { key: "dental", value: "13,000", label_en: "Dental Health", label_gu: "દાંત આરોગ્ય" },

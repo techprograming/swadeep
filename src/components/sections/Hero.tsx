@@ -83,18 +83,19 @@ export default function Hero() {
                 alt={img.alt}
                 fill
                 priority={idx === 0}
+                quality={100}
                 sizes="100vw"
-                className="object-cover object-center filter contrast-[1.08] saturate-[1.18] brightness-[1.04]"
+                className="object-cover object-center filter contrast-[1.06] saturate-[1.15] brightness-[1.04]"
               />
             </div>
           );
         })}
 
         {/* 2. Light Non-Destructive Directional Gradient (Keeps images vivid while text stays legible) */}
-        <div className="absolute inset-0 z-10 bg-gradient-to-r from-black/75 via-black/45 sm:via-black/35 to-black/15 pointer-events-none" />
+        <div className="absolute inset-0 z-10 bg-gradient-to-r from-black/65 via-black/35 sm:via-black/25 to-black/10 pointer-events-none" />
 
         {/* Top-to-bottom subtle vignette for clean navbar and section transition */}
-        <div className="absolute inset-0 z-10 bg-gradient-to-b from-black/50 via-transparent to-black/70 pointer-events-none" />
+        <div className="absolute inset-0 z-10 bg-gradient-to-b from-black/40 via-transparent to-black/55 pointer-events-none" />
       </div>
 
       {/* 3. Hero Content Container */}

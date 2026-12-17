@@ -13,7 +13,6 @@ import {
   ReceiptTextIcon,
 } from "@/components/ui/Icons";
 import DocumentPreviewModal, { PreviewDocument } from "@/components/ui/DocumentPreviewModal";
-import MediaSubNav from "@/components/ui/MediaSubNav";
 import {
   OFFICIAL_BROCHURE,
   VERIFIED_REPORTS,
@@ -474,9 +473,6 @@ export default function ResourcesPage() {
           </div>
         </div>
       </section>
-
-      {/* Shared Media Sub-Navigation */}
-      <MediaSubNav activeTab="resources" />
 
       {/* ════════════════════════════════════
           MAIN CONTENT AREA

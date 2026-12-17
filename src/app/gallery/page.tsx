@@ -4,7 +4,6 @@ import React, { useState, useEffect, useCallback, useRef, useMemo } from "react"
 import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
-import MediaSubNav from "@/components/ui/MediaSubNav";
 import { SearchIcon, YoutubeIcon, HeartIcon } from "@/components/ui/Icons";
 import {
   GALLERY_ITEMS,
@@ -265,9 +264,6 @@ export default function GalleryPage() {
           </h1>
         </div>
       </header>
-
-      {/* Shared Media Sub-Navigation */}
-      <MediaSubNav activeTab="gallery" />
 
       <div className="container-wide max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10 space-y-8 sm:space-y-10">
         {/* Horizontal Category Navigation & Minimal Search */}

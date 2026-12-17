@@ -46,7 +46,7 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
     statsBanner: [
       { label: "Children Benefited", value: "60,000+",  },
       { label: "Villages Covered", value: "200+",  },
-      { label: "ICDS Centres Supported", value: "277",  },
+      { label: "ICDS Centres Supported", value: "300",  },
       { label: "Schools Reached", value: "130",  },
     ],
     communityNeed: {
@@ -122,7 +122,7 @@ export const PROGRAMS_DATA: Record<string, ProgramDetail> = {
       {
         metric: "ICDS Centres Strengthened",
         
-        value: "277",
+        value: "300",
         details: "Equipped with educational wall art (BaLA) and worker training.",
         
       },

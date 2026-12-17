@@ -16,6 +16,15 @@ export const OFFICIAL_BROCHURE: PreviewDocument = {
 
 export const VERIFIED_REPORTS: PreviewDocument[] = [
   {
+    id: "rep-0",
+    title: "Swadeep Annual Report 2025-26",
+    category: "Annual Report",
+    year: "2025-26",
+    description: "Official published annual report of Swadeep Shikshan Vikas Sanstha for 2025-26 (17.82 MB).",
+    fileUrl: "/reports/annual-reports/Swadeep-Annual-Report-2025-26.pdf",
+    size: "17.82 MB",
+  },
+  {
     id: "rep-1",
     title: "Swadeep Annual Report 2024-25",
     
@@ -170,6 +179,24 @@ export const VERIFIED_REPORTS: PreviewDocument[] = [
     
     fileUrl: "/reports/annual-reports/Swadeep-Annual-Report-2012-13.pdf",
     size: "2.33 MB",
+  },
+  {
+    id: "rep-13a",
+    title: "Swadeep Audit Report 2025-26",
+    category: "Audit Report",
+    year: "2025-26",
+    description: "Official published audit report of Swadeep Shikshan Vikas Sanstha for 2025-26 (5.02 MB).",
+    fileUrl: "/reports/audit-reports/Swadeep-Audit-Report-2025-26.pdf",
+    size: "5.02 MB",
+  },
+  {
+    id: "rep-13b",
+    title: "Swadeep Audit Report 2024-25",
+    category: "Audit Report",
+    year: "2024-25",
+    description: "Official published audit report of Swadeep Shikshan Vikas Sanstha for 2024-25 (4.83 MB).",
+    fileUrl: "/reports/audit-reports/Swadeep-Audit-Report-2024-25.pdf",
+    size: "4.83 MB",
   },
   {
     id: "rep-14",

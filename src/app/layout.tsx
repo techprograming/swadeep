@@ -123,7 +123,7 @@ export default function RootLayout({
         },
         contactPoint: {
           "@type": "ContactPoint",
-          telephone: "+91-942-830-9408",
+          telephone: "+91 79902 56687",
           contactType: "customer service",
           email: SITE_CONFIG.email,
           availableLanguage: ["English"],
@@ -132,6 +132,7 @@ export default function RootLayout({
           SITE_CONFIG.social.facebook,
           SITE_CONFIG.social.youtube,
           SITE_CONFIG.social.instagram,
+          SITE_CONFIG.social.linkedin,
         ],
       },
       {

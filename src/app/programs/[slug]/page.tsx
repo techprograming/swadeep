@@ -39,16 +39,21 @@ export default function ProgramDetailPage() {
       {/* 1. Header & Hero Banner */}
       <section className="bg-gradient-to-r from-[#0B3025] via-[#174B38] to-[#205943] text-white py-16 sm:py-20 relative overflow-hidden">
         {/* Subtle photo background */}
-        <div className="absolute inset-0 z-0 pointer-events-none opacity-30 filter contrast-[1.08] saturate-[1.15]">
+        <div className="absolute inset-0 z-0 pointer-events-none opacity-45 filter contrast-[1.06] saturate-[1.15]">
           <Image
             src={program.image}
             alt=""
             fill
             priority
+            quality={100}
             sizes="100vw"
             className="object-cover"
           />
         </div>
+        <div
+          className="absolute inset-0 z-0 pointer-events-none bg-gradient-to-r from-[#0B3025]/75 via-[#0B3025]/50 to-[#0B3025]/65"
+          aria-hidden="true"
+        />
         <div className="container-wide section-padding relative z-10 max-w-6xl mx-auto space-y-6">
           {/* Breadcrumb */}
           <nav aria-label="Breadcrumb" className="flex items-center space-x-2 text-xs sm:text-sm text-white/75">
@@ -110,7 +115,7 @@ export default function ProgramDetailPage() {
                     Pre-Primary Education: (Work With Anganwadi)
                   </h2>
                   <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
-                    While &lsquo;primary education provides the fundamentals of all formal learning&rsquo;, pre-primary learning may be called the foundation for both education and personal development. The information of formal pre-primary education in rural India is comparatively less, although the family and community function as a broader arena for holistic learning. Swadeep aims to strengthen pre-primary education system through Capacity Building of Stakeholders. The approach is to make pre-primary education more joyful for the ICDS Toddlers by introducing a multi-level learning support program. We have created a well-structured curriculum and provided resource materials which cover eight key aspects of Pre-primary education:
+                    While &lsquo;primary education provides the fundamentals of all formal learning&rsquo;, pre-primary learning may be called the foundation for both education and personal development. The information of formal pre-primary education in rural India is comparatively less, although the family and community function as a broader arena for holistic learning. Swadeep aims to strengthen pre-primary education system through Capacity Building of Stakeholders. The approach is to make pre-primary education more joyful for the ICDS (Integrated Child Development Services) Toddlers by introducing a multi-level learning support program. We have created a well-structured curriculum and provided resource materials which cover eight key aspects of Pre-primary education:
                   </p>
                 </div>
                 <div className="lg:col-span-5">
@@ -150,7 +155,7 @@ export default function ProgramDetailPage() {
               </div>
 
               <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed bg-forest-50/70 p-5 rounded-2xl border border-forest/10">
-                The strategy is to join hands with Anganwadi Workers/Helpers and Parents of ICDS Children as both plays an important role. Efforts are made to help the AWW and AWH with adequate pre-primary pedagogy and support with educational aids so they can carry out some well thought, well planned pre-primary educational activities with ease and according to the need of classroom.
+                The strategy is to join hands with Anganwadi Workers/Helpers and Parents of ICDS Children as both plays an important role. Efforts are made to help the AWW (Anganwadi Women Worker) and AWH (Anganwadi Helper) with adequate pre-primary pedagogy and support with educational aids so they can carry out some well thought, well planned pre-primary educational activities with ease and according to the need of classroom.
               </p>
             </section>
 

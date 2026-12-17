@@ -7,7 +7,6 @@ import { useLanguage } from "@/context/LanguageContext";
 import { YOUTUBE_VIDEOS, YOUTUBE_CHANNEL, YouTubeVideoItem } from "@/lib/constants";
 import VideoCard from "@/components/ui/VideoCard";
 import VideoModal from "@/components/ui/VideoModal";
-import MediaSubNav from "@/components/ui/MediaSubNav";
 import {
   YoutubeIcon,
   SearchIcon,
@@ -136,9 +135,6 @@ export default function VideosPage() {
           </div>
         </div>
       </section>
-
-      {/* Shared Media Sub-Navigation */}
-      <MediaSubNav activeTab="videos" />
 
       {/* Main Content Area */}
       <div className="max-w-6xl mx-auto px-4 sm:px-6 space-y-10 sm:space-y-12 mt-8 sm:mt-10">

@@ -25,18 +25,19 @@ export default function AboutContent() {
         className="relative py-20 lg:py-28 bg-gradient-to-br from-forest-dark via-forest to-forest-900 text-cream overflow-hidden"
       >
         {/* Enhanced Grassroots Background Image */}
-        <div className="absolute inset-0 z-0 pointer-events-none opacity-25">
+        <div className="absolute inset-0 z-0 pointer-events-none opacity-45">
           <Image
             src="/images/community.jpg"
             alt=""
             fill
             priority
+            quality={100}
             sizes="100vw"
-            className="object-cover filter contrast-[1.08] saturate-[1.15]"
+            className="object-cover filter contrast-[1.06] saturate-[1.15]"
           />
         </div>
         <div
-          className="absolute inset-0 opacity-15 pointer-events-none bg-gradient-to-t from-forest-dark via-transparent to-forest-dark/80"
+          className="absolute inset-0 pointer-events-none bg-gradient-to-b from-[#0B3025]/60 via-[#0B3025]/35 to-[#0B3025]/75"
           aria-hidden="true"
         />
 
@@ -223,7 +224,7 @@ export default function AboutContent() {
                   {"Anganwadi Interventions & BaLA Learning"}
                 </h3>
                 <p className="font-body text-charcoal/80 text-sm sm:text-base leading-relaxed">
-                  {"Pioneered Building as Learning Aid (BaLA) in 277 ICDS Anganwadi centres, joyful rhyme literature, and caregiver capacity workshops."}
+                  {"Pioneered Building as Learning Aid (BaLA) in 300 ICDS Anganwadi centres, joyful rhyme literature, and caregiver capacity workshops."}
                 </p>
               </div>
             </div>

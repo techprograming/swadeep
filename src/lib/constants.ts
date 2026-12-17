@@ -26,9 +26,9 @@ export const SITE_CONFIG = {
   url: "https://www.swadeep.org",
   email: "swadeepindiango@gmail.com",
   donationEmail: "donation@swadeep.org",
-  phone: "+91-942-830-9408",
-  phoneRaw: "+919428309408",
-  contactPerson: "Kalyan Dangar (09428309408)",
+  phone: "+91 79902 56687",
+  phoneRaw: "+917990256687",
+  contactPerson: "Kalyan Dangar (+91 79902 56687)",
   operatingAddress:
     "SWADEEP, 21, Abhinandan Park Society, Prernatirth Derasar Rd, Prahlad Nagar, Ahmedabad, Gujarat 380015",
   address:
@@ -39,11 +39,12 @@ export const SITE_CONFIG = {
   fcraNumber: "041980081",
   trustRegistrationNo: "E/1739/Bhavnagar",
   award: "CSR Conclave 2019",
-  workingHours: "Monday to Saturday: 10:00 AM – 6:00 PM IST (Sunday Closed)",
+  workingHours: "Monday to Saturday: 9:00 AM – 6:00 PM IST (Sunday Closed)",
   social: {
     facebook: "https://www.facebook.com/SwadeepShikshanVikasSanstha/",
     youtube: "https://www.youtube.com/@swadeepindia2543",
     instagram: "https://www.instagram.com/swadeep_india/",
+    linkedin: "https://in.linkedin.com/in/swadeep-india-a5464871",
   },
 } as const;
 
@@ -61,12 +62,14 @@ export const OFFICE_LOCATIONS = {
     fullAddress:
       "SWADEEP, 21, Abhinandan Park Society, Prernatirth Derasar Rd, Prahlad Nagar, Ahmedabad, Gujarat 380015",
     contactPerson: "Kalyan Dangar",
-    phone: "+91-942-830-9408",
-    phoneRaw: "+919428309408",
+    phone: "+91 79902 56687",
+    phoneRaw: "+917990256687",
     email: "swadeepindiango@gmail.com",
-    workingHours: "Monday – Saturday: 10:00 AM – 6:00 PM IST",
+    workingHours: "Monday – Saturday: 9:00 AM – 6:00 PM IST",
     mapQuery:
       "SWADEEP,+21,+Abhinandan+Park+Society,+Prernatirth+Derasar+Rd,+Prahlad+Nagar,+Ahmedabad,+Gujarat+380015",
+    mapUrl:
+      "https://maps.google.com/?q=SWADEEP+21+Abhinandan+Park+Society+Prernatirth+Derasar+Rd+Prahlad+Nagar+Ahmedabad+Gujarat+380015",
     mapEmbedUrl:
       "https://maps.google.com/maps?q=SWADEEP,%2021,%20Abhinandan%20Park%20Society,%20Prernatirth%20Derasar%20Rd,%20Prahlad%20Nagar,%20Ahmedabad,%20Gujarat%20380015&t=&z=15&ie=UTF8&iwloc=&output=embed",
   },
@@ -83,8 +86,8 @@ export const OFFICE_LOCATIONS = {
     fullAddress:
       "Bhavnagar, Gujarat, Gujarat",
     contactPerson: "Kalyan Dangar",
-    phone: "+91-942-830-9408",
-    phoneRaw: "+919428309408",
+    phone: "+91 79902 56687",
+    phoneRaw: "+917990256687",
     email: "swadeepindiango@gmail.com",
     workingHours: "By appointment / Official correspondence",
     note: "Official registered office as per Trust Deed and Banking Records with Bank of India, Sihor Branch",
@@ -97,7 +100,7 @@ export const VERIFIED_IMPACT_METRICS = {
   lastVerified: "October 2026",
   childrenBenefited: "60,000+",
   villagesCovered: "200+",
-  icdsCentres: "277",
+  icdsCentres: "300",
   primarySchools: "100",
   secondarySchools: "30",
   dentalHealth: "13,000",
@@ -111,7 +114,7 @@ export const VERIFIED_IMPACT_METRICS = {
   disasterHouseholdsHelped: "1,000",
   summaryStats: [
     { label: "Children Benefited",  value: "60,000+", subtext: "Across 200 Villages",  },
-    { label: "ICDS Centres Supported",  value: "277", subtext: "Pre-primary Education",  },
+    { label: "ICDS Centres Supported",  value: "300", subtext: "Pre-primary Education",  },
     { label: "Schools Reached",  value: "130", subtext: "100 Primary + 30 Secondary",  },
     { label: "Health Beneficiaries",  value: "27,000+", subtext: "Dental & General Health",  },
     { label: "Fishermen & Livelihood",  value: "500+", subtext: "10 Coastal Villages",  },
@@ -171,6 +174,7 @@ export const NAV_LINKS: readonly NavLinkItem[] = [
       { label: "Videos",  href: "/videos", description: "Official channel video documentation",  },
       { label: "Reports",  href: "/resources", description: "Annual, Audit & FCRA Reports",  },
       { label: "Publications",  href: "/publications", description: "Learning manuals, storybooks & guidelines",  },
+      { label: "Case Study", href: "/case-study", description: "Documented field impact & beneficiary stories" },
       { label: "Brochure",  href: "/brochure/swadeep-brochure.pdf", description: "Official Organization Overview Brochure",  },
     ],
   },
@@ -201,10 +205,10 @@ export const FOCUS_AREAS = [
       "Education is one of the most powerful instruments for reducing poverty and inequality as it lays the foundation for sustained development. Starting the efforts from pre-primary education (Anganwadis), we have now reached to higher secondary schools with the vision to support children complete their schooling.",
     icon: "education",
     image: "/images/education.jpg",
-    stats: "60,000 Children • 200 Villages",
+    stats: "60,000+ Children • 200+ Villages",
     highlights: [
       "200 Villages Reached",
-      "277 ICDS Centres Supported",
+      "300 ICDS Centres Supported",
       "100 Primary Schools & 30 Secondary Schools",
       "60,000 Children Benefited",
     ],
@@ -281,7 +285,7 @@ export const ACHIEVEMENTS = {
     
     items: [
       { label: "Villages",  count: "200" },
-      { label: "ICDS",  count: "277" },
+      { label: "ICDS",  count: "300" },
       { label: "Secondary Schools",  count: "30" },
       { label: "Children",  count: "60,000" },
       { label: "Primary Schools",  count: "100" },
@@ -336,7 +340,7 @@ export const ACHIEVEMENTS = {
 export const IMPACT_STATS = [
   { value: 60000, suffix: "+", label: "Children",  },
   { value: 200, suffix: "+", label: "Villages",  },
-  { value: 277, suffix: "+", label: "ICDS Centres",  },
+  { value: 300, suffix: "+", label: "ICDS Centres",  },
   { value: 1050, suffix: "+", label: "Solar Lights",  },
 ] as const;
 
@@ -521,8 +525,8 @@ export const PARTNERS = [
     "name": "Integrated Child Development Services (ICDS)",
     "shortName": "ICDS (Govt. of Gujarat)",
     "category": "State Government Department",
-    "role": "277+ Anganwadi Transformation, Toddler Nutrition & BaLA Learning Models",
-    "description": "Official collaboration with Women & Child Development Department across 277 ICDS centers in Bhavnagar district for early childhood education, preschool learning kits, and toddler nutritional monitoring.",
+    "role": "300+ Anganwadi Transformation, Toddler Nutrition & BaLA Learning Models",
+    "description": "Official collaboration with Women & Child Development Department across 300 ICDS centers in Bhavnagar district for early childhood education, preschool learning kits, and toddler nutritional monitoring.",
     "url": "https://www.swadeep.org/wp-content/uploads/2022/04/ICDS-Logo.png",
     "localFile": "icds-gujarat.png",
     "logo": "/images/partners/icds-gujarat.png"
@@ -571,6 +575,7 @@ export const TESTIMONIALS = [
     name: "Dishaben",
     role: "Swadeep Shikshan Vikas Sanstha, Ahmedabad – Gujarat",
     category: "Swadeep Staff",
+    image: "/images/reviews/dishaben.jpg",
   },
   {
     quote:
@@ -578,6 +583,7 @@ export const TESTIMONIALS = [
     name: "Vinod Bhai",
     role: "Swadeep Shikshan Vikas Sanstha, Ahmedabad – Gujarat",
     category: "Swadeep Staff",
+    image: "/images/reviews/vinodbhai.jpg",
   },
 ] as const;
 
@@ -638,9 +644,9 @@ export const BANKING_DETAILS = {
     currency: "Foreign Currencies (USD, GBP, EUR, etc.)",
   },
   chequeDetails:
-    "You may also send a cheque or demand draft in favour of 'Swadeep Shikshan Vikas Sanstha' payable at Ahmedabad to: SWADEEP, 21, Abhinandan Park Society, Prernatirth Derasar Rd, Prahlad Nagar, Ahmedabad, Gujarat 380015. Contact: Kalyan Dangar (09428309408).",
+    "You may also send a cheque or demand draft in favour of 'Swadeep Shikshan Vikas Sanstha' payable at Ahmedabad to: SWADEEP, 21, Abhinandan Park Society, Prernatirth Derasar Rd, Prahlad Nagar, Ahmedabad, Gujarat 380015. Contact: Kalyan Dangar (+91 79902 56687).",
   feedbackEmail: "donation@swadeep.org",
-  donorHelpline: "+91-942-830-9408",
+  donorHelpline: "+91 79902 56687",
   contactPerson: "Kalyan Dangar",
 } as const;
 
