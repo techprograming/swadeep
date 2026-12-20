@@ -654,48 +654,20 @@ export default function PublicationsPage() {
         </section>
 
         {/* ════════════════════════════════════
-            4. SECTIONED PUBLICATION CARDS (EDUCATION, HEALTH, LIVELIHOOD, OTHERS)
+            4. PUBLICATION CARDS GRID
         ════════════════════════════════════ */}
-        <section aria-label="Publications Grid" className="space-y-12">
+        <section aria-label="Publications Grid">
           {filteredPublications.length > 0 ? (
-            PUBLICATION_SECTIONS.map((section, idx) => {
-              const sectionItems = filteredPublications.filter(
-                (p) => p.groupCategory === section.key
-              );
-              if (sectionItems.length === 0) return null;
-
-              return (
-                <div key={section.key} className="space-y-5">
-                  <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 border-b border-forest/10 pb-3">
-                    <div>
-                      <span className="text-[11px] font-bold uppercase tracking-widest text-[#F47B2A] font-mono">
-                        {`0${idx + 1} • CATEGORY`}
-                      </span>
-                      <h3 className="font-heading text-xl sm:text-2xl font-extrabold text-[#0B3025]">
-                        {section.label}
-                      </h3>
-                      <p className="text-xs sm:text-sm text-neutral-600 font-body">
-                        {section.subtitle}
-                      </p>
-                    </div>
-                    <span className="inline-flex items-center px-3 py-1 rounded-full bg-[#0B3025]/5 text-[#0B3025] text-xs font-bold shrink-0 self-start sm:self-auto">
-                      {sectionItems.length} {sectionItems.length === 1 ? "Publication" : "Publications"}
-                    </span>
-                  </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
-                    {sectionItems.map((pub) => (
-                      <PublicationCard
-                        key={pub.id}
-                        pub={pub}
-                        onPreview={(d) => setPreviewDoc(d)}
-                        isGujarati={isGujarati}
-                      />
-                    ))}
-                  </div>
-                </div>
-              );
-            })
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+              {filteredPublications.map((pub) => (
+                <PublicationCard
+                  key={pub.id}
+                  pub={pub}
+                  onPreview={(d) => setPreviewDoc(d)}
+                  isGujarati={isGujarati}
+                />
+              ))}
+            </div>
           ) : (
             <div className="p-12 sm:p-16 rounded-2xl bg-white border border-dashed border-neutral-300 text-center space-y-4">
               <div className="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center mx-auto">
