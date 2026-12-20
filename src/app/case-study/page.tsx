@@ -34,6 +34,17 @@ const CASE_STUDIES: CaseStudyItem[] = [
     description:
       "Documented grassroots impact stories and beneficiary case studies from Swadeep's LAMP Education and Dental Health programs (2025–2026).",
   },
+  {
+    id: "cs-balsarthi",
+    title: "Case Studies – Balsarthi",
+    category: "Early Childhood Education (ICDS)",
+    totalPages: 6,
+    pageBasePath: "/publications/case-studies/balsarthi",
+    coverImage: "/publications/covers/Case-Studies-Balsarthi.jpg",
+    badgeEn: "Balsarthi Case Study",
+    description:
+      "Field case studies highlighting Swadeep's Balsarthi pre-primary education, ICDS Anganwadi strengthening, and joyful early childhood learning.",
+  },
 ];
 
 function getPageSrc(basePath: string, pageNum: number) {

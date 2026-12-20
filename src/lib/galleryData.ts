@@ -44,6 +44,510 @@ export const CATEGORY_LABELS: Record<GalleryCategory, { en: string }> = {
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
+    "id": 270,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/2013-12-19%2016.59.25.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 271,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/Book.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 272,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/DSC00087.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 273,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/DSC01022.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 274,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/Frecation.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 275,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/Ganit%20mala.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 276,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/Ganit%20mla.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 277,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG-20180111-WA0014.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 278,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG-20180330-WA0034.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 279,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG_0173.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 280,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG_0179.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 281,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG_0226.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 282,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG_0268.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 283,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG_0569.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 284,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG_20180118_121150.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 285,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG_20180222_144908.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 286,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG_20180222_161002.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 287,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG_20180228_130520.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 288,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG_20180312_093940.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 289,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/Pro%20work.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 290,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/Project%20work.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 291,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/Rngometri.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 292,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/SAM_4985.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 293,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/SAM_9236.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 294,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/SAM_9764.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 295,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-29%20at%2017.47.30.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 296,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-29%20at%2018.00.57.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 297,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-29%20at%2018.00.58%20%281%29.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 298,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-29%20at%2018.00.58.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 299,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-29%20at%2018.02.18.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 300,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-29%20at%2018.11.20.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 301,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-30%20at%2017.12.20.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 302,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-30%20at%2017.12.21.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 303,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-30%20at%2017.12.22.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 304,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-30%20at%2017.52.34.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 305,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-30%20at%2017.52.35.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 306,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-31%20at%2014.17.39.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 307,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-31%20at%2017.33.31.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 308,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-31%20at%2017.33.36.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 309,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-31%20at%2018.07.31.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 310,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/WhatsApp%20Image%202021-12-31%20at%2018.14.28.jpeg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 311,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/r%20-1%20%281%29.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 312,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/r%20-1%20%282%29.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 313,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/r3.JPG",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 314,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/shabd%20kard.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 315,
+    "title": "Health & Hygiene",
+    "category": "Health",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Helth/72.jpg",
+    "description": "Dental checkups, hygiene awareness, and community health camps across rural Gujarat."
+  },
+  {
+    "id": 316,
+    "title": "Media Coverage",
+    "category": "Media",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Media/487d0043-cb10-40ce-adce-0081c6472d4e.jpg",
+    "description": "Swadeep Shikshan Vikas Sanstha media coverage, press clippings, and community outreach."
+  },
+  {
+    "id": 317,
+    "title": "Media Coverage",
+    "category": "Media",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Media/DSC_3229.jpg",
+    "description": "Swadeep Shikshan Vikas Sanstha media coverage, press clippings, and community outreach."
+  },
+  {
+    "id": 318,
+    "title": "Media Coverage",
+    "category": "Media",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Media/IMG-20220427-WA0053.jpg",
+    "description": "Swadeep Shikshan Vikas Sanstha media coverage, press clippings, and community outreach."
+  },
+  {
+    "id": 319,
+    "title": "Media Coverage",
+    "category": "Media",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Media/Swadeep%20%281%29.JPG",
+    "description": "Swadeep Shikshan Vikas Sanstha media coverage, press clippings, and community outreach."
+  },
+  {
+    "id": 320,
+    "title": "Media Coverage",
+    "category": "Media",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Media/WhatsApp%20Image%202022-06-25%20at%202.50.25%20PM.jpeg",
+    "description": "Swadeep Shikshan Vikas Sanstha media coverage, press clippings, and community outreach."
+  },
+  {
+    "id": 321,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/011bc9c3-263c-4e09-a5b1-c4058c5c0e58.JPG",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 322,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/39f57b93-09f4-49a2-95b8-f9d7e614e65e.JPG",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 323,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/6af6893b-d9bf-4787-aac0-0d7b0069f2ef.JPG",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 324,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/e54e83aa-0875-48fa-9023-0c9737784f5a.JPG",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 325,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/ed58a989-8008-4d0e-8d46-bc8ca76d2a8b.JPG",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
     "id": 171,
     "title": "Media Coverage",
     "category": "Media",
