@@ -17,9 +17,9 @@ import {
 } from "@/components/ui/Icons";
 import DocumentPreviewModal, { PreviewDocument } from "@/components/ui/DocumentPreviewModal";
 
-/* ─── 5 Verified Original Publications with Authentic Cover Images ─── */
+/* ─── 12 Verified Original Publications with Authentic Cover Images ─── */
 const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
-  groupCategory: "storybooks" | "manuals";
+  groupCategory: "education" | "health" | "livelihood" | "others";
   groupCategoryEn: string;
   coverImage?: string;
   badgeEn: string;
@@ -30,8 +30,8 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     
     category: "Child Health & Storytelling",
     
-    groupCategory: "storybooks",
-    groupCategoryEn: "Storybooks & Children's Literature",
+    groupCategory: "health",
+    groupCategoryEn: "Health",
     
     size: "12.76 MB",
     fileUrl: "/publications/Story-Book-Arti-Tooth-Fairy.pdf",
@@ -48,8 +48,8 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     
     category: "Pedagogy & Healthcare",
     
-    groupCategory: "manuals",
-    groupCategoryEn: "Teaching & Training Manuals",
+    groupCategory: "health",
+    groupCategoryEn: "Health",
     
     size: "1.31 MB",
     fileUrl: "/publications/DH-TLM-book-English.pdf",
@@ -66,8 +66,8 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     
     category: "Early Childhood Literature",
     
-    groupCategory: "storybooks",
-    groupCategoryEn: "Storybooks & Children's Literature",
+    groupCategory: "education",
+    groupCategoryEn: "Education",
     
     size: "1.67 MB",
     fileUrl: "/publications/Ma-no-Prem-Poem-book-asha.pdf",
@@ -84,8 +84,8 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     
     category: "Poetry & Literature",
     
-    groupCategory: "storybooks",
-    groupCategoryEn: "Storybooks & Children's Literature",
+    groupCategory: "education",
+    groupCategoryEn: "Education",
     
     size: "0.09 MB",
     fileUrl: "/publications/Ma-no-Prem-Poem-book-asha-makvana.pdf",
@@ -102,8 +102,8 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     
     category: "Governance & SOPs",
     
-    groupCategory: "manuals",
-    groupCategoryEn: "Teaching & Training Manuals",
+    groupCategory: "others",
+    groupCategoryEn: "Others",
     
     size: "0.67 MB",
     fileUrl: "/publications/organizational-manual-swadeep-18.04.23.pdf",
@@ -118,8 +118,8 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     id: "pub-children-activity-1",
     title: "Children Activity Book – Part 1",
     category: "Early Childhood Activity",
-    groupCategory: "storybooks",
-    groupCategoryEn: "Storybooks & Children's Literature",
+    groupCategory: "education",
+    groupCategoryEn: "Education",
     size: "4.57 MB",
     fileUrl: "/publications/Children-Activity-book-1.pdf",
     coverImage: "/publications/covers/Children-Activity-book-1.jpg",
@@ -131,8 +131,8 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     id: "pub-children-activity-2",
     title: "Children Activity Book – Part 2",
     category: "Early Childhood Activity",
-    groupCategory: "storybooks",
-    groupCategoryEn: "Storybooks & Children's Literature",
+    groupCategory: "education",
+    groupCategoryEn: "Education",
     size: "4.64 MB",
     fileUrl: "/publications/Children-Activity-book-2.pdf",
     coverImage: "/publications/covers/Children-Activity-book-2.jpg",
@@ -144,8 +144,8 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     id: "pub-ramta-ramata",
     title: "Ramta-Ramata Activity Book",
     category: "Play-Based Learning",
-    groupCategory: "storybooks",
-    groupCategoryEn: "Storybooks & Children's Literature",
+    groupCategory: "education",
+    groupCategoryEn: "Education",
     size: "4.57 MB",
     fileUrl: "/publications/Ramta-Ramata-book.pdf",
     coverImage: "/publications/covers/Ramta-Ramata-book.jpg",
@@ -157,8 +157,8 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     id: "pub-dh-compiled",
     title: "Dental Health Activity by Children (Compiled)",
     category: "Child Health & Storytelling",
-    groupCategory: "manuals",
-    groupCategoryEn: "Teaching & Training Manuals",
+    groupCategory: "health",
+    groupCategoryEn: "Health",
     size: "12.60 MB",
     fileUrl: "/publications/DH-Activity-by-Children-Compiled.pdf",
     coverImage: "/publications/covers/DH-Activity-by-Children-Compiled.jpg",
@@ -170,8 +170,8 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     id: "pub-iec-dh",
     title: "IEC Materials – Dental Health Project",
     category: "Pedagogy & Healthcare",
-    groupCategory: "manuals",
-    groupCategoryEn: "Teaching & Training Manuals",
+    groupCategory: "health",
+    groupCategoryEn: "Health",
     size: "1.74 MB",
     fileUrl: "/publications/IEC-materials-DH-Project.pdf",
     coverImage: "/publications/covers/IEC-materials-DH-Project.jpg",
@@ -182,9 +182,9 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
   {
     id: "pub-lamp",
     title: "LAMP Project Publication",
-    category: "Education & Livelihood",
-    groupCategory: "manuals",
-    groupCategoryEn: "Teaching & Training Manuals",
+    category: "Education & Mentoring",
+    groupCategory: "education",
+    groupCategoryEn: "Education",
     size: "2.63 MB",
     fileUrl: "/publications/Lamp-Project.pdf",
     coverImage: "/publications/covers/Lamp-Project.jpg",
@@ -196,14 +196,41 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     id: "pub-sagarmitra",
     title: "Sagarmitra Introductory Booklet",
     category: "Coastal Livelihood & Fisheries",
-    groupCategory: "manuals",
-    groupCategoryEn: "Teaching & Training Manuals",
+    groupCategory: "livelihood",
+    groupCategoryEn: "Livelihood",
     size: "21.85 MB",
     fileUrl: "/publications/Sagarmitra-Introductory-booklet.pdf",
     coverImage: "/publications/covers/Sagarmitra-Introductory-booklet.jpg",
     badgeEn: "Coastal Program",
     description:
       "Introductory guide to Swadeep's coastal community empowerment, marine safety, and fishermen livelihood initiatives.",
+  },
+];
+
+const PUBLICATION_SECTIONS: {
+  key: "education" | "health" | "livelihood" | "others";
+  label: string;
+  subtitle: string;
+}[] = [
+  {
+    key: "education",
+    label: "Education",
+    subtitle: "Activity books, Gujarati rhymes, poem collections, and LAMP education booklets.",
+  },
+  {
+    key: "health",
+    label: "Health",
+    subtitle: "Dental hygiene storybooks, educator TLMs, IEC toolkits, and student health compilations.",
+  },
+  {
+    key: "livelihood",
+    label: "Livelihood",
+    subtitle: "Coastal community empowerment and fishermen livelihood booklets.",
+  },
+  {
+    key: "others",
+    label: "Others",
+    subtitle: "Organizational manuals, governance guidelines, and institutional publications.",
   },
 ];
 
@@ -341,30 +368,19 @@ export default function PublicationsPage() {
   // Featured publication: "Story Book: Arti & The Tooth Fairy"
   const featuredPublication = OFFICIAL_PUBLICATIONS[0];
 
-  // Simplified natural category filters
+  // Thematic category filters: 1. Education, 2. Health, 3. Livelihood, 4. Others
   const filterTabs = useMemo(() => {
-    const storyCount = OFFICIAL_PUBLICATIONS.filter((p) => p.groupCategory === "storybooks").length;
-    const manualCount = OFFICIAL_PUBLICATIONS.filter((p) => p.groupCategory === "manuals").length;
-
     return [
       {
         key: "All",
         labelEn: "All Publications",
-        
         count: OFFICIAL_PUBLICATIONS.length,
       },
-      {
-        key: "storybooks",
-        labelEn: "Storybooks & Literature",
-        
-        count: storyCount,
-      },
-      {
-        key: "manuals",
-        labelEn: "Teaching & Training Manuals",
-        
-        count: manualCount,
-      },
+      ...PUBLICATION_SECTIONS.map((section) => ({
+        key: section.key,
+        labelEn: section.label,
+        count: OFFICIAL_PUBLICATIONS.filter((p) => p.groupCategory === section.key).length,
+      })),
     ];
   }, []);
 
@@ -638,20 +654,48 @@ export default function PublicationsPage() {
         </section>
 
         {/* ════════════════════════════════════
-            4. PUBLICATION CARDS GRID (ALL 5)
+            4. SECTIONED PUBLICATION CARDS (EDUCATION, HEALTH, LIVELIHOOD, OTHERS)
         ════════════════════════════════════ */}
-        <section aria-label="Publications Grid">
+        <section aria-label="Publications Grid" className="space-y-12">
           {filteredPublications.length > 0 ? (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
-              {filteredPublications.map((pub) => (
-                <PublicationCard
-                  key={pub.id}
-                  pub={pub}
-                  onPreview={(d) => setPreviewDoc(d)}
-                  isGujarati={isGujarati}
-                />
-              ))}
-            </div>
+            PUBLICATION_SECTIONS.map((section, idx) => {
+              const sectionItems = filteredPublications.filter(
+                (p) => p.groupCategory === section.key
+              );
+              if (sectionItems.length === 0) return null;
+
+              return (
+                <div key={section.key} className="space-y-5">
+                  <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 border-b border-forest/10 pb-3">
+                    <div>
+                      <span className="text-[11px] font-bold uppercase tracking-widest text-[#F47B2A] font-mono">
+                        {`0${idx + 1} • CATEGORY`}
+                      </span>
+                      <h3 className="font-heading text-xl sm:text-2xl font-extrabold text-[#0B3025]">
+                        {section.label}
+                      </h3>
+                      <p className="text-xs sm:text-sm text-neutral-600 font-body">
+                        {section.subtitle}
+                      </p>
+                    </div>
+                    <span className="inline-flex items-center px-3 py-1 rounded-full bg-[#0B3025]/5 text-[#0B3025] text-xs font-bold shrink-0 self-start sm:self-auto">
+                      {sectionItems.length} {sectionItems.length === 1 ? "Publication" : "Publications"}
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+                    {sectionItems.map((pub) => (
+                      <PublicationCard
+                        key={pub.id}
+                        pub={pub}
+                        onPreview={(d) => setPreviewDoc(d)}
+                        isGujarati={isGujarati}
+                      />
+                    ))}
+                  </div>
+                </div>
+              );
+            })
           ) : (
             <div className="p-12 sm:p-16 rounded-2xl bg-white border border-dashed border-neutral-300 text-center space-y-4">
               <div className="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center mx-auto">
