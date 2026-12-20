@@ -193,10 +193,21 @@ export default function GalleryPage() {
   const [searchQuery, setSearchQuery] = useState("");
   const [activeItem, setActiveItem] = useState<GalleryItem | null>(null);
   const [displayLimit, setDisplayLimit] = useState(PAGE_SIZE);
+  const [items, setItems] = useState<GalleryItem[]>(GALLERY_ITEMS);
+
+  // Shuffle gallery photos on every page reload (client-side to avoid hydration mismatch)
+  useEffect(() => {
+    const copy = [...GALLERY_ITEMS];
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    setItems(copy);
+  }, []);
 
   useEffect(() => {
     setDisplayLimit(PAGE_SIZE);
-  }, [selectedCategory, searchQuery]);
+  }, [items, selectedCategory, searchQuery]);
 
   useEffect(() => {
     if (!activeItem) return;
@@ -209,7 +220,7 @@ export default function GalleryPage() {
 
   const filteredItems = useMemo(() => {
     const q = searchQuery.toLowerCase().trim();
-    return GALLERY_ITEMS.filter((item) => {
+    return items.filter((item) => {
       const matchesCategory =
         selectedCategory === "All" || item.category === selectedCategory;
       if (!matchesCategory) return false;
@@ -224,7 +235,7 @@ export default function GalleryPage() {
         (item.description && item.description.toLowerCase().includes(q))
       );
     });
-  }, [selectedCategory, searchQuery]);
+  }, [items, selectedCategory, searchQuery]);
 
   const displayedItems = filteredItems.slice(0, displayLimit);
   const hasMore = displayLimit < filteredItems.length;
