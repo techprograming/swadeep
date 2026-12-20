@@ -4,7 +4,7 @@ import React, { useState, useEffect, useCallback, useRef, useMemo } from "react"
 import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
-import { SearchIcon, YoutubeIcon, HeartIcon } from "@/components/ui/Icons";
+import { YoutubeIcon, HeartIcon } from "@/components/ui/Icons";
 import {
   GALLERY_ITEMS,
   CATEGORIES,
@@ -190,7 +190,6 @@ function Lightbox({
 export default function GalleryPage() {
   const { isGujarati } = useLanguage();
   const [selectedCategory, setSelectedCategory] = useState<GalleryCategory>("All");
-  const [searchQuery, setSearchQuery] = useState("");
   const [activeItem, setActiveItem] = useState<GalleryItem | null>(null);
   const [displayLimit, setDisplayLimit] = useState(PAGE_SIZE);
   const [items, setItems] = useState<GalleryItem[]>(GALLERY_ITEMS);
@@ -207,7 +206,7 @@ export default function GalleryPage() {
 
   useEffect(() => {
     setDisplayLimit(PAGE_SIZE);
-  }, [items, selectedCategory, searchQuery]);
+  }, [selectedCategory]);
 
   useEffect(() => {
     if (!activeItem) return;
@@ -219,23 +218,9 @@ export default function GalleryPage() {
   }, [activeItem]);
 
   const filteredItems = useMemo(() => {
-    const q = searchQuery.toLowerCase().trim();
-    return items.filter((item) => {
-      const matchesCategory =
-        selectedCategory === "All" || item.category === selectedCategory;
-      if (!matchesCategory) return false;
-      if (!q) return true;
-
-      const catEn = CATEGORY_LABELS[item.category]?.en.toLowerCase() ?? "";
-      return (
-        item.title.toLowerCase().includes(q) ||
-        (item.location && item.location.toLowerCase().includes(q)) ||
-        item.category.toLowerCase().includes(q) ||
-        catEn.includes(q) ||
-        (item.description && item.description.toLowerCase().includes(q))
-      );
-    });
-  }, [items, selectedCategory, searchQuery]);
+    if (selectedCategory === "All") return items;
+    return items.filter((item) => item.category === selectedCategory);
+  }, [items, selectedCategory]);
 
   const displayedItems = filteredItems.slice(0, displayLimit);
   const hasMore = displayLimit < filteredItems.length;
@@ -277,7 +262,7 @@ export default function GalleryPage() {
       </header>
 
       <div className="container-wide max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10 space-y-8 sm:space-y-10">
-        {/* Horizontal Category Navigation & Minimal Search */}
+        {/* Horizontal Category Navigation */}
         <section
           id="gallery-grid"
           className="scroll-mt-32 border-b border-forest/10 pb-3"
@@ -310,36 +295,9 @@ export default function GalleryPage() {
               })}
             </nav>
 
-            <div className="flex items-center gap-4 shrink-0">
-              <div className="relative w-full sm:w-56">
-                <SearchIcon
-                  size={15}
-                  className="absolute left-0 top-1/2 -translate-y-1/2 text-charcoal/40 pointer-events-none"
-                />
-                <input
-                  type="text"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  aria-label={"Search photos"}
-                  placeholder={"Search..."}
-                  className="w-full pl-6 pr-6 py-1.5 bg-transparent border-b border-forest/15 focus:border-[#0B3025] text-xs sm:text-sm text-[#0B3025] placeholder:text-charcoal/40 focus:outline-none transition-colors"
-                />
-                {searchQuery && (
-                  <button
-                    type="button"
-                    onClick={() => setSearchQuery("")}
-                    className="absolute right-0 top-1/2 -translate-y-1/2 text-charcoal/50 hover:text-charcoal text-xs p-1"
-                    aria-label="Clear search"
-                  >
-                    ✕
-                  </button>
-                )}
-              </div>
-
-              <span className="text-xs font-mono text-charcoal/50 shrink-0">
-                {filteredItems.length}
-              </span>
-            </div>
+            <span className="text-xs font-mono text-charcoal/50 shrink-0">
+              {filteredItems.length}
+            </span>
           </div>
         </section>
 
@@ -352,10 +310,7 @@ export default function GalleryPage() {
               </p>
               <button
                 type="button"
-                onClick={() => {
-                  setSelectedCategory("All");
-                  setSearchQuery("");
-                }}
+                onClick={() => setSelectedCategory("All")}
                 className="px-5 py-2 rounded-full border border-[#0B3025]/25 text-[#0B3025] hover:bg-[#0B3025] hover:text-white text-xs font-semibold transition-colors"
               >
                 {"All Photos"}
