@@ -17,7 +17,7 @@ import {
 } from "@/components/ui/Icons";
 import DocumentPreviewModal, { PreviewDocument } from "@/components/ui/DocumentPreviewModal";
 
-/* ─── 12 Verified Original Publications with Authentic Cover Images ─── */
+/* ─── 13 Verified Original Publications with Authentic Cover Images ─── */
 const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
   groupCategory: "education" | "health" | "livelihood" | "others";
   groupCategoryEn: string;
@@ -204,6 +204,19 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     badgeEn: "Coastal Program",
     description:
       "Introductory guide to Swadeep's coastal community empowerment, marine safety, and fishermen livelihood initiatives.",
+  },
+  {
+    id: "pub-brochure",
+    title: "Swadeep Organizational Brochure",
+    category: "Organizational Overview",
+    groupCategory: "others",
+    groupCategoryEn: "Others",
+    size: "2.74 MB",
+    fileUrl: "/brochure/swadeep-brochure.pdf",
+    coverImage: "/publications/covers/swadeep-brochure.jpg",
+    badgeEn: "Official Brochure",
+    description:
+      "Official organizational brochure introducing Swadeep Shikshan Vikas Sanstha's mission, thematic programs, partnerships, and grassroots impact across Gujarat.",
   },
 ];
 
