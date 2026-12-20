@@ -17,7 +17,7 @@ import {
 } from "@/components/ui/Icons";
 import DocumentPreviewModal, { PreviewDocument } from "@/components/ui/DocumentPreviewModal";
 
-/* ─── 13 Verified Original Publications with Authentic Cover Images ─── */
+/* ─── 12 Verified Original Publications with Authentic Cover Images ─── */
 const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
   groupCategory: "education" | "health" | "livelihood" | "others";
   groupCategoryEn: string;
@@ -66,8 +66,8 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     
     category: "Early Childhood Literature",
     
-    groupCategory: "education",
-    groupCategoryEn: "Education",
+    groupCategory: "others",
+    groupCategoryEn: "Others",
     
     size: "1.67 MB",
     fileUrl: "/publications/Ma-no-Prem-Poem-book-asha.pdf",
@@ -84,8 +84,8 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     
     category: "Poetry & Literature",
     
-    groupCategory: "education",
-    groupCategoryEn: "Education",
+    groupCategory: "others",
+    groupCategoryEn: "Others",
     
     size: "0.09 MB",
     fileUrl: "/publications/Ma-no-Prem-Poem-book-asha-makvana.pdf",
@@ -139,19 +139,6 @@ const OFFICIAL_PUBLICATIONS: (PreviewDocument & {
     badgeEn: "Activity Book 2",
     description:
       "Continuation workbook featuring interactive puzzles, counting games, and creative skill-building tasks for primary learners.",
-  },
-  {
-    id: "pub-ramta-ramata",
-    title: "Ramta-Ramata Activity Book",
-    category: "Play-Based Learning",
-    groupCategory: "education",
-    groupCategoryEn: "Education",
-    size: "4.57 MB",
-    fileUrl: "/publications/Ramta-Ramata-book.pdf",
-    coverImage: "/publications/covers/Ramta-Ramata-book.jpg",
-    badgeEn: "Play & Learn",
-    description:
-      "Playful Gujarati learning-by-doing booklet designed to spark curiosity and joyful classroom engagement.",
   },
   {
     id: "pub-dh-compiled",
