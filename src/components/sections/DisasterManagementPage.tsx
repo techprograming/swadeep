@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useRef, useCallback, useMemo } from "react";
+import React, { useState, useEffect, useCallback, useMemo } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { PROGRAMS_DATA } from "@/lib/programsData";
@@ -93,65 +93,6 @@ const TIMELINE_EVENTS: TimelineEvent[] = [
     image: "/img/Disater/IMG20210527160205.jpg",
   },
 ];
-
-/* ─── Subtle Count-Up Metric Display ─── */
-function AnimatedMetric({ value }: { value: string }) {
-  const [display, setDisplay] = useState(value);
-  const ref = useRef<HTMLDivElement>(null);
-  const hasAnimated = useRef(false);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-
-    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReduced) return;
-
-    const numericMatch = value.match(/^([\d,]+)(\+?)$/);
-    if (!numericMatch) return;
-
-    const rawDigits = numericMatch[1].replace(/,/g, "");
-    const target = parseInt(rawDigits, 10);
-    const suffix = numericMatch[2] || "";
-    const usesIndianGrouping = value.includes("1,00,000");
-
-    const formatNum = (n: number) => {
-      if (usesIndianGrouping) {
-        return n.toLocaleString("en-IN") + suffix;
-      }
-      return n.toLocaleString("en-US") + suffix;
-    };
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting && !hasAnimated.current) {
-          hasAnimated.current = true;
-          const duration = 900;
-          const start = performance.now();
-          const step = (now: number) => {
-            const progress = Math.min(1, (now - start) / duration);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            const current = Math.round(target * eased);
-            setDisplay(progress >= 1 ? value : formatNum(current));
-            if (progress < 1) requestAnimationFrame(step);
-          };
-          requestAnimationFrame(step);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.3 }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [value]);
-
-  return (
-    <div ref={ref} className="font-heading text-3xl sm:text-4xl font-black text-[#F47B2A] tracking-tight">
-      {display}
-    </div>
-  );
-}
 
 export default function DisasterManagementPage() {
   const { t } = useLanguage();
@@ -292,43 +233,7 @@ export default function DisasterManagementPage() {
 
       <div className="container-wide section-padding max-w-6xl mx-auto py-12 sm:py-16 space-y-16">
         {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 2: IMPACT STATISTICS DASHBOARD
-        ═══════════════════════════════════════════════════════════════════════ */}
-        <section aria-labelledby="disaster-stats-heading" className="space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-            <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-                KEY RELIEF METRICS
-              </span>
-              <h2
-                id="disaster-stats-heading"
-                className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025] mt-1"
-              >
-                Emergency Response Snapshot
-              </h2>
-            </div>
-            <p className="text-xs text-[#64716A] font-medium">
-              Reporting Scope: {program.targetGroupsAndScope.reportingPeriod}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {program.statsBanner.map((stat, idx) => (
-              <div
-                key={idx}
-                className="bg-white rounded-2xl p-6 border border-[#DCE7DF] shadow-xs hover:shadow-md transition-shadow space-y-1.5"
-              >
-                <AnimatedMetric value={stat.value} />
-                <p className="font-heading text-sm font-bold text-[#0B3025]">
-                  {stat.label}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 3: INTERACTIVE CHRONOLOGICAL DISASTER RESPONSE TIMELINE
+            SECTION 2: INTERACTIVE HORIZONTAL MILESTONE TIMELINE (2001 – 2021)
         ═══════════════════════════════════════════════════════════════════════ */}
         <section
           aria-labelledby="disaster-timeline-heading"
@@ -364,7 +269,15 @@ export default function DisasterManagementPage() {
                 <button
                   key={btn.key}
                   type="button"
-                  onClick={() => setTimelineFilter(btn.key as "all" | "swadeep" | "leadership")}
+                  onClick={() => {
+                    const nextFilter = btn.key as "all" | "swadeep" | "leadership";
+                    setTimelineFilter(nextFilter);
+                    const firstMatch =
+                      nextFilter === "all"
+                        ? TIMELINE_EVENTS[0]
+                        : TIMELINE_EVENTS.find((e) => e.type === nextFilter);
+                    if (firstMatch) setSelectedEventId(firstMatch.id);
+                  }}
                   aria-pressed={timelineFilter === btn.key}
                   className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-colors ${
                     timelineFilter === btn.key
@@ -378,98 +291,129 @@ export default function DisasterManagementPage() {
             </div>
           </div>
 
-          {/* Vertical Chronological Timeline */}
-          <div className="relative pl-6 sm:pl-8 border-l-2 border-[#DCE7DF] space-y-6">
-            {filteredTimeline.map((event) => {
-              const isSelected = selectedEventId === event.id;
-              return (
-                <div key={event.id} className="relative">
-                  {/* Timeline Node */}
-                  <span
-                    className={`absolute -left-[31px] sm:-left-[39px] top-4 w-4 h-4 rounded-full border-2 border-white shadow-xs transition-colors ${
-                      event.type === "swadeep" ? "bg-[#F47B2A]" : "bg-[#174B38]"
-                    }`}
-                    aria-hidden="true"
-                  />
-
+          {/* Horizontal Year Stepper Rail */}
+          <div className="relative">
+            <div
+              className="hidden md:block absolute top-5 left-4 right-4 h-0.5 bg-[#DCE7DF]"
+              aria-hidden="true"
+            />
+            <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-3 relative z-10">
+              {filteredTimeline.map((event) => {
+                const isSelected = selectedEventId === event.id;
+                return (
                   <button
+                    key={event.id}
                     type="button"
                     onClick={() => setSelectedEventId(event.id)}
-                    aria-expanded={isSelected}
-                    className={`w-full text-left rounded-2xl p-5 border transition-all ${
+                    aria-pressed={isSelected}
+                    className={`group flex flex-col items-start md:items-center text-left md:text-center p-3 rounded-2xl border transition-all ${
                       isSelected
-                        ? "bg-[#0B3025] text-white border-[#0B3025] shadow-md"
-                        : "bg-[#F8F7F2]/70 hover:bg-white text-[#202B26] border-[#DCE7DF]"
+                        ? "bg-[#0B3025] text-white border-[#0B3025] shadow-md -translate-y-0.5"
+                        : "bg-[#F8F7F2] hover:bg-white text-[#202B26] border-[#DCE7DF]"
                     }`}
                   >
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <div className="flex flex-wrap items-center gap-2.5">
-                        <span
-                          className={`px-2.5 py-0.5 rounded-full text-xs font-mono font-bold ${
-                            isSelected
-                              ? "bg-[#F47B2A] text-white"
-                              : "bg-[#0B3025] text-white"
-                          }`}
-                        >
-                          {event.year}
-                        </span>
-                        <h3
-                          className={`font-heading text-base sm:text-lg font-bold ${
-                            isSelected ? "text-white" : "text-[#0B3025]"
-                          }`}
-                        >
-                          {event.title}
-                        </h3>
-                      </div>
+                    <span
+                      className={`px-2.5 py-0.5 rounded-full text-xs font-mono font-bold mb-2 ${
+                        isSelected
+                          ? "bg-[#F47B2A] text-white"
+                          : "bg-[#0B3025] text-white"
+                      }`}
+                    >
+                      {event.year}
+                    </span>
+                    <span
+                      className={`font-heading text-xs font-bold leading-snug line-clamp-2 ${
+                        isSelected ? "text-white" : "text-[#0B3025]"
+                      }`}
+                    >
+                      {event.title}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
 
-                      <span
-                        className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold ${
-                          isSelected
-                            ? "bg-white/15 text-white"
-                            : event.type === "swadeep"
-                            ? "bg-amber-50 text-[#F47B2A] border border-amber-200"
-                            : "bg-white text-[#174B38] border border-[#DCE7DF]"
-                        }`}
-                      >
-                        {event.badge}
+          {/* Selected Milestone Spotlight Card */}
+          {(() => {
+            const currentIdx = Math.max(
+              0,
+              filteredTimeline.findIndex((e) => e.id === selectedEventId)
+            );
+            const activeEvent = filteredTimeline[currentIdx] || filteredTimeline[0];
+            if (!activeEvent) return null;
+
+            return (
+              <div className="rounded-2xl bg-gradient-to-br from-[#0B3025] to-[#174B38] text-white p-6 sm:p-8 shadow-md grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                <div className={`${activeEvent.image ? "lg:col-span-7" : "lg:col-span-12"} space-y-4`}>
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex flex-wrap items-center gap-2.5">
+                      <span className="px-3 py-1 rounded-full bg-[#F47B2A] text-white text-xs font-mono font-bold">
+                        {activeEvent.year}
+                      </span>
+                      <span className="px-3 py-1 rounded-full bg-white/10 border border-white/20 text-white text-xs font-semibold">
+                        {activeEvent.badge}
                       </span>
                     </div>
 
-                    <p
-                      className={`text-xs font-medium mt-1.5 ${
-                        isSelected ? "text-white/75" : "text-[#64716A]"
-                      }`}
-                    >
-                      {event.location}
-                    </p>
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const prev =
+                            filteredTimeline[
+                              (currentIdx - 1 + filteredTimeline.length) % filteredTimeline.length
+                            ];
+                          if (prev) setSelectedEventId(prev.id);
+                        }}
+                        aria-label="Previous disaster milestone"
+                        className="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-xs font-bold transition-colors"
+                      >
+                        ← Prev
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const next =
+                            filteredTimeline[(currentIdx + 1) % filteredTimeline.length];
+                          if (next) setSelectedEventId(next.id);
+                        }}
+                        aria-label="Next disaster milestone"
+                        className="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-xs font-bold transition-colors"
+                      >
+                        Next →
+                      </button>
+                    </div>
+                  </div>
 
-                    {isSelected && (
-                      <div className="mt-4 pt-4 border-t border-white/15 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
-                        <p
-                          className={`text-sm leading-relaxed ${
-                            event.image ? "md:col-span-8" : "md:col-span-12"
-                          } text-white/90`}
-                        >
-                          {event.summary}
-                        </p>
-                        {event.image && (
-                          <div className="md:col-span-4 relative aspect-[16/10] rounded-xl overflow-hidden border border-white/15">
-                            <Image
-                              src={event.image}
-                              alt={event.title}
-                              fill
-                              sizes="300px"
-                              className="object-cover"
-                            />
-                          </div>
-                        )}
-                      </div>
-                    )}
-                  </button>
+                  <div>
+                    <h3 className="font-heading text-2xl sm:text-3xl font-extrabold text-white">
+                      {activeEvent.title}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-[#F47B2A] font-semibold mt-1">
+                      {activeEvent.location}
+                    </p>
+                  </div>
+
+                  <p className="font-body text-sm sm:text-base text-white/90 leading-relaxed">
+                    {activeEvent.summary}
+                  </p>
                 </div>
-              );
-            })}
-          </div>
+
+                {activeEvent.image && (
+                  <div className="lg:col-span-5 relative aspect-[16/10] rounded-2xl overflow-hidden border border-white/15 shadow-lg">
+                    <Image
+                      src={activeEvent.image}
+                      alt={activeEvent.title}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 400px"
+                      className="object-cover"
+                    />
+                  </div>
+                )}
+              </div>
+            );
+          })()}
 
           <p className="font-body text-sm sm:text-base text-[#202B26]/85 leading-relaxed bg-[#F8F7F2] p-5 rounded-2xl border border-[#DCE7DF]">
             Apart from this, Swadeep has been actively working in the underserviced areas during latest calamities Gujarat and U/T Dadra Nagar Haveli has faced in last some years. These activities were performed with the support of some social groups and individuals. The major highlights of work are as below:
