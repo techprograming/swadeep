@@ -44,13 +44,6 @@ const EQUIPMENT_CARDS = [
       "Durable waterproof tarpaulins provide clean surfaces for sorting and drying fish and protect catches and shelters from sudden rain.",
   },
   {
-    title: "Toilet facility",
-    image: "/img/Livelihood/Swadeep-Shikshan-Vikas-Sanstha-Fishries-1-400x300.jpg",
-    alt: "Coastal fishermen settlement basic amenities",
-    description:
-      "Sanitation and toilet facilities at coastal settlements improve daily hygiene, dignity, and community health for fishing families.",
-  },
-  {
     title: "Individual first aid box",
     image: "/images/programs/individual-first-aid-box.jpg",
     alt: "Individual first aid kit and ice box distribution",
