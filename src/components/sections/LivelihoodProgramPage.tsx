@@ -26,6 +26,72 @@ const FISHING_EQUIPMENT = [
   "Gloves",
 ];
 
+const EQUIPMENT_CARDS = [
+  {
+    title: "Ice box",
+    image: "/img/best-2025-26/livelihood-fisheries-bicycle-kit.jpg",
+    alt: "Insulated ice boxes for fishermen at Tragadi port",
+    description:
+      "Insulated ice boxes help fishermen preserve their fresh catch at sea and during transport, preventing spoilage and ensuring better market prices.",
+  },
+  {
+    title: "Solar dryer",
+    image: "/img/Livelihood/Swadeep-Shikshan-Vikas-Sanstha-Fishries-13-400x300.jpg",
+    alt: "Hygienic solar fish drying setup",
+    description:
+      "Clean solar drying setups protect fish from dust, sand, and contamination while speeding up drying time for higher-quality dried fish.",
+  },
+  {
+    title: "Solar boat light",
+    image: "/img/Livelihood/Swadeep-Shikshan-Vikas-Sanstha-Fishries-12-400x300.jpg",
+    alt: "Fishing boat equipped for coastal operations",
+    description:
+      "Reliable solar-powered boat lights improve visibility and safety during early-morning and night fishing trips without fuel costs.",
+  },
+  {
+    title: "Tarpaulin",
+    image: "/img/Livelihood/Swadeep-Shikshan-Vikas-Sanstha-Fishries-10-400x300.jpg",
+    alt: "Tarpaulin distribution to fishing community",
+    description:
+      "Durable waterproof tarpaulins provide clean surfaces for sorting and drying fish and protect catches and shelters from sudden rain.",
+  },
+  {
+    title: "Toilet facility",
+    image: "/img/Livelihood/Swadeep-Shikshan-Vikas-Sanstha-Fishries-1-400x300.jpg",
+    alt: "Coastal fishermen settlement basic amenities",
+    description:
+      "Sanitation and toilet facilities at coastal settlements improve daily hygiene, dignity, and community health for fishing families.",
+  },
+  {
+    title: "Individual first aid box",
+    image: "/img/Livelihood/Swadeep-Shikshan-Vikas-Sanstha-Fishries-7-400x300.jpg",
+    alt: "Individual first aid kit and ice box distribution",
+    description:
+      "Compact personal first-aid kits equip fishermen to treat minor cuts, burns, and injuries immediately while working on shore or at sea.",
+  },
+  {
+    title: "Boat first aid box",
+    image: "/img/Livelihood/Swadeep-Shikshan-Vikas-Sanstha-Fishries-8-400x300.jpg",
+    alt: "Fishermen crew aboard fishing boat",
+    description:
+      "On-board marine first-aid boxes ensure fishing crews have essential emergency medical supplies readily available during deep-sea voyages.",
+  },
+  {
+    title: "Instruments for packaging",
+    image: "/img/Livelihood/Swadeep-Shikshan-Vikas-Sanstha-Fishries-11-400x300.jpg",
+    alt: "Neatly packaged dried fish bundles",
+    description:
+      "Proper weighing, sealing, and packaging tools help fishermen and women's groups brand and sell hygienic, market-ready fish products.",
+  },
+  {
+    title: "Gloves",
+    image: "/img/Livelihood/WhatsApp%20Image%202026-12-15%20at%2010.09.42%20PM11.jpeg",
+    alt: "Women sorting and handling fish safely",
+    description:
+      "Protective hand gloves safeguard workers from sharp fins, salt water, and infections while keeping fish handling clean and hygienic.",
+  },
+];
+
 const SHG_TOPICS = [
   "Fish drying",
   "Formation of micro enterprise",
@@ -369,6 +435,50 @@ export default function LivelihoodProgramPage() {
         </section>
 
 
+
+        {/* ═══════════════════════════════════════════════════════════════════════
+            SECTION 8: EQUIPMENT & BASIC AMENITIES CARDS
+        ═══════════════════════════════════════════════════════════════════════ */}
+        <section id="equipment-cards" aria-labelledby="equipment-cards-heading" className="scroll-mt-28 space-y-6">
+          <div className="space-y-2">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
+              TRAGADI PORT SUPPORT
+            </span>
+            <h2
+              id="equipment-cards-heading"
+              className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]"
+            >
+              Equipment &amp; Basic Amenities Provided
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {EQUIPMENT_CARDS.map((card) => (
+              <article
+                key={card.title}
+                className="bg-white rounded-3xl overflow-hidden border border-[#DCE7DF] shadow-xs hover:shadow-md transition-all flex flex-col group"
+              >
+                <div className="relative aspect-[16/10] w-full bg-[#F8F7F2] overflow-hidden">
+                  <Image
+                    src={card.image}
+                    alt={card.alt}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+                <div className="p-6 space-y-2 flex-1 flex flex-col">
+                  <h3 className="font-heading text-lg font-extrabold text-[#0B3025]">
+                    {card.title}
+                  </h3>
+                  <p className="font-body text-sm text-[#202B26]/80 leading-relaxed">
+                    {card.description}
+                  </p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
 
         {/* ═══════════════════════════════════════════════════════════════════════
             SECTION 9: COLLABORATION CTA
