@@ -642,35 +642,42 @@ export default function ProgramDetailPage() {
             {/* 1. Disaster Experience & Images */}
             <section className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-forest/10 space-y-8">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                <div className="lg:col-span-6 space-y-4">
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
-                    DISASTER RESPONSE TRACK RECORD
-                  </span>
-                  <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
-                    Field Experience Across Major Calamities
-                  </h2>
-                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
-                    Director and Senior team members of Swadeep are having great experience of work in following disasters:
-                  </p>
-                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                    {[
-                      "Kutch earthquake - 2001",
-                      "Kashmir earthquake - 2005",
-                      "Nagapattanam Tsunami - 2004",
-                      "Surat & Navsari flood - 2006",
-                      "Koshi flood, Bihar - 2008",
-                      "COVID-19 Pandemic - 2020",
-                      "Tauktae cyclone – 2021",
-                    ].map((d) => (
-                      <li
-                        key={d}
-                        className="flex items-center space-x-2.5 p-3 rounded-xl bg-cream/70 border border-forest/10 text-sm font-semibold text-[#0B3025]"
-                      >
-                        <CheckCircleIcon size={16} className="text-[#F47B2A] shrink-0" />
-                        <span>{d}</span>
-                      </li>
-                    ))}
-                  </ul>
+                <div className="lg:col-span-6">
+                  <div className="bg-gradient-to-br from-[#0B3025] via-[#174B38] to-[#205943] text-white rounded-2xl p-6 sm:p-7 border-l-4 border-[#F47B2A] shadow-lg space-y-4">
+                    <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-white/10 px-3 py-1 rounded-full border border-white/15">
+                      DISASTER RESPONSE TRACK RECORD
+                    </span>
+                    <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-white">
+                      Field Experience Across Major Calamities
+                    </h2>
+                    <p className="font-body text-white/90 text-sm sm:text-base leading-relaxed font-medium">
+                      Director and Senior team members of Swadeep are having great experience of work in following disasters:
+                    </p>
+                    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+                      {[
+                        { name: "Kutch earthquake", year: "2001" },
+                        { name: "Kashmir earthquake", year: "2005" },
+                        { name: "Nagapattanam Tsunami", year: "2004" },
+                        { name: "Surat & Navsari flood", year: "2006" },
+                        { name: "Koshi flood, Bihar", year: "2008" },
+                        { name: "COVID-19 Pandemic", year: "2020" },
+                        { name: "Tauktae cyclone", year: "2021" },
+                      ].map((d) => (
+                        <li
+                          key={d.name}
+                          className="flex items-center justify-between gap-2 p-3 rounded-xl bg-white/10 border border-white/15 text-sm font-semibold text-white"
+                        >
+                          <span className="flex items-center gap-2 min-w-0">
+                            <CheckCircleIcon size={16} className="text-[#F47B2A] shrink-0" />
+                            <span className="truncate">{d.name}</span>
+                          </span>
+                          <span className="px-2 py-0.5 rounded-full bg-[#F47B2A] text-white text-[11px] font-mono font-bold shrink-0">
+                            {d.year}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
 
                 <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
