@@ -639,18 +639,6 @@ export default function ProgramDetailPage() {
 
             {/* 3. Key Rural & School Infrastructure Facilities (7 Parts) */}
             <section className="space-y-8">
-              <div className="text-center max-w-3xl mx-auto space-y-2">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
-                  KEY INFRASTRUCTURE FACILITIES
-                </span>
-                <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
-                  7 Facilities Built for Schools &amp; Villages
-                </h2>
-                <p className="font-body text-charcoal/80 text-sm sm:text-base leading-relaxed">
-                  Practical, everyday facilities that make schools welcoming and village life safer and healthier.
-                </p>
-              </div>
-
               <div className="flex flex-wrap justify-center gap-6">
                 {[
                   {
@@ -996,37 +984,6 @@ export default function ProgramDetailPage() {
         </section>
           </>
         )}
-
-        {/* Section D: Verified Outcomes */}
-        <section className="space-y-6">
-          <div className="text-center max-w-2xl mx-auto space-y-2">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-              {"VERIFIED FIELD IMPACT"}
-            </span>
-            <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
-              {"Verified Outcomes & Milestones"}
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {program.verifiedOutcomes.map((out, i) => (
-              <div
-                key={i}
-                className="bg-white p-6 rounded-3xl border border-forest/10 shadow-sm space-y-2 hover:shadow-md transition-shadow"
-              >
-                <div className="text-3xl font-black text-[#F47B2A]">
-                  {out.value}
-                </div>
-                <h4 className="font-heading font-bold text-base text-[#0B3025]">
-                  {out.metric}
-                </h4>
-                <p className="font-body text-xs sm:text-sm text-charcoal/70 leading-relaxed">
-                  {out.details}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
 
         {/* Section E: Related Videos from Official YouTube Channel */}
         {programVideos.length > 0 && (
