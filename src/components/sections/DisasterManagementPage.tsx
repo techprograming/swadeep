@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useMemo } from "react";
+import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { PROGRAMS_DATA } from "@/lib/programsData";
@@ -97,14 +97,6 @@ export default function DisasterManagementPage() {
   const { t } = useLanguage();
   const program = PROGRAMS_DATA.disaster;
 
-  const [timelineFilter, setTimelineFilter] = useState<"all" | "swadeep" | "leadership">("all");
-  const [selectedEventId, setSelectedEventId] = useState<string>("tauktae-2021");
-
-  const filteredTimeline = useMemo(() => {
-    if (timelineFilter === "all") return TIMELINE_EVENTS;
-    return TIMELINE_EVENTS.filter((e) => e.type === timelineFilter);
-  }, [timelineFilter]);
-
   return (
     <main id="main-content" className="pt-24 sm:pt-28 pb-20 bg-[#F8F7F2] min-h-screen">
       {/* ═══════════════════════════════════════════════════════════════════════
@@ -166,187 +158,68 @@ export default function DisasterManagementPage() {
 
       <div className="container-wide section-padding max-w-6xl mx-auto py-12 sm:py-16 space-y-16">
         {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 2: INTERACTIVE HORIZONTAL MILESTONE TIMELINE (2001 – 2021)
+            SECTION 2: FIELD EXPERIENCE ACROSS MAJOR CALAMITIES
         ═══════════════════════════════════════════════════════════════════════ */}
         <section
           aria-labelledby="disaster-timeline-heading"
           className="bg-white rounded-3xl p-6 sm:p-10 border border-[#DCE7DF] shadow-xs space-y-8"
         >
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-[#DCE7DF] pb-6">
-            <div className="max-w-2xl space-y-2">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-                DISASTER RESPONSE TIMELINE (2001 – 2021)
-              </span>
-              <h2
-                id="disaster-timeline-heading"
-                className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]"
-              >
-                Field Experience Across Major Calamities
-              </h2>
-              <p className="font-body text-sm sm:text-base text-[#202B26]/85 leading-relaxed">
-                Director and Senior team members of Swadeep are having great experience of work in following disasters:
-              </p>
-            </div>
-
-            {/* Interactive Timeline Filter */}
-            <div
-              role="group"
-              aria-label="Filter timeline events"
-              className="flex flex-wrap items-center gap-2 shrink-0"
-            >
-              {[
-                { key: "all", label: "All Events (7)" },
-                { key: "swadeep", label: "Swadeep Operations" },
-                { key: "leadership", label: "Leadership Track Record" },
-              ].map((btn) => (
-                <button
-                  key={btn.key}
-                  type="button"
-                  onClick={() => {
-                    const nextFilter = btn.key as "all" | "swadeep" | "leadership";
-                    setTimelineFilter(nextFilter);
-                    const firstMatch =
-                      nextFilter === "all"
-                        ? TIMELINE_EVENTS[0]
-                        : TIMELINE_EVENTS.find((e) => e.type === nextFilter);
-                    if (firstMatch) setSelectedEventId(firstMatch.id);
-                  }}
-                  aria-pressed={timelineFilter === btn.key}
-                  className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-colors ${
-                    timelineFilter === btn.key
-                      ? "bg-[#0B3025] text-white"
-                      : "bg-[#F8F7F2] text-[#202B26] hover:bg-[#DCE7DF]/60 border border-[#DCE7DF]"
-                  }`}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-7">
+              <div className="bg-gradient-to-br from-[#0B3025] via-[#174B38] to-[#205943] text-white rounded-2xl p-6 sm:p-8 border-l-4 border-[#F47B2A] shadow-lg space-y-5">
+                <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-white/10 px-3 py-1 rounded-full border border-white/15">
+                  DISASTER RESPONSE TRACK RECORD (2001 – 2021)
+                </span>
+                <h2
+                  id="disaster-timeline-heading"
+                  className="font-heading text-2xl sm:text-3xl font-extrabold text-white"
                 >
-                  {btn.label}
-                </button>
-              ))}
-            </div>
-          </div>
+                  Field Experience Across Major Calamities
+                </h2>
+                <p className="font-body text-white/90 text-sm sm:text-base leading-relaxed font-medium">
+                  Director and Senior team members of Swadeep are having great experience of work in following disasters:
+                </p>
 
-          {/* Horizontal Year Stepper Rail */}
-          <div className="relative">
-            <div
-              className="hidden md:block absolute top-5 left-4 right-4 h-0.5 bg-[#DCE7DF]"
-              aria-hidden="true"
-            />
-            <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-3 relative z-10">
-              {filteredTimeline.map((event) => {
-                const isSelected = selectedEventId === event.id;
-                return (
-                  <button
-                    key={event.id}
-                    type="button"
-                    onClick={() => setSelectedEventId(event.id)}
-                    aria-pressed={isSelected}
-                    className={`group flex flex-col items-start md:items-center text-left md:text-center p-3 rounded-2xl border transition-all ${
-                      isSelected
-                        ? "bg-[#0B3025] text-white border-[#0B3025] shadow-md -translate-y-0.5"
-                        : "bg-[#F8F7F2] hover:bg-white text-[#202B26] border-[#DCE7DF]"
-                    }`}
-                  >
-                    <span
-                      className={`px-2.5 py-0.5 rounded-full text-xs font-mono font-bold mb-2 ${
-                        isSelected
-                          ? "bg-[#F47B2A] text-white"
-                          : "bg-[#0B3025] text-white"
-                      }`}
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                  {TIMELINE_EVENTS.map((event) => (
+                    <li
+                      key={event.id}
+                      className="flex items-center justify-between gap-2 p-3.5 rounded-xl bg-white/10 border border-white/15 text-sm font-semibold text-white"
                     >
-                      {event.year}
-                    </span>
-                    <span
-                      className={`font-heading text-xs font-bold leading-snug line-clamp-2 ${
-                        isSelected ? "text-white" : "text-[#0B3025]"
-                      }`}
-                    >
-                      {event.title}
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* Selected Milestone Spotlight Card */}
-          {(() => {
-            const currentIdx = Math.max(
-              0,
-              filteredTimeline.findIndex((e) => e.id === selectedEventId)
-            );
-            const activeEvent = filteredTimeline[currentIdx] || filteredTimeline[0];
-            if (!activeEvent) return null;
-
-            return (
-              <div className="rounded-2xl bg-gradient-to-br from-[#0B3025] to-[#174B38] text-white p-6 sm:p-8 shadow-md grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                <div className={`${activeEvent.image ? "lg:col-span-7" : "lg:col-span-12"} space-y-4`}>
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <div className="flex flex-wrap items-center gap-2.5">
-                      <span className="px-3 py-1 rounded-full bg-[#F47B2A] text-white text-xs font-mono font-bold">
-                        {activeEvent.year}
+                      <span className="flex items-center gap-2 min-w-0">
+                        <CheckCircleIcon size={16} className="text-[#F47B2A] shrink-0" />
+                        <span className="truncate">{event.title}</span>
                       </span>
-                      <span className="px-3 py-1 rounded-full bg-white/10 border border-white/20 text-white text-xs font-semibold">
-                        {activeEvent.badge}
+                      <span className="px-2.5 py-0.5 rounded-full bg-[#F47B2A] text-white text-[11px] font-mono font-bold shrink-0">
+                        {event.year}
                       </span>
-                    </div>
-
-                    <div className="flex items-center gap-2">
-                      <button
-                        type="button"
-                        onClick={() => {
-                          const prev =
-                            filteredTimeline[
-                              (currentIdx - 1 + filteredTimeline.length) % filteredTimeline.length
-                            ];
-                          if (prev) setSelectedEventId(prev.id);
-                        }}
-                        aria-label="Previous disaster milestone"
-                        className="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-xs font-bold transition-colors"
-                      >
-                        ← Prev
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => {
-                          const next =
-                            filteredTimeline[(currentIdx + 1) % filteredTimeline.length];
-                          if (next) setSelectedEventId(next.id);
-                        }}
-                        aria-label="Next disaster milestone"
-                        className="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-xs font-bold transition-colors"
-                      >
-                        Next →
-                      </button>
-                    </div>
-                  </div>
-
-                  <div>
-                    <h3 className="font-heading text-2xl sm:text-3xl font-extrabold text-white">
-                      {activeEvent.title}
-                    </h3>
-                    <p className="text-xs sm:text-sm text-[#F47B2A] font-semibold mt-1">
-                      {activeEvent.location}
-                    </p>
-                  </div>
-
-                  <p className="font-body text-sm sm:text-base text-white/90 leading-relaxed">
-                    {activeEvent.summary}
-                  </p>
-                </div>
-
-                {activeEvent.image && (
-                  <div className="lg:col-span-5 relative aspect-[16/10] rounded-2xl overflow-hidden border border-white/15 shadow-lg">
-                    <Image
-                      src={activeEvent.image}
-                      alt={activeEvent.title}
-                      fill
-                      sizes="(max-width: 1024px) 100vw, 400px"
-                      className="object-cover"
-                    />
-                  </div>
-                )}
+                    </li>
+                  ))}
+                </ul>
               </div>
-            );
-          })()}
+            </div>
+
+            <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+              <div className="rounded-2xl overflow-hidden shadow-md border border-[#DCE7DF] bg-[#F8F7F2]">
+                <Image
+                  src="/images/programs/disaster-1.jpg"
+                  alt="Swadeep Disaster Management Relief Work"
+                  width={600}
+                  height={400}
+                  className="w-full h-auto block"
+                />
+              </div>
+              <div className="rounded-2xl overflow-hidden shadow-md border border-[#DCE7DF] bg-[#F8F7F2]">
+                <Image
+                  src="/images/programs/disaster-2.jpg"
+                  alt="Swadeep Community Relief Distribution"
+                  width={600}
+                  height={400}
+                  className="w-full h-auto block"
+                />
+              </div>
+            </div>
+          </div>
 
           <p className="font-body text-sm sm:text-base text-[#202B26]/85 leading-relaxed bg-[#F8F7F2] p-5 rounded-2xl border border-[#DCE7DF]">
             Apart from this, Swadeep has been actively working in the underserviced areas during latest calamities Gujarat and U/T Dadra Nagar Haveli has faced in last some years. These activities were performed with the support of some social groups and individuals. The major highlights of work are as below:
