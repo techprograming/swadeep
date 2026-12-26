@@ -52,72 +52,77 @@ export default function HealthProgramPage() {
       ═══════════════════════════════════════════════════════════════════════ */}
       <section
         aria-labelledby="health-hero-heading"
-        className="relative bg-gradient-to-br from-[#0B3025] via-[#174B38] to-[#0B3025] text-white py-14 sm:py-20 overflow-hidden"
+        className="relative bg-[#071F17] text-white py-16 sm:py-24 overflow-hidden"
       >
+        {/* Full-Bleed Gallery Background Photo */}
+        <div className="absolute inset-0 z-0 pointer-events-none">
+          <Image
+            src="/img/best-2025-26/health-adolescent-awareness-1.jpg"
+            alt="Community Health Awareness Session by Swadeep"
+            fill
+            priority
+            quality={95}
+            sizes="100vw"
+            className="object-cover object-center filter contrast-[1.06] saturate-[1.1] brightness-[0.95]"
+          />
+        </div>
+        <div
+          className="absolute inset-0 z-0 pointer-events-none bg-gradient-to-r from-[#071F17]/90 via-[#071F17]/65 to-[#071F17]/15"
+          aria-hidden="true"
+        />
+        <div
+          className="absolute inset-0 z-0 pointer-events-none bg-gradient-to-b from-black/30 via-transparent to-black/45"
+          aria-hidden="true"
+        />
+
         <div className="container-wide section-padding relative z-10 max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            <div className="lg:col-span-7 space-y-5">
-              {/* Breadcrumb */}
-              <nav aria-label="Breadcrumb" className="flex items-center space-x-2 text-xs sm:text-sm text-white/75">
-                <Link href="/" className="hover:text-white transition-colors">
-                  {t("navHome")}
-                </Link>
-                <span>/</span>
-                <Link href="/programs" className="hover:text-white transition-colors">
-                  {t("navWhatWeDo")}
-                </Link>
-                <span>/</span>
-                <span className="text-[#F47B2A] font-semibold">{program.title}</span>
-              </nav>
+          <div className="max-w-2xl space-y-5">
+            {/* Breadcrumb */}
+            <nav aria-label="Breadcrumb" className="flex items-center space-x-2 text-xs sm:text-sm text-white/80">
+              <Link href="/" className="hover:text-white transition-colors">
+                {t("navHome")}
+              </Link>
+              <span>/</span>
+              <Link href="/programs" className="hover:text-white transition-colors">
+                {t("navWhatWeDo")}
+              </Link>
+              <span>/</span>
+              <span className="text-[#F47B2A] font-semibold">{program.title}</span>
+            </nav>
 
-              <div className="space-y-3">
-                <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 border border-white/20 text-[#F47B2A]">
-                  <HeartPulseIcon size={14} />
-                  <span>{program.eyebrow}</span>
-                </span>
+            <div className="space-y-3">
+              <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-black/35 backdrop-blur-sm border border-white/20 text-[#F47B2A]">
+                <HeartPulseIcon size={14} />
+                <span>{program.eyebrow}</span>
+              </span>
 
-                <h1
-                  id="health-hero-heading"
-                  className="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight"
+              <h1
+                id="health-hero-heading"
+                className="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight drop-shadow-md"
+              >
+                {program.title}
+              </h1>
+
+              <p className="font-body text-base sm:text-lg text-white/95 leading-relaxed drop-shadow-sm">
+                {program.summary}
+              </p>
+            </div>
+
+            <nav aria-label="Health sections" className="pt-1 flex flex-wrap gap-2">
+              {[
+                { href: "#project-arogya", label: "01 • Project Arogya" },
+                { href: "#dental-hygiene", label: "02 • Dental Hygiene" },
+                { href: "#health-videos", label: "03 • Field Videos" },
+              ].map((item) => (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  className="px-3.5 py-1.5 rounded-full bg-black/35 backdrop-blur-sm hover:bg-[#F47B2A] border border-white/20 text-xs font-semibold text-white transition-colors"
                 >
-                  {program.title}
-                </h1>
-
-                <p className="font-body text-base sm:text-lg text-white/90 leading-relaxed">
-                  {program.summary}
-                </p>
-              </div>
-
-              <nav aria-label="Health sections" className="pt-1 flex flex-wrap gap-2">
-                {[
-                  { href: "#project-arogya", label: "01 • Project Arogya" },
-                  { href: "#dental-hygiene", label: "02 • Dental Hygiene" },
-                  { href: "#health-videos", label: "03 • Field Videos" },
-                ].map((item) => (
-                  <a
-                    key={item.href}
-                    href={item.href}
-                    className="px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-[#F47B2A] border border-white/15 text-xs font-semibold text-white transition-colors"
-                  >
-                    {item.label}
-                  </a>
-                ))}
-              </nav>
-            </div>
-
-            <div className="lg:col-span-5">
-              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border border-white/15 bg-[#0B3025]">
-                <Image
-                  src="/img/best-2025-26/health-adolescent-awareness-1.jpg"
-                  alt="Community Health Awareness Session by Swadeep"
-                  fill
-                  priority
-                  quality={95}
-                  sizes="(max-width: 1024px) 100vw, 45vw"
-                  className="object-cover object-center"
-                />
-              </div>
-            </div>
+                  {item.label}
+                </a>
+              ))}
+            </nav>
           </div>
         </div>
       </section>
