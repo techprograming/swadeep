@@ -64,7 +64,7 @@ const EQUIPMENT_CARDS = [
   },
   {
     title: "Individual first aid box",
-    image: "/img/Livelihood/Swadeep-Shikshan-Vikas-Sanstha-Fishries-7-400x300.jpg",
+    image: "/images/programs/individual-first-aid-box.jpg",
     alt: "Individual first aid kit and ice box distribution",
     description:
       "Compact personal first-aid kits equip fishermen to treat minor cuts, burns, and injuries immediately while working on shore or at sea.",
