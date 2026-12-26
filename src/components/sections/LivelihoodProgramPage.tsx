@@ -14,17 +14,6 @@ import {
   MapPinIcon,
 } from "@/components/ui/Icons";
 
-const FISHING_EQUIPMENT = [
-  "Ice box",
-  "Solar dryer",
-  "Solar boat light",
-  "Tarpaulin",
-  "Toilet facility",
-  "Individual first aid box",
-  "Boat first aid box",
-  "Instruments for packaging",
-];
-
 const EQUIPMENT_CARDS = [
   {
     title: "Ice box",
@@ -314,18 +303,6 @@ export default function LivelihoodProgramPage() {
               <p className="font-body text-[#202B26]/85 text-sm sm:text-base leading-relaxed">
                 Swadeep identified the problems of fishermen community at Tragadi port and tried to better equip the fishermen with Ice box, solar dryer, solar boat light, tarpaulin, toilet facility, Individual first aid box, boat first aid box, instruments for packaging, gloves, and many more.
               </p>
-
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-                {FISHING_EQUIPMENT.map((item) => (
-                  <div
-                    key={item}
-                    className="flex items-center gap-2.5 p-3.5 rounded-xl bg-[#F8F7F2] border border-[#DCE7DF] hover:border-[#174B38]/40 transition-colors"
-                  >
-                    <CheckCircleIcon size={16} className="text-[#174B38] shrink-0" />
-                    <span className="text-xs sm:text-sm font-semibold text-[#0B3025]">{item}</span>
-                  </div>
-                ))}
-              </div>
             </div>
 
             <div className="lg:col-span-5">
