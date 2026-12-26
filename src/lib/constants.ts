@@ -4,7 +4,7 @@
 export const SITE_CONFIG = {
   name: "Swadeep Shikshan Vikas Sanstha",
   
-  subtitle: "Non-profit organization in Ahmedabad, Gujarat",
+  subtitle: "Non-profit organization in Bhavnagar, Gujarat",
   tagline: "Empowering Communities Through Improved Education and Social Service",
   
   description:

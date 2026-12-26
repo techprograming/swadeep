@@ -8,7 +8,7 @@ export const translations = {
     // Brand & Common
     orgName: "Swadeep Shikshan Vikas Sanstha",
     
-    subtitle: "Non-profit organization in Ahmedabad, Gujarat",
+    subtitle: "Non-profit organization in Bhavnagar, Gujarat",
     tagline: "Empowering Communities Through Improved Education and Social Service",
     foundedIn2005: "Founded in 2005",
     exploreOurWork: "Explore Our Work",
