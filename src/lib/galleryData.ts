@@ -44,6 +44,330 @@ export const CATEGORY_LABELS: Record<GalleryCategory, { en: string }> = {
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
+    "id": 326,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20240608140617.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 327,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20240610150747.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 328,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20240610151209.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 329,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20241010111017.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 330,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20241010120655.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 331,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20241010121621.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 332,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20241010121916.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 333,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20241021113821.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 334,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20241021113837.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 335,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20241021113932.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 336,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20241021114016.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 337,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20241021120053.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 338,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20241021120652.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 339,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20241021120728.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 340,
+    "title": "Education & Learning",
+    "category": "Education",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Education/IMG20241021120802.jpg",
+    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
+  },
+  {
+    "id": 341,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-01-02%20at%203.34.36%20PM.jpg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 342,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-01-02%20at%203.34.37%20PM.jpg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 343,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-01-02%20at%204.55.52%20PM.jpg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 344,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-01-02%20at%204.55.52%20PM9.jpg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 345,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-01-02%20at%204.55.53%20PM2.jpg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 346,
+    "title": "Rural Infrastructure",
+    "category": "Infrastructure",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-01-02%20at%205.38.36%20PM%2C.jpg",
+    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
+  },
+  {
+    "id": 347,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG-20210522-WA0033.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 348,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG-20210522-WA0040.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 349,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG-20210522-WA0048.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 350,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG-20210523-WA0012.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 351,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG20210519172342.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 352,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG20210519185730.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 353,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG20210519190826.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 354,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG20210520115146.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 355,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG20210520131713.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 356,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG20210520133000.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 357,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG20210520143446.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 358,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG20210521093239.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 359,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG20210521102545.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 360,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG20210527160205.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
+    "id": 361,
+    "title": "Disaster Management & Relief",
+    "category": "Relief",
+    "location": "Gujarat, India",
+    "date": "Field Documentation",
+    "image": "/img/Disater/IMG20210527161303.jpg",
+    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
+  },
+  {
     "id": 270,
     "title": "Education & Learning",
     "category": "Education",
