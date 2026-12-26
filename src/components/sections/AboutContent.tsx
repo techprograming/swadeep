@@ -172,7 +172,7 @@ export default function AboutContent() {
         <div className="container-wide max-w-5xl mx-auto space-y-12">
           <SectionHeading
             badge={"VERIFIED TIMELINE"}
-            title={"SWADEEP – OUR JOURNEY (2005–2026)"}
+            title={"SWADEEP – OUR JOURNEY (2005 – Present)"}
             subtitle={
               "Building brighter futures through education, empowerment and community development."
             }
@@ -281,7 +281,7 @@ export default function AboutContent() {
               },
               {
                 category: "GEOGRAPHICAL PRESENCE",
-                year: "2026",
+                year: "Present",
                 heading: "Expanding Across Gujarat & Dadra and Nagar Haveli",
                 description:
                   "Swadeep is currently working across rural and urban communities in 10 districts of Gujarat — Gir Somnath, Bhavnagar, Amreli, Kutch, Gandhinagar, Ahmedabad, Vadodara, Bharuch, Valsad and Narmada — along with Dadra & Nagar Haveli, reaching communities through education, health, livelihood and development initiatives.",
