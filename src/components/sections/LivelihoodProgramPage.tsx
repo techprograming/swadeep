@@ -53,7 +53,7 @@ export default function LivelihoodProgramPage() {
         {/* Full-Bleed Gallery Background Photo */}
         <div className="absolute inset-0 z-0 pointer-events-none">
           <Image
-            src="/images/livelihood-hero.jpg"
+            src="/img/best-2025-26/livelihood-fisheries-bicycle-kit.jpg"
             alt="Coastal Fishing Community Livelihood Program"
             fill
             priority
