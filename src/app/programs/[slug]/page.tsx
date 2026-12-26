@@ -11,6 +11,7 @@ import { CheckCircleIcon, ExternalLinkIcon, YoutubeIcon } from "@/components/ui/
 import DisasterManagementPage from "@/components/sections/DisasterManagementPage";
 import EducationProgramPage from "@/components/sections/EducationProgramPage";
 import HealthProgramPage from "@/components/sections/HealthProgramPage";
+import LivelihoodProgramPage from "@/components/sections/LivelihoodProgramPage";
 
 export default function ProgramDetailPage() {
   const params = useParams();
@@ -42,6 +43,10 @@ export default function ProgramDetailPage() {
 
   if (normalizedSlug === "health") {
     return <HealthProgramPage />;
+  }
+
+  if (normalizedSlug === "livelihood") {
+    return <LivelihoodProgramPage />;
   }
 
   // Filter verified videos for this program
