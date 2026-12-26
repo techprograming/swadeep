@@ -275,19 +275,7 @@ export default function DisasterManagementPage() {
         {/* ═══════════════════════════════════════════════════════════════════════
             SECTION 4: RELIEF AND REHABILITATION PROJECTS (TWO-COLUMN STORIES)
         ═══════════════════════════════════════════════════════════════════════ */}
-        <section aria-labelledby="relief-projects-heading" className="space-y-8">
-          <div className="space-y-2">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-              RELIEF &amp; REHABILITATION
-            </span>
-            <h2
-              id="relief-projects-heading"
-              className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]"
-            >
-              Major Relief Operations
-            </h2>
-          </div>
-
+        <section aria-label="Relief Operations" className="space-y-8">
           {/* Project 1: COVID-19 Relief Operations */}
           <article className="bg-white rounded-3xl overflow-hidden border border-[#DCE7DF] shadow-xs grid grid-cols-1 lg:grid-cols-12">
             <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-full bg-[#0B3025]">
