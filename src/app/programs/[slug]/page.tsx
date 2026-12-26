@@ -10,6 +10,7 @@ import { SITE_CONFIG, YOUTUBE_VIDEOS } from "@/lib/constants";
 import { CheckCircleIcon, ExternalLinkIcon, YoutubeIcon } from "@/components/ui/Icons";
 import DisasterManagementPage from "@/components/sections/DisasterManagementPage";
 import EducationProgramPage from "@/components/sections/EducationProgramPage";
+import HealthProgramPage from "@/components/sections/HealthProgramPage";
 
 export default function ProgramDetailPage() {
   const params = useParams();
@@ -37,6 +38,10 @@ export default function ProgramDetailPage() {
 
   if (normalizedSlug === "education") {
     return <EducationProgramPage />;
+  }
+
+  if (normalizedSlug === "health") {
+    return <HealthProgramPage />;
   }
 
   // Filter verified videos for this program
