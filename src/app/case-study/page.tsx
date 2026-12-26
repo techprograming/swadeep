@@ -45,6 +45,28 @@ const CASE_STUDIES: CaseStudyItem[] = [
     description:
       "Field case studies highlighting Swadeep's Balsarthi pre-primary education, ICDS Anganwadi strengthening, and joyful early childhood learning.",
   },
+  {
+    id: "cs-education",
+    title: "Case Study – Education",
+    category: "School Education",
+    totalPages: 3,
+    pageBasePath: "/publications/case-studies/education",
+    coverImage: "/publications/covers/Case-Study-Education.jpg",
+    badgeEn: "Education Case Study",
+    description:
+      "Documented field case study capturing educational progress, student learning outcomes, and community engagement.",
+  },
+  {
+    id: "cs-girls-education",
+    title: "Case Study – Girls Education",
+    category: "Girls' Education & Empowerment",
+    totalPages: 1,
+    pageBasePath: "/publications/case-studies/girls-education",
+    coverImage: "/publications/covers/Case-Study-Girls-Education.jpg",
+    badgeEn: "Girls Education",
+    description:
+      "Case story highlighting Swadeep's support for girls' education, school retention, and academic encouragement.",
+  },
 ];
 
 function getPageSrc(basePath: string, pageNum: number) {
