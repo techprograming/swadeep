@@ -2573,16 +2573,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": true
   },
   {
-    "id": 99,
-    "title": "Livelihood Program",
-    "category": "Livelihood",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/livelihood-community-event.jpg",
-    "description": "Community cultural and livelihood event.",
-    "featured": true
-  },
-  {
     "id": 100,
     "title": "Livelihood Program",
     "category": "Livelihood",

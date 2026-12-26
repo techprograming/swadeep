@@ -410,7 +410,7 @@ export default function DisasterManagementPage() {
 
             <div className="lg:col-span-5 relative min-h-[240px] lg:min-h-full bg-[#F8F7F2] order-1 lg:order-2">
               <Image
-                src="/img/best-2025-26/livelihood-community-event.jpg"
+                src="/img/Disater/IMG-20210522-WA0033.jpg"
                 alt="COVID-19 Community Livelihood Support"
                 fill
                 sizes="(max-width: 1024px) 100vw, 45vw"
