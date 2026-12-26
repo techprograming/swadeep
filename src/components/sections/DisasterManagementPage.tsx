@@ -1,10 +1,9 @@
 "use client";
 
-import React, { useState, useEffect, useCallback, useMemo } from "react";
+import React, { useState, useMemo } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { PROGRAMS_DATA } from "@/lib/programsData";
-import { GALLERY_ITEMS } from "@/lib/galleryData";
 import { useLanguage } from "@/context/LanguageContext";
 import { CheckCircleIcon, ShieldCheckIcon } from "@/components/ui/Icons";
 
@@ -100,77 +99,11 @@ export default function DisasterManagementPage() {
 
   const [timelineFilter, setTimelineFilter] = useState<"all" | "swadeep" | "leadership">("all");
   const [selectedEventId, setSelectedEventId] = useState<string>("tauktae-2021");
-  const [galleryLimit, setGalleryLimit] = useState<number>(8);
-  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
-
-  const reliefPhotos = useMemo(() => {
-    const base = [
-      {
-        src: "/images/programs/disaster-1.jpg",
-        alt: "Swadeep Disaster Management Relief Work",
-        caption: "Emergency Field Relief & Community Support",
-      },
-      {
-        src: "/images/programs/disaster-2.jpg",
-        alt: "Swadeep Community Relief Distribution",
-        caption: "Essential Ration & Kit Distribution",
-      },
-      {
-        src: "/images/safety.jpg",
-        alt: "COVID-19 Awareness and Mask Distribution",
-        caption: "COVID-19 Awareness & Mask Distribution Session",
-      },
-    ];
-    const fromGallery = GALLERY_ITEMS.filter((item) => item.category === "Relief").map((item) => ({
-      src: item.image,
-      alt: `${item.title} — ${item.location}`,
-      caption: item.description || item.title,
-    }));
-
-    const seen = new Set<string>();
-    return [...base, ...fromGallery].filter((p) => {
-      if (seen.has(p.src)) return false;
-      seen.add(p.src);
-      return true;
-    });
-  }, []);
-
-  const visiblePhotos = reliefPhotos.slice(0, galleryLimit);
 
   const filteredTimeline = useMemo(() => {
     if (timelineFilter === "all") return TIMELINE_EVENTS;
     return TIMELINE_EVENTS.filter((e) => e.type === timelineFilter);
   }, [timelineFilter]);
-
-  const closeLightbox = useCallback(() => setLightboxIndex(null), []);
-
-  const nextPhoto = useCallback(() => {
-    setLightboxIndex((idx) => (idx === null ? null : (idx + 1) % reliefPhotos.length));
-  }, [reliefPhotos.length]);
-
-  const prevPhoto = useCallback(() => {
-    setLightboxIndex((idx) =>
-      idx === null ? null : (idx - 1 + reliefPhotos.length) % reliefPhotos.length
-    );
-  }, [reliefPhotos.length]);
-
-  useEffect(() => {
-    if (lightboxIndex === null) return;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") closeLightbox();
-      else if (e.key === "ArrowRight") nextPhoto();
-      else if (e.key === "ArrowLeft") prevPhoto();
-    };
-
-    window.addEventListener("keydown", onKeyDown);
-    return () => {
-      document.body.style.overflow = prevOverflow;
-      window.removeEventListener("keydown", onKeyDown);
-    };
-  }, [lightboxIndex, closeLightbox, nextPhoto, prevPhoto]);
 
   return (
     <main id="main-content" className="pt-24 sm:pt-28 pb-20 bg-[#F8F7F2] min-h-screen">
@@ -536,68 +469,7 @@ export default function DisasterManagementPage() {
         </section>
 
         {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 5: AUTHENTIC FIELD ACTIVITIES & PHOTO GALLERY (WITH LIGHTBOX)
-        ═══════════════════════════════════════════════════════════════════════ */}
-        <section aria-labelledby="disaster-gallery-heading" className="space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
-            <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-                FIELD DOCUMENTATION
-              </span>
-              <h2
-                id="disaster-gallery-heading"
-                className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025] mt-1"
-              >
-                Disaster Relief Photo Gallery
-              </h2>
-              <p className="text-sm text-[#64716A] mt-1">
-                Authentic field photographs from Swadeep&rsquo;s disaster response and relief operations.
-              </p>
-            </div>
-            <Link
-              href="/gallery"
-              className="text-xs font-bold text-[#174B38] hover:text-[#F47B2A] transition-colors shrink-0"
-            >
-              View Full Organization Gallery →
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-            {visiblePhotos.map((photo, idx) => (
-              <button
-                key={photo.src}
-                type="button"
-                onClick={() => setLightboxIndex(idx)}
-                aria-label={`Open photo: ${photo.alt}`}
-                className="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#DCE7DF]/40 border border-[#DCE7DF] shadow-xs hover:shadow-md transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F47B2A]"
-              >
-                <Image
-                  src={photo.src}
-                  alt={photo.alt}
-                  fill
-                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition-colors" />
-              </button>
-            ))}
-          </div>
-
-          {galleryLimit < reliefPhotos.length && (
-            <div className="text-center pt-2">
-              <button
-                type="button"
-                onClick={() => setGalleryLimit((prev) => prev + 12)}
-                className="px-6 py-2.5 rounded-full bg-white hover:bg-[#0B3025] text-[#0B3025] hover:text-white border border-[#0B3025]/25 text-xs sm:text-sm font-bold transition-colors"
-              >
-                Load More Field Photos ({reliefPhotos.length - galleryLimit} remaining)
-              </button>
-            </div>
-          )}
-        </section>
-
-        {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 6: COLLABORATION CTA
+            SECTION 5: COLLABORATION CTA
         ═══════════════════════════════════════════════════════════════════════ */}
         <section className="rounded-3xl bg-gradient-to-r from-[#0B3025] to-[#174B38] text-white p-8 sm:p-12 text-center space-y-6 shadow-xl">
           <div className="max-w-2xl mx-auto space-y-3">
@@ -625,68 +497,6 @@ export default function DisasterManagementPage() {
           </div>
         </section>
       </div>
-
-      {/* Accessible Photo Lightbox */}
-      {lightboxIndex !== null && reliefPhotos[lightboxIndex] && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-label="Disaster relief photo viewer"
-          className="fixed inset-0 z-[100] bg-black/90 text-white flex flex-col justify-between p-4 sm:p-6"
-          onClick={closeLightbox}
-        >
-          <div className="flex items-center justify-between" onClick={(e) => e.stopPropagation()}>
-            <span className="text-xs sm:text-sm font-mono text-white/80">
-              {lightboxIndex + 1} / {reliefPhotos.length}
-            </span>
-            <button
-              type="button"
-              onClick={closeLightbox}
-              aria-label="Close photo viewer"
-              className="px-4 py-1.5 rounded-full bg-white/15 hover:bg-[#F47B2A] text-white text-xs sm:text-sm font-bold transition-colors"
-            >
-              ✕ Close
-            </button>
-          </div>
-
-          <div
-            className="relative flex-1 flex items-center justify-center my-4"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button
-              type="button"
-              onClick={prevPhoto}
-              aria-label="Previous photo"
-              className="absolute left-1 sm:left-4 z-10 w-10 h-10 rounded-full bg-black/60 hover:bg-white/20 text-white flex items-center justify-center font-bold"
-            >
-              ←
-            </button>
-
-            <div className="relative w-full max-w-4xl h-[70vh]">
-              <Image
-                src={reliefPhotos[lightboxIndex].src}
-                alt={reliefPhotos[lightboxIndex].alt}
-                fill
-                sizes="90vw"
-                className="object-contain"
-              />
-            </div>
-
-            <button
-              type="button"
-              onClick={nextPhoto}
-              aria-label="Next photo"
-              className="absolute right-1 sm:right-4 z-10 w-10 h-10 rounded-full bg-black/60 hover:bg-white/20 text-white flex items-center justify-center font-bold"
-            >
-              →
-            </button>
-          </div>
-
-          <p className="text-center text-xs sm:text-sm text-white/85" onClick={(e) => e.stopPropagation()}>
-            {reliefPhotos[lightboxIndex].caption}
-          </p>
-        </div>
-      )}
     </main>
   );
 }
