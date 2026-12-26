@@ -167,173 +167,168 @@ export default function AboutContent() {
         </div>
       </section>
 
-      {/* 4. Our Journey Visual Timeline (Prompt Step 7 Specification) */}
+      {/* 4. Our Journey Visual Timeline */}
       <section id="our-journey" className="section-padding py-20 lg:py-24 bg-white scroll-mt-24" aria-label="Our Journey">
         <div className="container-wide max-w-5xl mx-auto space-y-12">
           <SectionHeading
-            badge={"HISTORICAL TIMELINE"}
-            
-            title={"Our Journey: 2005 to Present"}
+            badge={"VERIFIED TIMELINE"}
+            title={"SWADEEP – OUR JOURNEY (2005–2026)"}
             subtitle={
-              "A verified chronological milestone record of Swadeep's grassroots transformation across Gujarat."
+              "Building brighter futures through education, empowerment and community development."
             }
             align="center"
           />
 
-          <div className="relative border-l-2 border-[#174B38]/20 ml-4 sm:ml-32 md:ml-40 space-y-10 py-4">
-            {/* 2005 Foundation */}
-            <div className="relative pl-6 sm:pl-8 group">
-              <div className="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#174B38] border-4 border-white shadow-sm" />
-              <div className="hidden sm:block absolute -left-36 top-1 font-heading font-black text-xl text-[#174B38]">
-                2005
-              </div>
-              <div className="bg-cream/40 p-5 sm:p-6 rounded-2xl border border-forest/10 hover:border-forest/30 transition-all space-y-2">
-                <span className="sm:hidden inline-block text-xs font-bold text-white bg-[#174B38] px-2.5 py-0.5 rounded-full mb-1">
-                  2005
-                </span>
-                <div className="text-xs font-bold text-[#F47B2A] uppercase tracking-wider">
-                  {"FOUNDATION"}
+          <div className="relative border-l-2 border-[#174B38]/20 ml-4 sm:ml-40 md:ml-44 space-y-8 py-4">
+            {[
+              {
+                category: "FOUNDATION",
+                year: "2005",
+                heading: "Bhavnagar, Gujarat",
+                description:
+                  "Founded in September 2005 with a vision to empower disadvantaged communities through education and social development.",
+              },
+              {
+                category: "EARLY CHILDHOOD EDUCATION",
+                year: "2008",
+                heading: "Anganwadi & Montessori-Based Learning",
+                description:
+                  "Introduced child-centred, play-based and Montessori learning in Anganwadi Centres, along with capacity building of Anganwadi workers and caregivers.",
+              },
+              {
+                category: "PRIMARY EDUCATION",
+                year: "2012",
+                heading: "Education & Resource Centres",
+                description:
+                  "Expanded educational support across 200+ villages through Learning Enhancement Programmes, Resource Centres, Smart Classes, Libraries and community participation in education.",
+              },
+              {
+                category: "FISHERIES & LIVELIHOOD",
+                year: "2013",
+                heading: "Fisheries & Livelihood Development",
+                description:
+                  "Supported fishing communities through sustainable fishing practices, skill development and livelihood initiatives to improve income and economic well-being.",
+              },
+              {
+                category: "SECONDARY & HIGHER SECONDARY EDUCATION",
+                year: "2014",
+                heading: "Classes 9–12",
+                description:
+                  "Strengthened education through academic support in Mathematics, Science and English, career guidance, Smart Classes, Libraries and Computer Labs.",
+              },
+              {
+                category: "HEALTH & SAFETY",
+                year: "2014 Onwards",
+                heading: "School & Community Health",
+                description:
+                  "Promoted health, hygiene and safety awareness through preventive education and community-based initiatives for children and families.",
+              },
+              {
+                category: "STEM EDUCATION",
+                year: "2015",
+                heading: "STEM Spark Programme",
+                description:
+                  "Introduced hands-on STEM learning and teacher training to develop scientific curiosity, creativity, critical thinking and problem-solving skills among students.",
+              },
+              {
+                category: "RURAL INFRASTRUCTURE",
+                year: "2017",
+                heading: "Rural Development & Basic Facilities",
+                description:
+                  "Improved rural schools, Anganwadis and communities through better educational, health and basic infrastructure, including classrooms, libraries, computer labs, drinking water, sanitation, roads, solar lights and healthcare facilities.",
+              },
+              {
+                category: "GEOGRAPHICAL EXPANSION",
+                year: "2018",
+                heading: "Dadra & Nagar Haveli",
+                description:
+                  "Expanded into tribal areas of Dadra & Nagar Haveli, focusing on children's education and development through Anganwadi and primary school programmes.",
+              },
+              {
+                category: "DIGITAL LEARNING",
+                year: "2019",
+                heading: "Primary & Secondary Schools",
+                description:
+                  "Promoted digital education for students in Classes 6–12 through Smart Classrooms, Libraries and Computer Labs.",
+              },
+              {
+                category: "DENTAL HEALTH & AWARENESS",
+                year: "2020",
+                heading: "Mahuva & Rajula",
+                description:
+                  "Conducted dental awareness, check-ups and treatment across 100 villages, schools and Anganwadi Centres, improving oral health among children and communities.",
+              },
+              {
+                category: "COVID-19 RESPONSE",
+                year: "2020–2021",
+                heading: "Community Support & Awareness",
+                description:
+                  "Supported vulnerable communities through COVID-19 awareness campaigns, mask and ration distribution, and guidance on hygiene, safety and preventive measures.",
+              },
+              {
+                category: "CYCLONE TAUKTAE RESPONSE",
+                year: "2021",
+                heading: "Emergency Relief & First Response",
+                description:
+                  "Responded to the impact of Cyclone Tauktae as a first responder, supporting affected communities in villages across Bhavnagar, Amreli and Kutch through emergency relief and assistance.",
+              },
+              {
+                category: "URBAN EDUCATION INITIATIVE",
+                year: "2023",
+                heading: "Ankleshwar GIDC",
+                description:
+                  "Expanded into Ankleshwar GIDC to connect children from migrant and labour communities with formal education and bring out-of-school children into the mainstream education system.",
+              },
+              {
+                category: "GEOGRAPHICAL PRESENCE",
+                year: "2026",
+                heading: "Expanding Across Gujarat & Dadra and Nagar Haveli",
+                description:
+                  "Swadeep is currently working across rural and urban communities in 10 districts of Gujarat — Gir Somnath, Bhavnagar, Amreli, Kutch, Gandhinagar, Ahmedabad, Vadodara, Bharuch, Valsad and Narmada — along with Dadra & Nagar Haveli, reaching communities through education, health, livelihood and development initiatives.",
+                highlight: true,
+              },
+            ].map((item) => (
+              <div key={`${item.year}-${item.category}`} className="relative pl-6 sm:pl-8 group">
+                <div
+                  className={`absolute -left-[9px] top-1.5 w-4 h-4 rounded-full border-4 border-white shadow-sm ${
+                    item.highlight
+                      ? "bg-[#F47B2A] ring-4 ring-[#F47B2A]/20"
+                      : "bg-[#174B38]"
+                  }`}
+                />
+                <div
+                  className={`hidden sm:block absolute -left-44 w-36 text-right top-1 font-heading font-black text-base md:text-lg leading-snug ${
+                    item.highlight ? "text-[#F47B2A]" : "text-[#174B38]"
+                  }`}
+                >
+                  {item.year}
                 </div>
-                <h3 className="font-heading font-extrabold text-xl text-forest-dark">
-                  {"Establishment in Bhavnagar, Gujarat"}
-                </h3>
-                <p className="font-body text-charcoal/80 text-sm sm:text-base leading-relaxed">
-                  {"Founded in Bhavnagar with the clear urge and smart strategies to empower vulnerable communities through education and social service."}
-                </p>
-              </div>
-            </div>
-
-            {/* 2008 Early Education */}
-            <div className="relative pl-6 sm:pl-8 group">
-              <div className="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#174B38] border-4 border-white shadow-sm" />
-              <div className="hidden sm:block absolute -left-36 top-1 font-heading font-black text-xl text-[#174B38]">
-                2008
-              </div>
-              <div className="bg-cream/40 p-5 sm:p-6 rounded-2xl border border-forest/10 hover:border-forest/30 transition-all space-y-2">
-                <span className="sm:hidden inline-block text-xs font-bold text-white bg-[#174B38] px-2.5 py-0.5 rounded-full mb-1">
-                  2008
-                </span>
-                <div className="text-xs font-bold text-[#F47B2A] uppercase tracking-wider">
-                  {"EARLY EDUCATION INITIATIVES"}
+                <div
+                  className={`p-5 sm:p-6 rounded-2xl border transition-all space-y-2 ${
+                    item.highlight
+                      ? "bg-amber-50/70 border-amber-200 hover:border-amber-400"
+                      : "bg-cream/40 border-forest/10 hover:border-forest/30"
+                  }`}
+                >
+                  <span
+                    className={`sm:hidden inline-block text-xs font-bold text-white px-2.5 py-0.5 rounded-full mb-1 ${
+                      item.highlight ? "bg-[#F47B2A]" : "bg-[#174B38]"
+                    }`}
+                  >
+                    {item.year}
+                  </span>
+                  <div className="text-xs font-bold text-[#F47B2A] uppercase tracking-wider">
+                    {item.category}
+                  </div>
+                  <h3 className="font-heading font-extrabold text-xl text-forest-dark">
+                    {item.heading}
+                  </h3>
+                  <p className="font-body text-charcoal/80 text-sm sm:text-base leading-relaxed">
+                    {item.description}
+                  </p>
                 </div>
-                <h3 className="font-heading font-extrabold text-xl text-forest-dark">
-                  {"Anganwadi Interventions & BaLA Learning"}
-                </h3>
-                <p className="font-body text-charcoal/80 text-sm sm:text-base leading-relaxed">
-                  {"Pioneered Building as Learning Aid (BaLA) in 300 ICDS Anganwadi centres, joyful rhyme literature, and caregiver capacity workshops."}
-                </p>
               </div>
-            </div>
-
-            {/* 2012 Community Dev */}
-            <div className="relative pl-6 sm:pl-8 group">
-              <div className="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#174B38] border-4 border-white shadow-sm" />
-              <div className="hidden sm:block absolute -left-36 top-1 font-heading font-black text-xl text-[#174B38]">
-                2012
-              </div>
-              <div className="bg-cream/40 p-5 sm:p-6 rounded-2xl border border-forest/10 hover:border-forest/30 transition-all space-y-2">
-                <span className="sm:hidden inline-block text-xs font-bold text-white bg-[#174B38] px-2.5 py-0.5 rounded-full mb-1">
-                  2012
-                </span>
-                <div className="text-xs font-bold text-[#F47B2A] uppercase tracking-wider">
-                  {"COMMUNITY DEVELOPMENT & EXPANSION"}
-                </div>
-                <h3 className="font-heading font-extrabold text-xl text-forest-dark">
-                  {"Scaling Primary Education & Resource Centres"}
-                </h3>
-                <p className="font-body text-charcoal/80 text-sm sm:text-base leading-relaxed">
-                  {"Expanded educational footprint across 200+ villages, establishing Learning Resource Centres (LRCs) and supporting over 60,000 children."}
-                </p>
-              </div>
-            </div>
-
-            {/* 2015 Health & Livelihood */}
-            <div className="relative pl-6 sm:pl-8 group">
-              <div className="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#174B38] border-4 border-white shadow-sm" />
-              <div className="hidden sm:block absolute -left-36 top-1 font-heading font-black text-xl text-[#174B38]">
-                2015
-              </div>
-              <div className="bg-cream/40 p-5 sm:p-6 rounded-2xl border border-forest/10 hover:border-forest/30 transition-all space-y-2">
-                <span className="sm:hidden inline-block text-xs font-bold text-white bg-[#174B38] px-2.5 py-0.5 rounded-full mb-1">
-                  2015
-                </span>
-                <div className="text-xs font-bold text-[#F47B2A] uppercase tracking-wider">
-                  {"HEALTH & LIVELIHOOD"}
-                </div>
-                <h3 className="font-heading font-extrabold text-xl text-forest-dark">
-                  {"Project Arogya & Coastal Sagar Shala"}
-                </h3>
-                <p className="font-body text-charcoal/80 text-sm sm:text-base leading-relaxed">
-                  {"Launched Project Arogya dental hygiene programs reaching 13,000 beneficiaries and established coastal fisheries livelihood support for 500 fishermen."}
-                </p>
-              </div>
-            </div>
-
-            {/* 2019 CSR Conclave */}
-            <div className="relative pl-6 sm:pl-8 group">
-              <div className="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#F47B2A] border-4 border-white shadow-sm" />
-              <div className="hidden sm:block absolute -left-36 top-1 font-heading font-black text-xl text-[#F47B2A]">
-                2019
-              </div>
-              <div className="bg-amber-50/70 p-5 sm:p-6 rounded-2xl border border-amber-200 hover:border-amber-400 transition-all space-y-2">
-                <span className="sm:hidden inline-block text-xs font-bold text-white bg-[#F47B2A] px-2.5 py-0.5 rounded-full mb-1">
-                  2019
-                </span>
-                <div className="text-xs font-bold text-[#F47B2A] uppercase tracking-wider">
-                  {"INSTITUTIONAL RECOGNITION"}
-                </div>
-                <h3 className="font-heading font-extrabold text-xl text-amber-950">
-                  {"CSR Conclave 2019 Award"}
-                </h3>
-                <p className="font-body text-charcoal/80 text-sm sm:text-base leading-relaxed">
-                  {"Honored with the CSR Conclave 2019 Award for high-impact corporate social responsibility collaboration with Tata Power, CGPL, APM Terminals, and AIF."}
-                </p>
-              </div>
-            </div>
-
-            {/* 2020 Disaster Response */}
-            <div className="relative pl-6 sm:pl-8 group">
-              <div className="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#174B38] border-4 border-white shadow-sm" />
-              <div className="hidden sm:block absolute -left-36 top-1 font-heading font-black text-xl text-[#174B38]">
-                2020-21
-              </div>
-              <div className="bg-cream/40 p-5 sm:p-6 rounded-2xl border border-forest/10 hover:border-forest/30 transition-all space-y-2">
-                <span className="sm:hidden inline-block text-xs font-bold text-white bg-[#174B38] px-2.5 py-0.5 rounded-full mb-1">
-                  2020-21
-                </span>
-                <div className="text-xs font-bold text-[#F47B2A] uppercase tracking-wider">
-                  {"DISASTER RESPONSE"}
-                </div>
-                <h3 className="font-heading font-extrabold text-xl text-forest-dark">
-                  {"Emergency COVID-19 & Cyclone Tauktae Relief"}
-                </h3>
-                <p className="font-body text-charcoal/80 text-sm sm:text-base leading-relaxed">
-                  {"Mobilized frontline disaster response distributing 100,000 safety masks, essential food kits, and emergency rehab for 1,000+ cyclone-affected families."}
-                </p>
-              </div>
-            </div>
-
-            {/* Present Day */}
-            <div className="relative pl-6 sm:pl-8 group">
-              <div className="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#174B38] border-4 border-white shadow-sm ring-4 ring-[#174B38]/20" />
-              <div className="hidden sm:block absolute -left-36 top-1 font-heading font-black text-xl text-[#174B38]">
-                Present
-              </div>
-              <div className="bg-forest-50/60 p-5 sm:p-6 rounded-2xl border border-forest/20 hover:border-forest/40 transition-all space-y-2">
-                <span className="sm:hidden inline-block text-xs font-bold text-white bg-[#174B38] px-2.5 py-0.5 rounded-full mb-1">
-                  Present Day
-                </span>
-                <div className="text-xs font-bold text-[#174B38] uppercase tracking-wider">
-                  {"PRESENT DAY"}
-                </div>
-                <h3 className="font-heading font-extrabold text-xl text-forest-dark">
-                  {"Integrated Rural Development & Solar Security"}
-                </h3>
-                <p className="font-body text-charcoal/80 text-sm sm:text-base leading-relaxed">
-                  {"Operating 1,050 solar streetlights across 40 villages, continuing active schooling partnerships, and empowering self-reliant communities."}
-                </p>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>
