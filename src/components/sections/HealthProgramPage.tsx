@@ -1,129 +1,21 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { PROGRAMS_DATA } from "@/lib/programsData";
 import { YOUTUBE_VIDEOS, SITE_CONFIG, YouTubeVideoItem } from "@/lib/constants";
 import { useLanguage } from "@/context/LanguageContext";
 import {
-  CheckCircleIcon,
   ExternalLinkIcon,
   YoutubeIcon,
   HeartPulseIcon,
   StethoscopeIcon,
-  SproutIcon,
   ShieldCheckIcon,
   UsersGroupIcon,
   MapPinIcon,
 } from "@/components/ui/Icons";
 import VideoModal from "@/components/ui/VideoModal";
-
-/* ─── Subtle Count-Up Metric Display ─── */
-function AnimatedMetric({ value }: { value: string }) {
-  const [display, setDisplay] = useState(value);
-  const ref = useRef<HTMLDivElement>(null);
-  const hasAnimated = useRef(false);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-
-    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReduced) return;
-
-    const match = value.match(/^([\d,]+)(\+?)$/);
-    if (!match) return;
-
-    const target = parseInt(match[1].replace(/,/g, ""), 10);
-    const suffix = match[2] || "";
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting && !hasAnimated.current) {
-          hasAnimated.current = true;
-          const duration = 900;
-          const start = performance.now();
-          const step = (now: number) => {
-            const progress = Math.min(1, (now - start) / duration);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            const current = Math.round(target * eased);
-            setDisplay(progress >= 1 ? value : current.toLocaleString("en-US") + suffix);
-            if (progress < 1) requestAnimationFrame(step);
-          };
-          requestAnimationFrame(step);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.3 }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [value]);
-
-  return (
-    <div
-      ref={ref}
-      className="font-heading text-3xl sm:text-4xl font-black text-[#F47B2A] tracking-tight"
-    >
-      {display}
-    </div>
-  );
-}
-
-const HEALTH_ACTIVITY_CATEGORIES = [
-  {
-    id: "personal-hygiene",
-    code: "CATEGORY A",
-    title: "Personal Hygiene",
-    image: "/img/best-2025-26/2025-26-dental-health-6.jpg",
-    icon: <HeartPulseIcon size={18} className="text-[#174B38]" />,
-    items: [
-      "Proper hand wash technique",
-      "Personal hygiene kit for students",
-      "Dental hygiene",
-    ],
-  },
-  {
-    id: "environmental-hygiene",
-    code: "CATEGORY B",
-    title: "Environmental Hygiene",
-    image: "/img/best-2025-26/health-adolescent-awareness-2.jpg",
-    icon: <SproutIcon size={18} className="text-[#174B38]" />,
-    items: [
-      "Dispose of solid and liquid waste",
-      "Promotion of use of toilets",
-      "Cleanliness of surrounding",
-      "Cleanliness drives in schools and villages",
-      "Safe drinking water",
-    ],
-  },
-  {
-    id: "healthcare-access",
-    code: "CATEGORY C",
-    title: "Healthcare Access",
-    image: "/img/best-2025-26/2025-26-dental-health-7.jpg",
-    icon: <StethoscopeIcon size={18} className="text-[#174B38]" />,
-    items: [
-      "Health check-up camps",
-      "Medical assistance",
-      "Distribution of masks and sanitizers",
-    ],
-  },
-  {
-    id: "health-awareness",
-    code: "CATEGORY D",
-    title: "Health Awareness",
-    image: "/img/best-2025-26/2025-26-dental-health-8.jpg",
-    icon: <UsersGroupIcon size={18} className="text-[#174B38]" />,
-    items: [
-      "Promotion of better health practices",
-      "Information and guidance of Govt. health care schemes",
-      "Workshop for better mental health",
-    ],
-  },
-];
 
 const DENTAL_GALLERY_IMAGES = [
   {
@@ -214,8 +106,7 @@ export default function HealthProgramPage() {
             {[
               { href: "#project-arogya", label: "01 • Project Arogya" },
               { href: "#dental-hygiene", label: "02 • Dental Hygiene" },
-              { href: "#health-activities", label: "03 • Health & Hygiene Activities" },
-              { href: "#health-videos", label: "04 • Field Videos" },
+              { href: "#health-videos", label: "03 • Field Videos" },
             ].map((item) => (
               <a
                 key={item.href}
@@ -231,43 +122,7 @@ export default function HealthProgramPage() {
 
       <div className="container-wide section-padding max-w-6xl mx-auto py-12 sm:py-16 space-y-20">
         {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 2: IMPACT STATISTICS (4 BENTO CARDS)
-        ═══════════════════════════════════════════════════════════════════════ */}
-        <section aria-labelledby="health-stats-heading" className="space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-            <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-                COMMUNITY HEALTH REACH
-              </span>
-              <h2
-                id="health-stats-heading"
-                className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025] mt-1"
-              >
-                Health &amp; Hygiene Impact
-              </h2>
-            </div>
-            <p className="text-xs text-[#64716A] font-medium">
-              Reporting Period: {program.targetGroupsAndScope.reportingPeriod}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {program.statsBanner.map((stat, idx) => (
-              <div
-                key={idx}
-                className="bg-white rounded-2xl p-6 border border-[#DCE7DF] shadow-xs hover:shadow-md transition-all hover:-translate-y-0.5 flex flex-col justify-between space-y-2"
-              >
-                <AnimatedMetric value={stat.value} />
-                <p className="font-heading text-sm font-bold text-[#0B3025]">
-                  {stat.label}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 3: PROJECT AROGYA
+            SECTION 2: PROJECT AROGYA
         ═══════════════════════════════════════════════════════════════════════ */}
         <section
           id="project-arogya"
@@ -403,79 +258,7 @@ export default function HealthProgramPage() {
         </section>
 
         {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 5: COMMUNITY HEALTH & HYGIENE ACTIVITIES (4 CATEGORIES)
-        ═══════════════════════════════════════════════════════════════════════ */}
-        <section id="health-activities" aria-labelledby="activities-heading" className="scroll-mt-28 space-y-8">
-          <div className="max-w-3xl space-y-2">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-              GRASSROOTS HEALTH &amp; HYGIENE
-            </span>
-            <h2
-              id="activities-heading"
-              className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]"
-            >
-              Community Health &amp; Hygiene Activities
-            </h2>
-            <p className="font-body text-[#202B26]/85 text-sm sm:text-base leading-relaxed">
-              We are trying our best to sensitize the community on health and hygiene. Currently we are deeply into different activities in identified rural areas of Gujarat, Dadra &amp; Nagar Haveli as well.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {HEALTH_ACTIVITY_CATEGORIES.map((cat) => (
-              <article
-                key={cat.id}
-                className="bg-white rounded-3xl overflow-hidden border border-[#DCE7DF] shadow-xs hover:shadow-md transition-all flex flex-col group"
-              >
-                <div className="relative w-full aspect-[16/9] bg-[#F8F7F2] overflow-hidden">
-                  <Image
-                    src={cat.image}
-                    alt={cat.title}
-                    fill
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
-                  <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-[#0B3025]/90 text-white text-[10px] font-bold uppercase tracking-wider border border-white/20">
-                    {cat.code}
-                  </span>
-                </div>
-
-                <div className="p-6 space-y-4 flex-1">
-                  <div className="flex items-center gap-2.5">
-                    <div className="w-9 h-9 rounded-xl bg-[#F8F7F2] border border-[#DCE7DF] flex items-center justify-center shrink-0">
-                      {cat.icon}
-                    </div>
-                    <h3 className="font-heading text-xl font-bold text-[#0B3025]">
-                      {cat.title}
-                    </h3>
-                  </div>
-
-                  <ul className="space-y-2">
-                    {cat.items.map((item) => (
-                      <li
-                        key={item}
-                        className="flex items-start gap-2.5 text-sm text-[#202B26]/85"
-                      >
-                        <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-0.5" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </article>
-            ))}
-          </div>
-
-          <div className="bg-white border border-[#DCE7DF] border-l-4 border-l-[#F47B2A] rounded-r-2xl p-5 sm:p-6">
-            <p className="font-body text-[#0B3025] font-medium text-sm sm:text-base leading-relaxed">
-              We consider the Health as one of our core competency and looking forward to join hands with Corporates, Non-corporates and NGOs to work collaborate in Gujarat as well as other states.
-            </p>
-          </div>
-        </section>
-
-        {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 6: OFFICIAL FIELD VIDEOS
+            SECTION 4: OFFICIAL FIELD VIDEOS
         ═══════════════════════════════════════════════════════════════════════ */}
         {programVideos.length > 0 && (
           <section id="health-videos" aria-labelledby="health-videos-heading" className="scroll-mt-28 space-y-6">
