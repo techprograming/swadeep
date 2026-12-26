@@ -708,44 +708,66 @@ export default function ProgramDetailPage() {
 
               {/* COVID-19 & Tauktae Cyclone Highlights */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="p-6 rounded-2xl bg-cream/60 border border-forest/10 space-y-3">
-                  <h3 className="font-heading text-xl font-bold text-[#0B3025]">
-                    COVID-19
-                  </h3>
-                  <ul className="space-y-2 text-sm text-charcoal/85">
-                    <li className="flex items-start space-x-2.5">
-                      <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
-                      <span>32,000 masks distributed in 5 district of Gujarat and U/T Dadra Nagar Haveli</span>
-                    </li>
-                    <li className="flex items-start space-x-2.5">
-                      <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
-                      <span>6000 educational kits were distributed by collaboration with Sesame Workshop India during COVID-19 lockdown</span>
-                    </li>
-                    <li className="flex items-start space-x-2.5">
-                      <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
-                      <span>COVID-19 Awareness work and ration kit distributions in rural areas of Gujarat.</span>
-                    </li>
-                    <li className="flex items-start space-x-2.5">
-                      <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
-                      <span>Workshops for better mental health for community.</span>
-                    </li>
-                  </ul>
+                <div className="rounded-2xl bg-cream/60 border border-forest/10 overflow-hidden flex flex-col">
+                  <div className="relative w-full aspect-[16/10] bg-forest-900 overflow-hidden">
+                    <Image
+                      src="/images/safety.jpg"
+                      alt="COVID-19 Awareness and Mask Distribution by Swadeep"
+                      fill
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  <div className="p-6 space-y-3 flex-1">
+                    <h3 className="font-heading text-xl font-bold text-[#0B3025]">
+                      COVID-19
+                    </h3>
+                    <ul className="space-y-2 text-sm text-charcoal/85">
+                      <li className="flex items-start space-x-2.5">
+                        <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
+                        <span>32,000 masks distributed in 5 district of Gujarat and U/T Dadra Nagar Haveli</span>
+                      </li>
+                      <li className="flex items-start space-x-2.5">
+                        <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
+                        <span>6000 educational kits were distributed by collaboration with Sesame Workshop India during COVID-19 lockdown</span>
+                      </li>
+                      <li className="flex items-start space-x-2.5">
+                        <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
+                        <span>COVID-19 Awareness work and ration kit distributions in rural areas of Gujarat.</span>
+                      </li>
+                      <li className="flex items-start space-x-2.5">
+                        <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
+                        <span>Workshops for better mental health for community.</span>
+                      </li>
+                    </ul>
+                  </div>
                 </div>
 
-                <div className="p-6 rounded-2xl bg-cream/60 border border-forest/10 space-y-3">
-                  <h3 className="font-heading text-xl font-bold text-[#0B3025]">
-                    Tauktae Cyclone:
-                  </h3>
-                  <ul className="space-y-2 text-sm text-charcoal/85">
-                    <li className="flex items-start space-x-2.5">
-                      <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
-                      <span>3,000 ration kits were distributed in the majorly affected areas of Rajula taluka of Amreli District.</span>
-                    </li>
-                    <li className="flex items-start space-x-2.5">
-                      <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
-                      <span>500 solar lights, 150 tarpaulin and 50 full-fledged kitchen kits were provided to the needy ones.</span>
-                    </li>
-                  </ul>
+                <div className="rounded-2xl bg-cream/60 border border-forest/10 overflow-hidden flex flex-col">
+                  <div className="relative w-full aspect-[16/10] bg-forest-900 overflow-hidden">
+                    <Image
+                      src="/img/Disater/IMG20210527160205.jpg"
+                      alt="Cyclone Tauktae Relief & Impact Assessment by Swadeep"
+                      fill
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  <div className="p-6 space-y-3 flex-1">
+                    <h3 className="font-heading text-xl font-bold text-[#0B3025]">
+                      Tauktae Cyclone:
+                    </h3>
+                    <ul className="space-y-2 text-sm text-charcoal/85">
+                      <li className="flex items-start space-x-2.5">
+                        <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
+                        <span>3,000 ration kits were distributed in the majorly affected areas of Rajula taluka of Amreli District.</span>
+                      </li>
+                      <li className="flex items-start space-x-2.5">
+                        <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-1" />
+                        <span>500 solar lights, 150 tarpaulin and 50 full-fledged kitchen kits were provided to the needy ones.</span>
+                      </li>
+                    </ul>
+                  </div>
                 </div>
               </div>
             </section>
