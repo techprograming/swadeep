@@ -53,7 +53,7 @@ export default function LivelihoodProgramPage() {
         {/* Full-Bleed Gallery Background Photo */}
         <div className="absolute inset-0 z-0 pointer-events-none">
           <Image
-            src="/img/Livelihood/WhatsApp%20Image%202026-12-15%20at%2010.11.11%20PM11.jpeg"
+            src="/images/livelihood-hero.jpg"
             alt="Coastal Fishing Community Livelihood Program"
             fill
             priority
