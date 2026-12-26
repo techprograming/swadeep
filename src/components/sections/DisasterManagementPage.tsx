@@ -226,24 +226,45 @@ export default function DisasterManagementPage() {
 
           {/* Authentic Field Photographs */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            <div className="rounded-2xl overflow-hidden border border-[#DCE7DF] bg-[#F8F7F2] shadow-xs">
-              <Image
-                src="/images/programs/disaster-1.jpg"
-                alt="Swadeep Disaster Management Relief Work"
-                width={800}
-                height={533}
-                className="w-full h-auto block"
-              />
-            </div>
-            <div className="rounded-2xl overflow-hidden border border-[#DCE7DF] bg-[#F8F7F2] shadow-xs">
-              <Image
-                src="/images/programs/disaster-2.jpg"
-                alt="Swadeep Community Relief Distribution"
-                width={800}
-                height={533}
-                className="w-full h-auto block"
-              />
-            </div>
+            <figure className="group rounded-2xl overflow-hidden border border-[#DCE7DF] bg-[#F8F7F2] shadow-xs hover:shadow-md transition-all">
+              <div className="relative w-full aspect-[16/10] overflow-hidden bg-[#0B3025]">
+                <Image
+                  src="/images/programs/disaster-1.jpg"
+                  alt="Global Safety Day — Fire Safety and Emergency Drill"
+                  fill
+                  sizes="(max-width: 640px) 100vw, 50vw"
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+                />
+              </div>
+              <figcaption className="px-5 py-3.5 bg-white border-t border-[#DCE7DF]">
+                <span className="block text-[10px] font-bold uppercase tracking-wider text-[#F47B2A]">
+                  SAFETY TRAINING
+                </span>
+                <span className="block font-heading text-sm font-bold text-[#0B3025] mt-0.5">
+                  Fire Safety &amp; Emergency Preparedness Drill
+                </span>
+              </figcaption>
+            </figure>
+
+            <figure className="group rounded-2xl overflow-hidden border border-[#DCE7DF] bg-[#F8F7F2] shadow-xs hover:shadow-md transition-all">
+              <div className="relative w-full aspect-[16/10] overflow-hidden bg-[#0B3025]">
+                <Image
+                  src="/images/programs/disaster-2.jpg"
+                  alt="School Safety and Hygiene Awareness Session"
+                  fill
+                  sizes="(max-width: 640px) 100vw, 50vw"
+                  className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                />
+              </div>
+              <figcaption className="px-5 py-3.5 bg-white border-t border-[#DCE7DF]">
+                <span className="block text-[10px] font-bold uppercase tracking-wider text-[#F47B2A]">
+                  COMMUNITY AWARENESS
+                </span>
+                <span className="block font-heading text-sm font-bold text-[#0B3025] mt-0.5">
+                  Student Health, Hygiene &amp; Safety Session
+                </span>
+              </figcaption>
+            </figure>
           </div>
 
           <p className="font-body text-sm sm:text-base text-[#202B26]/90 leading-relaxed border-l-4 border-[#F47B2A] pl-5 py-1 bg-[#F8F7F2]/60 rounded-r-xl">
