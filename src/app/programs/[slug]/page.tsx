@@ -636,6 +636,114 @@ export default function ProgramDetailPage() {
                 </div>
               </div>
             </section>
+
+            {/* 3. Key Rural & School Infrastructure Facilities (7 Parts) */}
+            <section className="space-y-8">
+              <div className="text-center max-w-3xl mx-auto space-y-2">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+                  KEY INFRASTRUCTURE FACILITIES
+                </span>
+                <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
+                  7 Facilities Built for Schools &amp; Villages
+                </h2>
+                <p className="font-body text-charcoal/80 text-sm sm:text-base leading-relaxed">
+                  Practical, everyday facilities that make schools welcoming and village life safer and healthier.
+                </p>
+              </div>
+
+              <div className="flex flex-wrap justify-center gap-6">
+                {[
+                  {
+                    step: "01",
+                    badge: "15+ Schools",
+                    title: "Library",
+                    image: "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.54%20PM.jpeg",
+                    description:
+                      "Libraries have been set up in 15+ schools, where children come every day to read storybooks, study together, and build a strong love for reading.",
+                  },
+                  {
+                    step: "02",
+                    badge: "10+ Schools",
+                    title: "Computer Lab",
+                    image: "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.52%20PM.jpeg",
+                    description:
+                      "Computer labs have been set up in 10+ schools, giving children hands-on practice with computers and everyday digital skills.",
+                  },
+                  {
+                    step: "03",
+                    badge: "Clean Water",
+                    title: "RO Plant",
+                    image: "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.54%20PM1.jpeg",
+                    description:
+                      "RO water plants have been installed so school children and villagers can drink clean, safe, and cool water every single day.",
+                  },
+                  {
+                    step: "04",
+                    badge: "100+ Beds",
+                    title: "Hostel Bed Facility",
+                    image: "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.55%20PM11.jpeg",
+                    description:
+                      "Sturdy hostel beds, clean mattresses, and pillows have been provided so students staying in hostels can sleep comfortably and study well.",
+                  },
+                  {
+                    step: "05",
+                    badge: "Classrooms",
+                    title: "School Benches Facility",
+                    image: "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.48%20PM.jpeg",
+                    description:
+                      "Strong wooden and steel classroom benches have been arranged in schools so children can sit comfortably and write with ease instead of sitting on the floor.",
+                  },
+                  {
+                    step: "06",
+                    badge: "2,000+ Lights",
+                    title: "Solar Light in Village",
+                    image: "/img/Rural%20Infastucture/011bc9c3-263c-4e09-a5b1-c4058c5c0e58.JPG",
+                    description:
+                      "2,000+ solar street lights have been installed across villages, keeping roads bright and safe for children, women, and elders at night.",
+                  },
+                  {
+                    step: "07",
+                    badge: "Hygiene",
+                    title: "Sanitation Facility",
+                    image: "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.56.31%20PM.jpeg",
+                    description:
+                      "Clean toilet blocks and water tanks have been built in schools and villages to support daily cleanliness, good health, and dignity for all.",
+                  },
+                ].map((item) => (
+                  <div
+                    key={item.step}
+                    className="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] bg-white rounded-2xl overflow-hidden shadow-xs border border-forest/10 hover:shadow-md transition-all flex flex-col"
+                  >
+                    <div className="relative w-full aspect-[16/10] bg-forest-900 overflow-hidden">
+                      <Image
+                        src={item.image}
+                        alt={item.title}
+                        fill
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 400px"
+                        className="object-cover"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
+                      <div className="absolute top-3 left-3 flex items-center gap-2">
+                        <span className="px-2.5 py-0.5 rounded-full bg-[#0B3025]/90 text-white text-[10px] font-bold uppercase tracking-wider border border-white/20">
+                          {item.step}
+                        </span>
+                        <span className="px-2.5 py-0.5 rounded-full bg-[#F47B2A] text-white text-[10px] font-bold uppercase tracking-wider">
+                          {item.badge}
+                        </span>
+                      </div>
+                    </div>
+                    <div className="p-5 space-y-2 flex-1">
+                      <h3 className="font-heading text-lg font-bold text-[#0B3025]">
+                        {item.title}
+                      </h3>
+                      <p className="font-body text-charcoal/80 text-sm leading-relaxed">
+                        {item.description}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
           </>
         ) : normalizedSlug === "disaster" ? (
           <>
