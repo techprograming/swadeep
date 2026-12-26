@@ -1,71 +1,15 @@
 "use client";
 
-import React, { useState, useEffect, useRef, useCallback, useMemo } from "react";
+import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { PROGRAMS_DATA } from "@/lib/programsData";
-import { GALLERY_ITEMS } from "@/lib/galleryData";
 import { useLanguage } from "@/context/LanguageContext";
 import {
   BuildingIcon,
-  CheckCircleIcon,
   SparklesIcon,
-  SproutIcon,
   MapPinIcon,
 } from "@/components/ui/Icons";
-
-/* ─── Subtle Count-Up Metric Display ─── */
-function AnimatedMetric({ value }: { value: string }) {
-  const [display, setDisplay] = useState(value);
-  const ref = useRef<HTMLDivElement>(null);
-  const hasAnimated = useRef(false);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-
-    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReduced) return;
-
-    const match = value.match(/^([\d,]+)(\+?)$/);
-    if (!match) return;
-
-    const target = parseInt(match[1].replace(/,/g, ""), 10);
-    const suffix = match[2] || "";
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting && !hasAnimated.current) {
-          hasAnimated.current = true;
-          const duration = 900;
-          const start = performance.now();
-          const step = (now: number) => {
-            const progress = Math.min(1, (now - start) / duration);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            const current = Math.round(target * eased);
-            setDisplay(progress >= 1 ? value : current.toLocaleString("en-US") + suffix);
-            if (progress < 1) requestAnimationFrame(step);
-          };
-          requestAnimationFrame(step);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.3 }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [value]);
-
-  return (
-    <div
-      ref={ref}
-      className="font-heading text-3xl sm:text-4xl font-black text-[#F47B2A] tracking-tight"
-    >
-      {display}
-    </div>
-  );
-}
 
 const ANGANWADI_THEMES = [
   "Vegetables",
@@ -143,70 +87,6 @@ export default function InfrastructureProgramPage() {
   const { t } = useLanguage();
   const program = PROGRAMS_DATA.infrastructure;
 
-  const [galleryLimit, setGalleryLimit] = useState<number>(8);
-  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
-
-  const infraPhotos = useMemo(() => {
-    const featured = [
-      {
-        src: "/images/programs/infrastructure-1.jpg",
-        alt: "School Infrastructure and Playground Development",
-        caption: "School Infrastructure & Child-Friendly Playgrounds",
-      },
-      {
-        src: "/images/programs/infrastructure-2.jpg",
-        alt: "Beautification of Anganwadi Centers",
-        caption: "Anganwadi Beautification & Educational Wall Art",
-      },
-    ];
-    const fromGallery = GALLERY_ITEMS.filter((item) => item.category === "Infrastructure").map(
-      (item) => ({
-        src: item.image,
-        alt: `${item.title} — ${item.location}`,
-        caption: item.description || item.title,
-      })
-    );
-
-    const seen = new Set<string>();
-    return [...featured, ...fromGallery].filter((p) => {
-      if (seen.has(p.src)) return false;
-      seen.add(p.src);
-      return true;
-    });
-  }, []);
-
-  const visiblePhotos = infraPhotos.slice(0, galleryLimit);
-
-  const closeLightbox = useCallback(() => setLightboxIndex(null), []);
-
-  const nextPhoto = useCallback(() => {
-    setLightboxIndex((idx) => (idx === null ? null : (idx + 1) % infraPhotos.length));
-  }, [infraPhotos.length]);
-
-  const prevPhoto = useCallback(() => {
-    setLightboxIndex((idx) =>
-      idx === null ? null : (idx - 1 + infraPhotos.length) % infraPhotos.length
-    );
-  }, [infraPhotos.length]);
-
-  useEffect(() => {
-    if (lightboxIndex === null) return;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") closeLightbox();
-      else if (e.key === "ArrowRight") nextPhoto();
-      else if (e.key === "ArrowLeft") prevPhoto();
-    };
-
-    window.addEventListener("keydown", onKeyDown);
-    return () => {
-      document.body.style.overflow = prevOverflow;
-      window.removeEventListener("keydown", onKeyDown);
-    };
-  }, [lightboxIndex, closeLightbox, nextPhoto, prevPhoto]);
-
   return (
     <main id="main-content" className="pt-24 sm:pt-28 pb-20 bg-[#F8F7F2] min-h-screen scroll-smooth">
       {/* ═══════════════════════════════════════════════════════════════════════
@@ -255,7 +135,6 @@ export default function InfrastructureProgramPage() {
                   { href: "#anganwadi-art", label: "02 • Anganwadis" },
                   { href: "#solar-lights", label: "03 • Solar Lights" },
                   { href: "#facilities", label: "04 • Facilities" },
-                  { href: "#sanitation", label: "05 • Sanitation" },
                 ].map((item) => (
                   <a
                     key={item.href}
@@ -287,43 +166,7 @@ export default function InfrastructureProgramPage() {
 
       <div className="container-wide section-padding max-w-6xl mx-auto py-12 sm:py-16 space-y-16">
         {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 2: IMPACT STATISTICS (4 BENTO CARDS)
-        ═══════════════════════════════════════════════════════════════════════ */}
-        <section aria-labelledby="infra-stats-heading" className="space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-            <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-                INFRASTRUCTURE REACH
-              </span>
-              <h2
-                id="infra-stats-heading"
-                className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025] mt-1"
-              >
-                Rural Development Impact
-              </h2>
-            </div>
-            <p className="text-xs text-[#64716A] font-medium">
-              Reporting Period: {program.targetGroupsAndScope.reportingPeriod}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {program.statsBanner.map((stat, idx) => (
-              <div
-                key={idx}
-                className="bg-white rounded-2xl p-6 border border-[#DCE7DF] shadow-xs hover:shadow-md transition-all hover:-translate-y-0.5 space-y-1.5"
-              >
-                <AnimatedMetric value={stat.value} />
-                <p className="font-heading text-sm font-bold text-[#0B3025]">
-                  {stat.label}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 3: SCHOOL INFRASTRUCTURE
+            SECTION 2: SCHOOL INFRASTRUCTURE
         ═══════════════════════════════════════════════════════════════════════ */}
         <section
           id="school-infra"
@@ -559,137 +402,7 @@ export default function InfrastructureProgramPage() {
         </section>
 
         {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 7: DEDICATED SANITATION FACILITY SECTION
-        ═══════════════════════════════════════════════════════════════════════ */}
-        <section
-          id="sanitation"
-          aria-labelledby="sanitation-heading"
-          className="scroll-mt-28 bg-white rounded-3xl p-6 sm:p-10 border border-[#DCE7DF] shadow-xs space-y-8"
-        >
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-6 space-y-4">
-              <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
-                <SproutIcon size={14} />
-                <span>HYGIENE &amp; CLEAN WATER</span>
-              </span>
-              <h2
-                id="sanitation-heading"
-                className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]"
-              >
-                Sanitation Facility
-              </h2>
-              <p className="font-body text-[#202B26]/85 text-sm sm:text-base leading-relaxed">
-                Clean toilet blocks and water tanks have been built in schools and villages to support daily cleanliness, good health, and dignity for all.
-              </p>
-              <ul className="space-y-2.5 text-sm text-[#202B26]/85 pt-1">
-                {[
-                  "Clean toilet blocks in schools and villages",
-                  "Overhead and underground water storage tanks",
-                  "Clean drinking water stations for daily student hygiene",
-                ].map((pt) => (
-                  <li key={pt} className="flex items-start gap-2.5">
-                    <CheckCircleIcon size={16} className="text-[#174B38] shrink-0 mt-0.5" />
-                    <span>{pt}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
-              {[
-                {
-                  src: "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.56.31%20PM.jpeg",
-                  alt: "Sanitation Facility Toilet Block and Overhead Tank",
-                },
-                {
-                  src: "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.56.32%20PM.jpeg",
-                  alt: "Village Underground Water Storage Tank",
-                },
-                {
-                  src: "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.57.44%20PM.jpeg",
-                  alt: "School Clean Drinking Water Station",
-                },
-              ].map((img) => (
-                <div
-                  key={img.src}
-                  className="relative aspect-[4/3] sm:aspect-[3/4] rounded-2xl overflow-hidden border border-[#DCE7DF] bg-[#F8F7F2]"
-                >
-                  <Image
-                    src={img.src}
-                    alt={img.alt}
-                    fill
-                    sizes="(max-width: 640px) 100vw, 250px"
-                    className="object-cover"
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 8: AUTHENTIC INFRASTRUCTURE GALLERY (WITH LIGHTBOX)
-        ═══════════════════════════════════════════════════════════════════════ */}
-        <section aria-labelledby="infra-gallery-heading" className="space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
-            <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-                FIELD DOCUMENTATION
-              </span>
-              <h2
-                id="infra-gallery-heading"
-                className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025] mt-1"
-              >
-                Infrastructure Project Gallery
-              </h2>
-              <p className="text-sm text-[#64716A] mt-1">
-                Authentic photographs from Swadeep&rsquo;s schools, Anganwadis, solar installations, and sanitation projects.
-              </p>
-            </div>
-            <Link
-              href="/gallery"
-              className="text-xs font-bold text-[#174B38] hover:text-[#F47B2A] transition-colors shrink-0"
-            >
-              View Full Organization Gallery →
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-            {visiblePhotos.map((photo, idx) => (
-              <button
-                key={photo.src}
-                type="button"
-                onClick={() => setLightboxIndex(idx)}
-                aria-label={`Open photo: ${photo.alt}`}
-                className="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#DCE7DF]/40 border border-[#DCE7DF] shadow-xs hover:shadow-md transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F47B2A]"
-              >
-                <Image
-                  src={photo.src}
-                  alt={photo.alt}
-                  fill
-                  sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition-colors" />
-              </button>
-            ))}
-          </div>
-
-          {galleryLimit < infraPhotos.length && (
-            <div className="text-center pt-2">
-              <button
-                type="button"
-                onClick={() => setGalleryLimit((prev) => prev + 12)}
-                className="px-6 py-2.5 rounded-full bg-white hover:bg-[#0B3025] text-[#0B3025] hover:text-white border border-[#0B3025]/25 text-xs sm:text-sm font-bold transition-colors"
-              >
-                Load More Field Photos ({infraPhotos.length - galleryLimit} remaining)
-              </button>
-            </div>
-          )}
-        </section>
-
-        {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 9: COLLABORATION CTA
+            SECTION 7: COLLABORATION CTA
         ═══════════════════════════════════════════════════════════════════════ */}
         <section className="relative rounded-3xl overflow-hidden bg-[#0B3025] text-white p-8 sm:p-12 text-center shadow-xl">
           <div className="absolute inset-0 z-0 pointer-events-none opacity-25">
@@ -728,68 +441,6 @@ export default function InfrastructureProgramPage() {
           </div>
         </section>
       </div>
-
-      {/* Accessible Photo Lightbox */}
-      {lightboxIndex !== null && infraPhotos[lightboxIndex] && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-label="Infrastructure field photo viewer"
-          className="fixed inset-0 z-[100] bg-black/90 text-white flex flex-col justify-between p-4 sm:p-6"
-          onClick={closeLightbox}
-        >
-          <div className="flex items-center justify-between" onClick={(e) => e.stopPropagation()}>
-            <span className="text-xs sm:text-sm font-mono text-white/80">
-              {lightboxIndex + 1} / {infraPhotos.length}
-            </span>
-            <button
-              type="button"
-              onClick={closeLightbox}
-              aria-label="Close photo viewer"
-              className="px-4 py-1.5 rounded-full bg-white/15 hover:bg-[#F47B2A] text-white text-xs sm:text-sm font-bold transition-colors"
-            >
-              ✕ Close
-            </button>
-          </div>
-
-          <div
-            className="relative flex-1 flex items-center justify-center my-4"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button
-              type="button"
-              onClick={prevPhoto}
-              aria-label="Previous photo"
-              className="absolute left-1 sm:left-4 z-10 w-10 h-10 rounded-full bg-black/60 hover:bg-white/20 text-white flex items-center justify-center font-bold"
-            >
-              ←
-            </button>
-
-            <div className="relative w-full max-w-4xl h-[70vh]">
-              <Image
-                src={infraPhotos[lightboxIndex].src}
-                alt={infraPhotos[lightboxIndex].alt}
-                fill
-                sizes="90vw"
-                className="object-contain"
-              />
-            </div>
-
-            <button
-              type="button"
-              onClick={nextPhoto}
-              aria-label="Next photo"
-              className="absolute right-1 sm:right-4 z-10 w-10 h-10 rounded-full bg-black/60 hover:bg-white/20 text-white flex items-center justify-center font-bold"
-            >
-              →
-            </button>
-          </div>
-
-          <p className="text-center text-xs sm:text-sm text-white/85" onClick={(e) => e.stopPropagation()}>
-            {infraPhotos[lightboxIndex].caption}
-          </p>
-        </div>
-      )}
     </main>
   );
 }
