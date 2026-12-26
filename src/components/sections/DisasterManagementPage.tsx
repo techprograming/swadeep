@@ -104,54 +104,56 @@ export default function DisasterManagementPage() {
       ═══════════════════════════════════════════════════════════════════════ */}
       <section
         aria-labelledby="disaster-hero-heading"
-        className="relative bg-[#0B3025] text-white py-16 sm:py-24 overflow-hidden"
+        className="relative bg-gradient-to-br from-[#0B3025] via-[#174B38] to-[#0B3025] text-white py-14 sm:py-20 overflow-hidden"
       >
-        <div className="absolute inset-0 z-0 pointer-events-none opacity-40">
-          <Image
-            src="/img/Disater/IMG20210527160205.jpg"
-            alt="Disaster Management and Relief Operations by Swadeep"
-            fill
-            priority
-            quality={95}
-            sizes="100vw"
-            className="object-cover object-center"
-          />
-        </div>
-        <div
-          className="absolute inset-0 z-0 pointer-events-none bg-gradient-to-r from-[#0B3025]/90 via-[#0B3025]/75 to-[#0B3025]/60"
-          aria-hidden="true"
-        />
+        <div className="container-wide section-padding relative z-10 max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <div className="lg:col-span-7 space-y-5">
+              {/* Breadcrumb */}
+              <nav aria-label="Breadcrumb" className="flex items-center space-x-2 text-xs sm:text-sm text-white/75">
+                <Link href="/" className="hover:text-white transition-colors">
+                  {t("navHome")}
+                </Link>
+                <span>/</span>
+                <Link href="/programs" className="hover:text-white transition-colors">
+                  {t("navWhatWeDo")}
+                </Link>
+                <span>/</span>
+                <span className="text-[#F47B2A] font-semibold">{program.title}</span>
+              </nav>
 
-        <div className="container-wide section-padding relative z-10 max-w-6xl mx-auto space-y-6">
-          {/* Breadcrumb */}
-          <nav aria-label="Breadcrumb" className="flex items-center space-x-2 text-xs sm:text-sm text-white/75">
-            <Link href="/" className="hover:text-white transition-colors">
-              {t("navHome")}
-            </Link>
-            <span>/</span>
-            <Link href="/programs" className="hover:text-white transition-colors">
-              {t("navWhatWeDo")}
-            </Link>
-            <span>/</span>
-            <span className="text-[#F47B2A] font-semibold">{program.title}</span>
-          </nav>
+              <div className="space-y-3">
+                <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 border border-white/20 text-[#F47B2A]">
+                  <ShieldCheckIcon size={14} />
+                  <span>{program.eyebrow}</span>
+                </span>
 
-          <div className="max-w-3xl space-y-4">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 border border-white/20 text-[#F47B2A]">
-              <ShieldCheckIcon size={14} />
-              <span>{program.eyebrow}</span>
-            </span>
+                <h1
+                  id="disaster-hero-heading"
+                  className="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight"
+                >
+                  {program.title}
+                </h1>
 
-            <h1
-              id="disaster-hero-heading"
-              className="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight"
-            >
-              {program.title}
-            </h1>
+                <p className="font-body text-base sm:text-lg text-white/90 leading-relaxed">
+                  {program.summary}
+                </p>
+              </div>
+            </div>
 
-            <p className="font-body text-base sm:text-lg text-white/90 leading-relaxed">
-              {program.summary}
-            </p>
+            <div className="lg:col-span-5">
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border border-white/15 bg-[#0B3025]">
+                <Image
+                  src="/img/Disater/IMG20210527160205.jpg"
+                  alt="Disaster Management and Relief Operations by Swadeep"
+                  fill
+                  priority
+                  quality={95}
+                  sizes="(max-width: 1024px) 100vw, 45vw"
+                  className="object-cover object-center"
+                />
+              </div>
+            </div>
           </div>
         </div>
       </section>
