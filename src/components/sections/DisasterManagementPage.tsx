@@ -162,66 +162,69 @@ export default function DisasterManagementPage() {
         ═══════════════════════════════════════════════════════════════════════ */}
         <section
           aria-labelledby="disaster-timeline-heading"
-          className="bg-white rounded-3xl p-6 sm:p-10 border border-[#DCE7DF] shadow-xs space-y-8"
+          className="space-y-8"
         >
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-7">
-              <div className="bg-gradient-to-br from-[#0B3025] via-[#174B38] to-[#205943] text-white rounded-2xl p-6 sm:p-8 border-l-4 border-[#F47B2A] shadow-lg space-y-5">
-                <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-white/10 px-3 py-1 rounded-full border border-white/15">
-                  DISASTER RESPONSE TRACK RECORD (2001 – 2021)
-                </span>
-                <h2
-                  id="disaster-timeline-heading"
-                  className="font-heading text-2xl sm:text-3xl font-extrabold text-white"
-                >
-                  Field Experience Across Major Calamities
-                </h2>
-                <p className="font-body text-white/90 text-sm sm:text-base leading-relaxed font-medium">
-                  Director and Senior team members of Swadeep are having great experience of work in following disasters:
+          <div className="max-w-3xl space-y-2">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
+              DISASTER RESPONSE TRACK RECORD (2001 – 2021)
+            </span>
+            <h2
+              id="disaster-timeline-heading"
+              className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]"
+            >
+              Field Experience Across Major Calamities
+            </h2>
+            <p className="font-body text-sm sm:text-base text-[#202B26]/85 leading-relaxed">
+              Director and Senior team members of Swadeep are having great experience of work in following disasters:
+            </p>
+          </div>
+
+          <div className="flex flex-wrap justify-center gap-4">
+            {TIMELINE_EVENTS.map((event) => (
+              <div
+                key={event.id}
+                className="w-full sm:w-[calc(50%-0.5rem)] lg:w-[calc(25%-0.75rem)] bg-white rounded-2xl p-5 border border-[#DCE7DF] shadow-xs space-y-2"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#F47B2A] text-white text-xs font-mono font-bold">
+                    {event.year}
+                  </span>
+                  <span className="text-[11px] font-semibold text-[#174B38]">
+                    {event.badge}
+                  </span>
+                </div>
+                <h3 className="font-heading text-base font-bold text-[#0B3025]">
+                  {event.title}
+                </h3>
+                <p className="text-xs text-[#64716A]">
+                  {event.location}
                 </p>
-
-                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-                  {TIMELINE_EVENTS.map((event) => (
-                    <li
-                      key={event.id}
-                      className="flex items-center justify-between gap-2 p-3.5 rounded-xl bg-white/10 border border-white/15 text-sm font-semibold text-white"
-                    >
-                      <span className="flex items-center gap-2 min-w-0">
-                        <CheckCircleIcon size={16} className="text-[#F47B2A] shrink-0" />
-                        <span className="truncate">{event.title}</span>
-                      </span>
-                      <span className="px-2.5 py-0.5 rounded-full bg-[#F47B2A] text-white text-[11px] font-mono font-bold shrink-0">
-                        {event.year}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
               </div>
+            ))}
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div className="rounded-2xl overflow-hidden shadow-xs border border-[#DCE7DF] bg-white">
+              <Image
+                src="/images/programs/disaster-1.jpg"
+                alt="Swadeep Disaster Management Relief Work"
+                width={800}
+                height={533}
+                className="w-full h-auto block"
+              />
             </div>
-
-            <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
-              <div className="rounded-2xl overflow-hidden shadow-md border border-[#DCE7DF] bg-[#F8F7F2]">
-                <Image
-                  src="/images/programs/disaster-1.jpg"
-                  alt="Swadeep Disaster Management Relief Work"
-                  width={600}
-                  height={400}
-                  className="w-full h-auto block"
-                />
-              </div>
-              <div className="rounded-2xl overflow-hidden shadow-md border border-[#DCE7DF] bg-[#F8F7F2]">
-                <Image
-                  src="/images/programs/disaster-2.jpg"
-                  alt="Swadeep Community Relief Distribution"
-                  width={600}
-                  height={400}
-                  className="w-full h-auto block"
-                />
-              </div>
+            <div className="rounded-2xl overflow-hidden shadow-xs border border-[#DCE7DF] bg-white">
+              <Image
+                src="/images/programs/disaster-2.jpg"
+                alt="Swadeep Community Relief Distribution"
+                width={800}
+                height={533}
+                className="w-full h-auto block"
+              />
             </div>
           </div>
 
-          <p className="font-body text-sm sm:text-base text-[#202B26]/85 leading-relaxed bg-[#F8F7F2] p-5 rounded-2xl border border-[#DCE7DF]">
+          <p className="font-body text-sm sm:text-base text-[#202B26]/85 leading-relaxed bg-white p-6 rounded-2xl border border-[#DCE7DF]">
             Apart from this, Swadeep has been actively working in the underserviced areas during latest calamities Gujarat and U/T Dadra Nagar Haveli has faced in last some years. These activities were performed with the support of some social groups and individuals. The major highlights of work are as below:
           </p>
         </section>
