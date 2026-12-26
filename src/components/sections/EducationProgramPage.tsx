@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { PROGRAMS_DATA } from "@/lib/programsData";
@@ -18,59 +18,6 @@ import {
   CompassIcon,
 } from "@/components/ui/Icons";
 import VideoModal from "@/components/ui/VideoModal";
-
-/* ─── Subtle Count-Up Metric Display ─── */
-function AnimatedMetric({ value }: { value: string }) {
-  const [display, setDisplay] = useState(value);
-  const ref = useRef<HTMLDivElement>(null);
-  const hasAnimated = useRef(false);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-
-    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReduced) return;
-
-    const match = value.match(/^([\d,]+)(\+?)$/);
-    if (!match) return;
-
-    const target = parseInt(match[1].replace(/,/g, ""), 10);
-    const suffix = match[2] || "";
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting && !hasAnimated.current) {
-          hasAnimated.current = true;
-          const duration = 900;
-          const start = performance.now();
-          const step = (now: number) => {
-            const progress = Math.min(1, (now - start) / duration);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            const current = Math.round(target * eased);
-            setDisplay(progress >= 1 ? value : current.toLocaleString("en-US") + suffix);
-            if (progress < 1) requestAnimationFrame(step);
-          };
-          requestAnimationFrame(step);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.3 }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [value]);
-
-  return (
-    <div
-      ref={ref}
-      className="font-heading text-3xl sm:text-4xl lg:text-5xl font-black text-[#F47B2A] tracking-tight"
-    >
-      {display}
-    </div>
-  );
-}
 
 const PRE_PRIMARY_ASPECTS = [
   {
@@ -115,13 +62,6 @@ const PRE_PRIMARY_ASPECTS = [
   },
 ];
 
-const STEM_PILLARS = [
-  { letter: "S", name: "Science", subtitle: "Curiosity & Experiments" },
-  { letter: "T", name: "Technology", subtitle: "Modern Learning Tools" },
-  { letter: "E", name: "Engineering", subtitle: "Hands-On Problem Solving" },
-  { letter: "M", name: "Mathematics", subtitle: "Analytical Thinking" },
-];
-
 export default function EducationProgramPage() {
   const { t } = useLanguage();
   const program = PROGRAMS_DATA.education;
@@ -140,7 +80,7 @@ export default function EducationProgramPage() {
         aria-labelledby="education-hero-heading"
         className="relative bg-[#0B3025] text-white py-16 sm:py-24 overflow-hidden"
       >
-        <div className="absolute inset-0 z-0 pointer-events-none opacity-40">
+        <div className="absolute inset-0 z-0 pointer-events-none opacity-35">
           <Image
             src="/img/best-2025-26/gyanjyot-icds-workshop.jpg"
             alt="Children learning in Swadeep Education Program"
@@ -152,7 +92,7 @@ export default function EducationProgramPage() {
           />
         </div>
         <div
-          className="absolute inset-0 z-0 pointer-events-none bg-gradient-to-r from-[#0B3025]/92 via-[#0B3025]/78 to-[#0B3025]/60"
+          className="absolute inset-0 z-0 pointer-events-none bg-gradient-to-r from-[#0B3025]/95 via-[#0B3025]/85 to-[#0B3025]/70"
           aria-hidden="true"
         />
 
@@ -211,43 +151,7 @@ export default function EducationProgramPage() {
 
       <div className="container-wide section-padding max-w-6xl mx-auto py-12 sm:py-16 space-y-20">
         {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 2: IMPACT STATISTICS (4-CARD BENTO LAYOUT)
-        ═══════════════════════════════════════════════════════════════════════ */}
-        <section aria-labelledby="education-stats-heading" className="space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-            <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-                EDUCATION REACH
-              </span>
-              <h2
-                id="education-stats-heading"
-                className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025] mt-1"
-              >
-                Impact Across Communities
-              </h2>
-            </div>
-            <p className="text-xs text-[#64716A] font-medium">
-              Reporting Period: {program.targetGroupsAndScope.reportingPeriod}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {program.statsBanner.map((stat, i) => (
-              <div
-                key={i}
-                className="bg-white rounded-2xl p-6 border border-[#DCE7DF] shadow-xs hover:shadow-md transition-all hover:-translate-y-0.5 space-y-1.5"
-              >
-                <AnimatedMetric value={stat.value} />
-                <p className="font-heading text-sm font-bold text-[#0B3025]">
-                  {stat.label}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 3: PRE-PRIMARY EDUCATION (WORK WITH ANGANWADI)
+            SECTION 2: PRE-PRIMARY EDUCATION (WORK WITH ANGANWADI)
         ═══════════════════════════════════════════════════════════════════════ */}
         <section
           id="pre-primary"
@@ -491,26 +395,6 @@ export default function EducationProgramPage() {
               >
                 STEM Spark Program
               </h2>
-
-              {/* Four Visual STEM Subject Indicators */}
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                {STEM_PILLARS.map((pillar) => (
-                  <div
-                    key={pillar.letter}
-                    className="p-3 rounded-2xl bg-[#F8F7F2] border border-[#DCE7DF] hover:border-[#F47B2A]/50 transition-colors"
-                  >
-                    <span className="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-[#0B3025] text-[#F47B2A] font-heading font-black text-sm">
-                      {pillar.letter}
-                    </span>
-                    <div className="font-heading font-bold text-xs text-[#0B3025] mt-2">
-                      {pillar.name}
-                    </div>
-                    <div className="text-[11px] text-[#64716A]">
-                      {pillar.subtitle}
-                    </div>
-                  </div>
-                ))}
-              </div>
 
               <p className="font-body text-[#202B26]/85 text-sm sm:text-base leading-relaxed">
                 Swadeep&rsquo;s STEM Spark Program is an innovative educational initiative aimed at enhancing the quality of school education by integrating Science, Technology, Engineering and Mathematics (STEM) into classroom learning, with a strong emphasis on teacher training and capacity building. The program seeks to move beyond conventional teaching methods, enabling students to develop critical thinking, creativity, scientific curiosity and problem-solving skills.
