@@ -140,8 +140,8 @@ export default function EducationProgramPage() {
               {[
                 { href: "#pre-primary", label: "01 • Pre-Primary" },
                 { href: "#elementary", label: "02 • Elementary" },
-                { href: "#beyond-elementary", label: "03 • Beyond Elementary" },
-                { href: "#stem-spark", label: "04 • STEM Spark" },
+                { href: "#stem-spark", label: "03 • STEM Spark" },
+                { href: "#beyond-elementary", label: "04 • Beyond Elementary" },
                 { href: "#education-videos", label: "05 • Field Videos" },
               ].map((item) => (
                 <a
@@ -305,12 +305,67 @@ export default function EducationProgramPage() {
         </section>
 
         {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 5: BEYOND ELEMENTARY
+            SECTION 5: STEM SPARK PROGRAM
+        ═══════════════════════════════════════════════════════════════════════ */}
+        <section
+          id="stem-spark"
+          aria-labelledby="stem-spark-heading"
+          className="scroll-mt-28 bg-white rounded-3xl p-6 sm:p-10 border border-[#DCE7DF] shadow-xs space-y-8"
+        >
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-7 space-y-5">
+              <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+                STAGE 03 • STEM EDUCATION
+              </span>
+
+              <h2
+                id="stem-spark-heading"
+                className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]"
+              >
+                STEM Spark Program
+              </h2>
+
+              <p className="font-body text-[#202B26]/85 text-sm sm:text-base leading-relaxed">
+                Swadeep&rsquo;s STEM Spark Program is an innovative educational initiative aimed at enhancing the quality of school education by integrating Science, Technology, Engineering and Mathematics (STEM) into classroom learning, with a strong emphasis on teacher training and capacity building. The program seeks to move beyond conventional teaching methods, enabling students to develop critical thinking, creativity, scientific curiosity and problem-solving skills.
+              </p>
+
+              <div className="p-5 rounded-2xl bg-[#F8F7F2] border-l-4 border-[#F47B2A]">
+                <span className="block text-[11px] font-bold uppercase tracking-wider text-[#174B38] mb-1">
+                  TEACHER TRAINING &amp; HANDS-ON PEDAGOGY
+                </span>
+                <p className="font-body text-[#202B26]/90 text-sm sm:text-base leading-relaxed">
+                  Through interactive STEM activities and hands-on experiments, the program seeks to build a strong academic foundation. Teacher trainings will empower educators with modern STEM &amp; teaching-learning pedagogical techniques, enabling them to deliver engaging and effective Science &amp; Math lessons.
+                </p>
+              </div>
+            </div>
+
+            <div className="lg:col-span-5">
+              <div className="rounded-2xl overflow-hidden shadow-md border border-[#DCE7DF] bg-[#F8F7F2] group">
+                <Image
+                  src="/images/education/stem-spark-program.jpg"
+                  alt="STEM Spark Program - Swadeep Shikshan Vikas Sanstha"
+                  width={1280}
+                  height={853}
+                  className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.03]"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-[#DCE7DF]/35 border border-[#DCE7DF] rounded-2xl p-6 text-center">
+            <p className="font-body text-[#0B3025] font-medium text-sm sm:text-base max-w-4xl mx-auto leading-relaxed">
+              We would love to expand our scope of work with other states to share our expertise in for school level computer literacy, Science-Mathematics on wheel, Self-defense training for women and of course, in the field of training and capacity building.
+            </p>
+          </div>
+        </section>
+
+        {/* ═══════════════════════════════════════════════════════════════════════
+            SECTION 6: BEYOND ELEMENTARY
         ═══════════════════════════════════════════════════════════════════════ */}
         <section id="beyond-elementary" aria-labelledby="beyond-heading" className="scroll-mt-28 space-y-8">
           <div className="space-y-2">
             <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-              STAGE 03 • BEYOND ELEMENTARY
+              STAGE 04 • BEYOND ELEMENTARY
             </span>
             <h2
               id="beyond-heading"
@@ -320,7 +375,7 @@ export default function EducationProgramPage() {
             </h2>
           </div>
 
-          {/* 5A. High School Support — Featured Editorial Banner */}
+          {/* 6A. High School Support — Featured Editorial Banner */}
           <article className="bg-white rounded-3xl p-6 sm:p-10 border border-[#DCE7DF] border-l-4 border-l-[#F47B2A] shadow-xs space-y-3">
             <span className="text-xs font-bold uppercase tracking-wider text-[#174B38]">
               SECONDARY &amp; ADOLESCENT MENTORING
@@ -333,7 +388,7 @@ export default function EducationProgramPage() {
             </p>
           </article>
 
-          {/* 5B & 5C. Adult Literacy & Open Schooling — Editorial Photo Cards */}
+          {/* 6B & 6C. Adult Literacy & Open Schooling — Editorial Photo Cards */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <article className="bg-white rounded-3xl overflow-hidden border border-[#DCE7DF] shadow-xs flex flex-col group">
               <div className="relative w-full aspect-[16/10] bg-[#F8F7F2] overflow-hidden">
@@ -380,61 +435,6 @@ export default function EducationProgramPage() {
                 </p>
               </div>
             </article>
-          </div>
-        </section>
-
-        {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 6: STEM SPARK PROGRAM
-        ═══════════════════════════════════════════════════════════════════════ */}
-        <section
-          id="stem-spark"
-          aria-labelledby="stem-spark-heading"
-          className="scroll-mt-28 bg-white rounded-3xl p-6 sm:p-10 border border-[#DCE7DF] shadow-xs space-y-8"
-        >
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-7 space-y-5">
-              <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
-                STAGE 04 • STEM EDUCATION
-              </span>
-
-              <h2
-                id="stem-spark-heading"
-                className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]"
-              >
-                STEM Spark Program
-              </h2>
-
-              <p className="font-body text-[#202B26]/85 text-sm sm:text-base leading-relaxed">
-                Swadeep&rsquo;s STEM Spark Program is an innovative educational initiative aimed at enhancing the quality of school education by integrating Science, Technology, Engineering and Mathematics (STEM) into classroom learning, with a strong emphasis on teacher training and capacity building. The program seeks to move beyond conventional teaching methods, enabling students to develop critical thinking, creativity, scientific curiosity and problem-solving skills.
-              </p>
-
-              <div className="p-5 rounded-2xl bg-[#F8F7F2] border-l-4 border-[#F47B2A]">
-                <span className="block text-[11px] font-bold uppercase tracking-wider text-[#174B38] mb-1">
-                  TEACHER TRAINING &amp; HANDS-ON PEDAGOGY
-                </span>
-                <p className="font-body text-[#202B26]/90 text-sm sm:text-base leading-relaxed">
-                  Through interactive STEM activities and hands-on experiments, the program seeks to build a strong academic foundation. Teacher trainings will empower educators with modern STEM &amp; teaching-learning pedagogical techniques, enabling them to deliver engaging and effective Science &amp; Math lessons.
-                </p>
-              </div>
-            </div>
-
-            <div className="lg:col-span-5">
-              <div className="rounded-2xl overflow-hidden shadow-md border border-[#DCE7DF] bg-[#F8F7F2] group">
-                <Image
-                  src="/images/education/stem-spark-program.jpg"
-                  alt="STEM Spark Program - Swadeep Shikshan Vikas Sanstha"
-                  width={1280}
-                  height={853}
-                  className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.03]"
-                />
-              </div>
-            </div>
-          </div>
-
-          <div className="bg-[#DCE7DF]/35 border border-[#DCE7DF] rounded-2xl p-6 text-center">
-            <p className="font-body text-[#0B3025] font-medium text-sm sm:text-base max-w-4xl mx-auto leading-relaxed">
-              We would love to expand our scope of work with other states to share our expertise in for school level computer literacy, Science-Mathematics on wheel, Self-defense training for women and of course, in the field of training and capacity building.
-            </p>
           </div>
         </section>
 
