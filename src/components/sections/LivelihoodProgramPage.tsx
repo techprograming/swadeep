@@ -29,7 +29,7 @@ const FISHING_EQUIPMENT = [
 const EQUIPMENT_CARDS = [
   {
     title: "Ice box",
-    image: "/img/best-2025-26/livelihood-fisheries-bicycle-kit.jpg",
+    image: "/img/Livelihood/Swadeep-Shikshan-Vikas-Sanstha-Fishries-7-400x300.jpg",
     alt: "Insulated ice boxes for fishermen at Tragadi port",
     description:
       "Insulated ice boxes help fishermen preserve their fresh catch at sea and during transport, preventing spoilage and ensuring better market prices.",
