@@ -12,6 +12,7 @@ import DisasterManagementPage from "@/components/sections/DisasterManagementPage
 import EducationProgramPage from "@/components/sections/EducationProgramPage";
 import HealthProgramPage from "@/components/sections/HealthProgramPage";
 import LivelihoodProgramPage from "@/components/sections/LivelihoodProgramPage";
+import InfrastructureProgramPage from "@/components/sections/InfrastructureProgramPage";
 
 export default function ProgramDetailPage() {
   const params = useParams();
@@ -47,6 +48,10 @@ export default function ProgramDetailPage() {
 
   if (normalizedSlug === "livelihood") {
     return <LivelihoodProgramPage />;
+  }
+
+  if (normalizedSlug === "infrastructure") {
+    return <InfrastructureProgramPage />;
   }
 
   // Filter verified videos for this program
