@@ -91,50 +91,26 @@ export default function VideosPage() {
   const featuredVideo: YouTubeVideoItem = YOUTUBE_VIDEOS[0];
 
   return (
-    <main id="main-content" className="flex-1 min-h-screen bg-cream">
+    <main id="main-content" className="flex-1 min-h-screen bg-[#FAF9F6] pb-20">
       {/* ════════════════════════════════════
-          1. COMPACT EDITORIAL HERO
+          1. MINIMAL EDITORIAL HEADER
       ════════════════════════════════════ */}
-      <section className="relative pt-32 sm:pt-36 lg:pt-40 pb-14 sm:pb-16 bg-[#0B3025] text-white overflow-hidden">
-        {/* Subtle geometric circles */}
-        <div className="absolute inset-0 opacity-[0.04] pointer-events-none">
-          <div className="absolute -top-12 -right-12 w-96 h-96 rounded-full border-2 border-white" />
-          <div className="absolute bottom-0 left-10 w-72 h-72 rounded-full border border-white" />
+      <header
+        aria-labelledby="videos-hero-heading"
+        className="pt-28 sm:pt-32 lg:pt-36 pb-8 sm:pb-10 bg-white border-b border-forest/10"
+      >
+        <div className="container-wide max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p className="text-xs font-semibold tracking-[0.18em] uppercase text-[#F47B2A] mb-2">
+            Swadeep Shikshan Vikas Sanstha
+          </p>
+          <h1
+            id="videos-hero-heading"
+            className="font-heading text-3xl sm:text-5xl font-extrabold tracking-tight text-[#0B3025] leading-tight"
+          >
+            Activity Video Gallery
+          </h1>
         </div>
-
-        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 space-y-4">
-          <div className="max-w-3xl space-y-2">
-            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">
-              {"Activity Video Gallery"}
-            </h1>
-            <p className="font-body text-xs sm:text-sm text-white/85 leading-relaxed max-w-2xl">
-              {"Experience authentic on-ground moments from rural Gujarat: classroom innovations, Anganwadi capacity building workshops, child health check-ups, and community empowerment sessions."}
-            </p>
-          </div>
-
-          {/* Quick Hero Actions */}
-          <div className="pt-2 flex flex-wrap items-center gap-3">
-            <a
-              href={YOUTUBE_CHANNEL.subscribeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-red-600 hover:bg-red-700 text-white font-bold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all"
-            >
-              <YoutubeIcon size={16} />
-              <span>{"Subscribe on YouTube"}</span>
-              <ExternalLinkIcon size={13} className="opacity-80" />
-            </a>
-
-            <Link
-              href="/gallery"
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-bold border border-white/20 transition-all"
-            >
-              <CameraIcon size={15} />
-              <span>{"Photo Gallery (86 Photos)"}</span>
-            </Link>
-          </div>
-        </div>
-      </section>
+      </header>
 
       {/* Main Content Area */}
       <div className="max-w-6xl mx-auto px-4 sm:px-6 space-y-10 sm:space-y-12 mt-8 sm:mt-10">

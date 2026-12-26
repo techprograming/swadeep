@@ -158,28 +158,24 @@ export default function CaseStudyPage() {
   }, [activeStudy, currentPage, closeViewer, goToPage, handleZoomIn, handleZoomOut]);
 
   return (
-    <main id="main-content" className="pt-32 sm:pt-36 lg:pt-40 pb-20 bg-cream min-h-screen">
-      {/* 1. Editorial Hero */}
-      <section className="relative bg-[#0B3025] text-white overflow-hidden py-12 sm:py-16">
-        <div className="absolute inset-0 opacity-[0.04] pointer-events-none">
-          <div className="absolute -top-12 -right-12 w-96 h-96 rounded-full border-2 border-white" />
-          <div className="absolute bottom-0 left-10 w-72 h-72 rounded-full border border-white" />
+    <main id="main-content" className="flex-1 bg-[#FAF9F6] pb-20 min-h-screen">
+      {/* 1. Minimal Editorial Header */}
+      <header
+        aria-labelledby="case-study-hero-heading"
+        className="pt-28 sm:pt-32 lg:pt-36 pb-8 sm:pb-10 bg-white border-b border-forest/10"
+      >
+        <div className="container-wide max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p className="text-xs font-semibold tracking-[0.18em] uppercase text-[#F47B2A] mb-2">
+            Swadeep Shikshan Vikas Sanstha
+          </p>
+          <h1
+            id="case-study-hero-heading"
+            className="font-heading text-3xl sm:text-5xl font-extrabold tracking-tight text-[#0B3025] leading-tight"
+          >
+            Case Study
+          </h1>
         </div>
-
-        <div className="relative z-10 container-wide section-padding max-w-6xl mx-auto space-y-4">
-          <div className="max-w-3xl space-y-2">
-            <span className="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-white/10 border border-white/20 text-[#F47B2A]">
-              RESOURCES • CASE STUDIES
-            </span>
-            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight">
-              Case Study
-            </h1>
-            <p className="font-body text-sm sm:text-base text-white/85 leading-relaxed">
-              Real grassroots stories, field evaluations, and documented community outcomes from Swadeep Shikshan Vikas Sanstha&rsquo;s programs across Gujarat.
-            </p>
-          </div>
-        </div>
-      </section>
+      </header>
 
       <div className="container-wide section-padding max-w-6xl mx-auto py-12 sm:py-16 space-y-12">
         {/* Case Study Cards Grid */}

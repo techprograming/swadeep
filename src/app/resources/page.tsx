@@ -436,43 +436,26 @@ export default function ResourcesPage() {
   }, [previewDoc, reports]);
 
   return (
-    <main id="main-content" className="pt-32 sm:pt-36 lg:pt-40 pb-20 bg-cream min-h-screen">
+    <main id="main-content" className="flex-1 bg-[#FAF9F6] pb-20 min-h-screen">
       {/* ════════════════════════════════════
-          1. COMPACT EDITORIAL HEADER
+          1. MINIMAL EDITORIAL HEADER
       ════════════════════════════════════ */}
-      <section className="relative bg-[#0B3025] text-white overflow-hidden py-12 sm:py-16">
-        {/* Subtle geometric pattern */}
-        <div className="absolute inset-0 opacity-[0.04] pointer-events-none">
-          <div className="absolute -top-12 -right-12 w-96 h-96 rounded-full border-2 border-white" />
-          <div className="absolute top-1/2 left-0 w-64 h-64 rounded-full border border-white" />
+      <header
+        aria-labelledby="reports-hero-heading"
+        className="pt-28 sm:pt-32 lg:pt-36 pb-8 sm:pb-10 bg-white border-b border-forest/10"
+      >
+        <div className="container-wide max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p className="text-xs font-semibold tracking-[0.18em] uppercase text-[#F47B2A] mb-2">
+            Swadeep Shikshan Vikas Sanstha
+          </p>
+          <h1
+            id="reports-hero-heading"
+            className="font-heading text-3xl sm:text-5xl font-extrabold tracking-tight text-[#0B3025] leading-tight"
+          >
+            Reports
+          </h1>
         </div>
-
-        <div className="relative z-10 container-wide section-padding max-w-6xl mx-auto space-y-4">
-          <div className="max-w-3xl space-y-2">
-            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white">
-              Reports
-            </h1>
-            <p className="font-body text-xs sm:text-sm text-white/85 leading-relaxed max-w-2xl">
-              {"Explore audited statutory annual reports, chartered accountant balance sheets, foreign contribution (FCRA) accounts, and brochure."}
-            </p>
-          </div>
-
-          {/* Statutory Credentials */}
-          <div className="flex flex-wrap items-center gap-2.5 pt-1 text-xs">
-            <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/[0.08] border border-white/[0.12] text-white">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0" />
-              <span>Section 80G & 12A Certified</span>
-            </div>
-            <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/[0.08] border border-white/[0.12] text-white">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0" />
-              <span>MHA FCRA Registered</span>
-            </div>
-            <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/[0.08] border border-white/[0.12] text-white font-mono">
-              <span>32 Verified Reports</span>
-            </div>
-          </div>
-        </div>
-      </section>
+      </header>
 
       {/* ════════════════════════════════════
           MAIN CONTENT AREA
