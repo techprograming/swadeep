@@ -50,7 +50,7 @@ const EQUIPMENT_CARDS = [
   },
   {
     title: "Tarpaulin",
-    image: "/img/Livelihood/Swadeep-Shikshan-Vikas-Sanstha-Fishries-10-400x300.jpg",
+    image: "/img/Livelihood/WhatsApp%20Image%202026-12-15%20at%2010.10.02%20PM.jpeg",
     alt: "Tarpaulin distribution to fishing community",
     description:
       "Durable waterproof tarpaulins provide clean surfaces for sorting and drying fish and protect catches and shelters from sudden rain.",
