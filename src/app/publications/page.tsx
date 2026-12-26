@@ -242,19 +242,6 @@ const OFFICIAL_PUBLICATIONS: PublicationItem[] = [
     description:
       "Continuation workbook featuring interactive puzzles, counting games, and creative skill-building tasks for primary learners.",
   },
-  {
-    id: "pub-ramta-ramata",
-    title: "Ramta-Ramata Activity Book",
-    category: "Play-Based Learning",
-    groupCategory: "education",
-    groupCategoryEn: "Education",
-    size: "4.57 MB",
-    fileUrl: "/publications/Ramta-Ramata-book.pdf",
-    coverImage: "/publications/covers/Ramta-Ramata-book.jpg",
-    badgeEn: "Play & Learn",
-    description:
-      "Playful Gujarati learning-by-doing booklet designed to spark curiosity and joyful classroom engagement.",
-  },
 ];
 
 const CATEGORIES: { key: "All" | PublicationGroup; label: string }[] = [
