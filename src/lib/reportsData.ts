@@ -133,54 +133,6 @@ export const VERIFIED_REPORTS: PreviewDocument[] = [
     size: "8.26 MB",
   },
   {
-    id: "rep-10",
-    title: "Swadeep Annual Report 2015-16",
-    
-    category: "Annual Report",
-    
-    year: "2015-16",
-    description: "Official published annual report of Swadeep Shikshan Vikas Sanstha for 2015-16 (6.08 MB).",
-    
-    fileUrl: "/reports/annual-reports/Swadeep-Annual-Report-2015-16.pdf",
-    size: "6.08 MB",
-  },
-  {
-    id: "rep-11",
-    title: "Swadeep Annual Report 2014-15",
-    
-    category: "Annual Report",
-    
-    year: "2014-15",
-    description: "Official published annual report of Swadeep Shikshan Vikas Sanstha for 2014-15 (2.50 MB).",
-    
-    fileUrl: "/reports/annual-reports/Swadeep-Annual-Report-2014-15.pdf",
-    size: "2.50 MB",
-  },
-  {
-    id: "rep-12",
-    title: "Swadeep Annual Report 2013-14",
-    
-    category: "Annual Report",
-    
-    year: "2013-14",
-    description: "Official published annual report of Swadeep Shikshan Vikas Sanstha for 2013-14 (2.71 MB).",
-    
-    fileUrl: "/reports/annual-reports/Swadeep-Annual-Report-2013-14.pdf",
-    size: "2.71 MB",
-  },
-  {
-    id: "rep-13",
-    title: "Swadeep Annual Report 2012-13",
-    
-    category: "Annual Report",
-    
-    year: "2012-13",
-    description: "Official published annual report of Swadeep Shikshan Vikas Sanstha for 2012-13 (2.33 MB).",
-    
-    fileUrl: "/reports/annual-reports/Swadeep-Annual-Report-2012-13.pdf",
-    size: "2.33 MB",
-  },
-  {
     id: "rep-13a",
     title: "Swadeep Audit Report 2025-26",
     category: "Audit Report",
@@ -295,18 +247,6 @@ export const VERIFIED_REPORTS: PreviewDocument[] = [
     size: "0.83 MB",
   },
   {
-    id: "rep-22",
-    title: "Swadeep Audit Report 2015-16",
-    
-    category: "Audit Report",
-    
-    year: "2015-16",
-    description: "Official published audit report of Swadeep Shikshan Vikas Sanstha for 2015-16 (0.82 MB).",
-    
-    fileUrl: "/reports/audit-reports/Swadeep-Audit-Report-2015-16.pdf",
-    size: "0.82 MB",
-  },
-  {
     id: "rep-23",
     title: "Swadeep FCRA Accounts 2024",
     
@@ -401,30 +341,6 @@ export const VERIFIED_REPORTS: PreviewDocument[] = [
     
     fileUrl: "/reports/fc-accounts/Swadeep-FC-Account-2017.pdf",
     size: "0.27 MB",
-  },
-  {
-    id: "rep-31",
-    title: "Swadeep FC Account 2016",
-    
-    category: "FC Accounts",
-    
-    year: "2016",
-    description: "Official published fc accounts of Swadeep Shikshan Vikas Sanstha for 2016 (0.55 MB).",
-    
-    fileUrl: "/reports/fc-accounts/Swadeep-FC-Account-2016.pdf",
-    size: "0.55 MB",
-  },
-  {
-    id: "rep-32",
-    title: "Swadeep FC Account 2015",
-    
-    category: "FC Accounts",
-    
-    year: "2015",
-    description: "Official published fc accounts of Swadeep Shikshan Vikas Sanstha for 2015 (0.60 MB).",
-    
-    fileUrl: "/reports/fc-accounts/Swadeep-FC-Account-2015.pdf",
-    size: "0.60 MB",
   },
 ];
 
