@@ -279,11 +279,6 @@ export default function ProgramDetailPage() {
                 </div>
               </div>
 
-              <div className="bg-forest-50/80 border border-forest/15 rounded-3xl p-6 sm:p-8 text-center">
-                <p className="font-body text-forest-dark font-medium text-sm sm:text-base max-w-4xl mx-auto leading-relaxed">
-                  We would love to expand our scope of work with other states to share our expertise in for school level computer literacy, Science-Mathematics on wheel, Self-defense training for women and of course, in the field of training and capacity building.
-                </p>
-              </div>
             </section>
 
             {/* 4. STEM Spark Program */}
@@ -316,6 +311,12 @@ export default function ProgramDetailPage() {
                 </div>
               </div>
             </section>
+
+            <div className="bg-forest-50/80 border border-forest/15 rounded-3xl p-6 sm:p-8 text-center">
+              <p className="font-body text-forest-dark font-medium text-sm sm:text-base max-w-4xl mx-auto leading-relaxed">
+                We would love to expand our scope of work with other states to share our expertise in for school level computer literacy, Science-Mathematics on wheel, Self-defense training for women and of course, in the field of training and capacity building.
+              </p>
+            </div>
           </>
         ) : normalizedSlug === "health" ? (
           <>
