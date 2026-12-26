@@ -158,82 +158,91 @@ export default function DisasterManagementPage() {
 
       <div className="container-wide section-padding max-w-6xl mx-auto py-12 sm:py-16 space-y-16">
         {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 2: FIELD EXPERIENCE ACROSS MAJOR CALAMITIES (EDITORIAL STORY)
+            SECTION 2: FIELD EXPERIENCE ACROSS MAJOR CALAMITIES
         ═══════════════════════════════════════════════════════════════════════ */}
         <section
           aria-labelledby="disaster-timeline-heading"
-          className="bg-white rounded-3xl p-6 sm:p-10 lg:p-12 border border-[#DCE7DF] shadow-xs space-y-10"
+          className="bg-white rounded-3xl p-6 sm:p-10 border border-[#DCE7DF] shadow-xs space-y-8"
         >
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-            {/* Left: Narrative Reading Timeline */}
-            <div className="lg:col-span-7 space-y-6">
-              <div className="space-y-2">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-                  OUR JOURNEY OF SERVICE (2001 – 2021)
-                </span>
-                <h2
-                  id="disaster-timeline-heading"
-                  className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]"
+          <div className="space-y-2">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
+              DISASTER RESPONSE TRACK RECORD (2001 – 2021)
+            </span>
+            <h2
+              id="disaster-timeline-heading"
+              className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]"
+            >
+              Field Experience Across Major Calamities
+            </h2>
+            <p className="font-body text-sm sm:text-base text-[#202B26]/85 leading-relaxed">
+              Director and Senior team members of Swadeep are having great experience of work in following disasters:
+            </p>
+          </div>
+
+          {/* Clean 2-Column List with Subtle Dividers */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 border-t border-b border-[#DCE7DF] divide-y md:divide-y-0">
+            <ul className="divide-y divide-[#DCE7DF]">
+              {TIMELINE_EVENTS.slice(0, 4).map((event) => (
+                <li
+                  key={event.id}
+                  className="py-3.5 flex items-center justify-between gap-4"
                 >
-                  Field Experience Across Major Calamities
-                </h2>
-                <p className="font-body text-sm sm:text-base text-[#202B26]/85 leading-relaxed">
-                  Director and Senior team members of Swadeep are having great experience of work in following disasters:
-                </p>
-              </div>
-
-              <ol className="relative border-l-2 border-[#DCE7DF] pl-6 space-y-6">
-                {TIMELINE_EVENTS.map((event) => (
-                  <li key={event.id} className="relative">
-                    <span
-                      className="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-[#F47B2A] ring-4 ring-white"
-                      aria-hidden="true"
-                    />
-                    <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
-                      <span className="font-mono text-sm font-bold text-[#F47B2A]">
-                        {event.year}
-                      </span>
-                      <h3 className="font-heading text-base sm:text-lg font-bold text-[#0B3025]">
-                        {event.title}
-                      </h3>
-                      <span className="text-xs text-[#64716A]">
-                        • {event.location}
-                      </span>
+                  <div className="min-w-0">
+                    <div className="font-heading text-sm sm:text-base font-bold text-[#0B3025]">
+                      {event.title}
                     </div>
-                    <p className="font-body text-sm text-[#202B26]/80 leading-relaxed mt-1">
-                      {event.summary}
-                    </p>
-                  </li>
-                ))}
-              </ol>
-            </div>
+                    <div className="text-xs text-[#64716A] mt-0.5">
+                      {event.location}
+                    </div>
+                  </div>
+                  <span className="font-mono text-sm font-bold text-[#F47B2A] shrink-0">
+                    {event.year}
+                  </span>
+                </li>
+              ))}
+            </ul>
 
-            {/* Right: Authentic Field Photographs */}
-            <div className="lg:col-span-5 space-y-5 lg:sticky lg:top-28">
-              <figure className="rounded-2xl overflow-hidden border border-[#DCE7DF] bg-[#F8F7F2] shadow-xs">
-                <Image
-                  src="/images/programs/disaster-1.jpg"
-                  alt="Swadeep Disaster Management Relief Work"
-                  width={800}
-                  height={533}
-                  className="w-full h-auto block"
-                />
-                <figcaption className="px-4 py-2.5 text-xs text-[#64716A] font-medium">
-                  Standing with communities during emergency relief operations
-                </figcaption>
-              </figure>
-              <figure className="rounded-2xl overflow-hidden border border-[#DCE7DF] bg-[#F8F7F2] shadow-xs">
-                <Image
-                  src="/images/programs/disaster-2.jpg"
-                  alt="Swadeep Community Relief Distribution"
-                  width={800}
-                  height={533}
-                  className="w-full h-auto block"
-                />
-                <figcaption className="px-4 py-2.5 text-xs text-[#64716A] font-medium">
-                  Reaching underserved families with essential supplies
-                </figcaption>
-              </figure>
+            <ul className="divide-y divide-[#DCE7DF] border-t md:border-t-0 border-[#DCE7DF]">
+              {TIMELINE_EVENTS.slice(4).map((event) => (
+                <li
+                  key={event.id}
+                  className="py-3.5 flex items-center justify-between gap-4"
+                >
+                  <div className="min-w-0">
+                    <div className="font-heading text-sm sm:text-base font-bold text-[#0B3025]">
+                      {event.title}
+                    </div>
+                    <div className="text-xs text-[#64716A] mt-0.5">
+                      {event.location}
+                    </div>
+                  </div>
+                  <span className="font-mono text-sm font-bold text-[#F47B2A] shrink-0">
+                    {event.year}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Authentic Field Photographs */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div className="rounded-2xl overflow-hidden border border-[#DCE7DF] bg-[#F8F7F2] shadow-xs">
+              <Image
+                src="/images/programs/disaster-1.jpg"
+                alt="Swadeep Disaster Management Relief Work"
+                width={800}
+                height={533}
+                className="w-full h-auto block"
+              />
+            </div>
+            <div className="rounded-2xl overflow-hidden border border-[#DCE7DF] bg-[#F8F7F2] shadow-xs">
+              <Image
+                src="/images/programs/disaster-2.jpg"
+                alt="Swadeep Community Relief Distribution"
+                width={800}
+                height={533}
+                className="w-full h-auto block"
+              />
             </div>
           </div>
 
