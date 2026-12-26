@@ -23,13 +23,12 @@ const FISHING_EQUIPMENT = [
   "Individual first aid box",
   "Boat first aid box",
   "Instruments for packaging",
-  "Gloves",
 ];
 
 const EQUIPMENT_CARDS = [
   {
     title: "Ice box",
-    image: "/img/Livelihood/Swadeep-Shikshan-Vikas-Sanstha-Fishries-7-400x300.jpg",
+    image: "/images/programs/ice-box.jpg",
     alt: "Insulated ice boxes for fishermen at Tragadi port",
     description:
       "Insulated ice boxes help fishermen preserve their fresh catch at sea and during transport, preventing spoilage and ensuring better market prices.",
@@ -82,13 +81,6 @@ const EQUIPMENT_CARDS = [
     alt: "Neatly packaged dried fish bundles",
     description:
       "Proper weighing, sealing, and packaging tools help fishermen and women's groups brand and sell hygienic, market-ready fish products.",
-  },
-  {
-    title: "Gloves",
-    image: "/img/Livelihood/WhatsApp%20Image%202026-12-15%20at%2010.09.42%20PM11.jpeg",
-    alt: "Women sorting and handling fish safely",
-    description:
-      "Protective hand gloves safeguard workers from sharp fins, salt water, and infections while keeping fish handling clean and hygienic.",
   },
 ];
 
