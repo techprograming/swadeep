@@ -174,7 +174,7 @@ export default function DisasterManagementPage() {
             >
               Field Experience Across Major Calamities
             </h2>
-            <p className="font-body text-sm sm:text-base text-[#202B26]/85 leading-relaxed">
+            <p className="font-body text-base sm:text-lg font-semibold text-[#0B3025] leading-relaxed bg-[#F8F7F2] border-l-4 border-[#F47B2A] px-5 py-3.5 rounded-r-xl">
               Director and Senior team members of Swadeep are having great experience of work in following disasters:
             </p>
           </div>
