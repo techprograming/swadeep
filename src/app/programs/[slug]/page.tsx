@@ -8,6 +8,7 @@ import { PROGRAMS_DATA } from "@/lib/programsData";
 import { useLanguage } from "@/context/LanguageContext";
 import { SITE_CONFIG, YOUTUBE_VIDEOS } from "@/lib/constants";
 import { CheckCircleIcon, ExternalLinkIcon, YoutubeIcon } from "@/components/ui/Icons";
+import DisasterManagementPage from "@/components/sections/DisasterManagementPage";
 
 export default function ProgramDetailPage() {
   const params = useParams();
@@ -27,6 +28,10 @@ export default function ProgramDetailPage() {
 
   if (!program) {
     notFound();
+  }
+
+  if (normalizedSlug === "disaster") {
+    return <DisasterManagementPage />;
   }
 
   // Filter verified videos for this program
