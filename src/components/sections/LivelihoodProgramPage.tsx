@@ -117,7 +117,7 @@ export default function LivelihoodProgramPage() {
         {/* Full-Bleed Gallery Background Photo */}
         <div className="absolute inset-0 z-0 pointer-events-none">
           <Image
-            src="/img/Livelihood/Swadeep-Shikshan-Vikas-Sanstha-Fishries-12-400x300.jpg"
+            src="/images/programs/livelihood-hero-boat.webp"
             alt="Coastal Fishing Community Livelihood Program"
             fill
             priority
