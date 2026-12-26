@@ -57,8 +57,8 @@ export default function HealthProgramPage() {
         {/* Full-Bleed Gallery Background Photo */}
         <div className="absolute inset-0 z-0 pointer-events-none">
           <Image
-            src="/img/best-2025-26/health-adolescent-awareness-1.jpg"
-            alt="Community Health Awareness Session by Swadeep"
+            src="/images/programs/health-hero-dental.jpg"
+            alt="AIF Dental Hygiene Project Mobile Dental Van and Community Awareness by Swadeep"
             fill
             priority
             quality={95}
