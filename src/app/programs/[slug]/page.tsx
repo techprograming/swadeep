@@ -285,6 +285,37 @@ export default function ProgramDetailPage() {
                 </p>
               </div>
             </section>
+
+            {/* 4. STEM Spark Program */}
+            <section className="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-forest/10">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div className="lg:col-span-7 space-y-4">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A] bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+                    STAGE 04 • STEM EDUCATION
+                  </span>
+                  <h2 className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]">
+                    STEM Spark Program
+                  </h2>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    Swadeep&rsquo;s STEM Spark Program is an innovative educational initiative aimed at enhancing the quality of school education by integrating Science, Technology, Engineering and Mathematics (STEM) into classroom learning, with a strong emphasis on teacher training and capacity building. The program seeks to move beyond conventional teaching methods, enabling students to develop critical thinking, creativity, scientific curiosity and problem-solving skills.
+                  </p>
+                  <p className="font-body text-charcoal/85 text-sm sm:text-base leading-relaxed">
+                    Through interactive STEM activities and hands-on experiments, the program seeks to build a strong academic foundation. Teacher trainings will empower educators with modern STEM &amp; teaching-learning pedagogical techniques, enabling them to deliver engaging and effective Science &amp; Math lessons.
+                  </p>
+                </div>
+                <div className="lg:col-span-5">
+                  <div className="rounded-2xl overflow-hidden shadow-lg border border-forest/10 bg-cream">
+                    <Image
+                      src="/images/education/stem-spark-program.jpg"
+                      alt="STEM Spark Program - Swadeep Shikshan Vikas Sanstha"
+                      width={1280}
+                      height={853}
+                      className="w-full h-auto block"
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
           </>
         ) : normalizedSlug === "health" ? (
           <>
