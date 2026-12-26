@@ -11,9 +11,7 @@ import {
   CompassIcon,
   FishIcon,
   UsersGroupIcon,
-  GraduationCapIcon,
   MapPinIcon,
-  BookOpenIcon,
 } from "@/components/ui/Icons";
 
 const FISHING_EQUIPMENT = [
@@ -110,7 +108,6 @@ export default function LivelihoodProgramPage() {
                 { href: "#equipment", label: "03 • Equipment" },
                 { href: "#women-shgs", label: "04 • Women's SHGs" },
                 { href: "#govt-schemes", label: "05 • Govt. Schemes" },
-                { href: "#sagar-shala", label: "06 • Sagar Shala" },
               ].map((item) => (
                 <a
                   key={item.href}
@@ -371,91 +368,7 @@ export default function LivelihoodProgramPage() {
           </div>
         </section>
 
-        {/* ═══════════════════════════════════════════════════════════════════════
-            SECTION 8: SAGAR SHALA & COVID-19 LIVELIHOOD SUPPORT
-        ═══════════════════════════════════════════════════════════════════════ */}
-        <section id="sagar-shala" aria-labelledby="sagar-shala-heading" className="scroll-mt-28 space-y-8">
-          {/* Sagar Shala Card */}
-          <article className="bg-white rounded-3xl overflow-hidden border border-[#DCE7DF] shadow-xs grid grid-cols-1 lg:grid-cols-12">
-            <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-full bg-[#F8F7F2] group overflow-hidden">
-              <Image
-                src="/images/programs/sagar-shala.jpg"
-                alt="Sagar Shala at Tragadi Port"
-                fill
-                sizes="(max-width: 1024px) 100vw, 45vw"
-                className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-              />
-            </div>
 
-            <div className="lg:col-span-7 p-6 sm:p-10 space-y-5 flex flex-col justify-center">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-[#F47B2A] text-xs font-bold uppercase tracking-wider">
-                  <GraduationCapIcon size={14} />
-                  <span>COASTAL EDUCATION • 120 STUDENTS</span>
-                </span>
-              </div>
-
-              <h2
-                id="sagar-shala-heading"
-                className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]"
-              >
-                Sagar Shala:
-              </h2>
-
-              <p className="font-body text-[#202B26]/85 text-sm sm:text-base leading-relaxed">
-                Sagarshala is functioning in coordination with Sarva Shiksha Abhiyan for the children of the families of fishermen living on Tragadi port. In which children are taught by teachers for STP class from government education department. Children&rsquo;s educational materials and in-school infrastructure supports are provided by CGPL with the implementation support of Swadeep. Total 120 students are registered in Sagarshala.
-              </p>
-
-              <div className="pt-1">
-                <Link
-                  href="/programs/education"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0B3025] hover:bg-[#174B38] text-white text-xs sm:text-sm font-bold transition-colors"
-                >
-                  <BookOpenIcon size={14} />
-                  <span>Explore Swadeep&rsquo;s Education Program →</span>
-                </Link>
-              </div>
-            </div>
-          </article>
-
-          {/* COVID-19 Livelihood Support */}
-          <article className="bg-white rounded-3xl overflow-hidden border border-[#DCE7DF] shadow-xs grid grid-cols-1 lg:grid-cols-12">
-            <div className="lg:col-span-7 p-6 sm:p-10 space-y-4 flex flex-col justify-center order-2 lg:order-1">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
-                PANDEMIC LIVELIHOOD RECOVERY
-              </span>
-              <h2 className="font-heading text-2xl font-extrabold text-[#0B3025]">
-                Helping the community affected by COVID-19:
-              </h2>
-              <p className="font-body text-[#202B26]/85 text-sm sm:text-base leading-relaxed">
-                Swadeep understands the importance of single earning resource which holds the full financial responsibility to feed a full family. During COVID-19 pandemic, small businesses are hit badly. Swadeep is standing strong by them to help them grow. We have provided livelihood resources to 10 people associated with the occupation of vegetable sellers, fruit sellers and cutlery vendors. The number might look small at this moment but for the families of these people, these resources have brought a new hope with a little touch of joy to be financially stabilized again. The ration kits were also distributed to the needy ones at the time of lockdown.
-              </p>
-
-              <div className="flex flex-wrap gap-2 pt-1">
-                {["10 Small Vendors Supported", "Vegetable Sellers", "Fruit Sellers", "Cutlery Vendors", "Lockdown Ration Kits"].map(
-                  (tag) => (
-                    <span
-                      key={tag}
-                      className="px-3 py-1 rounded-full bg-[#F8F7F2] border border-[#DCE7DF] text-xs font-semibold text-[#0B3025]"
-                    >
-                      {tag}
-                    </span>
-                  )
-                )}
-              </div>
-            </div>
-
-            <div className="lg:col-span-5 relative min-h-[240px] lg:min-h-full bg-[#F8F7F2] order-1 lg:order-2">
-              <Image
-                src="/img/best-2025-26/livelihood-community-event.jpg"
-                alt="COVID-19 Community Livelihood Support"
-                fill
-                sizes="(max-width: 1024px) 100vw, 45vw"
-                className="object-cover"
-              />
-            </div>
-          </article>
-        </section>
 
         {/* ═══════════════════════════════════════════════════════════════════════
             SECTION 9: COLLABORATION CTA

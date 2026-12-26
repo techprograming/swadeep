@@ -380,6 +380,44 @@ export default function DisasterManagementPage() {
               />
             </div>
           </article>
+
+          {/* COVID-19 Livelihood Support */}
+          <article className="bg-white rounded-3xl overflow-hidden border border-[#DCE7DF] shadow-xs grid grid-cols-1 lg:grid-cols-12">
+            <div className="lg:col-span-7 p-6 sm:p-10 space-y-4 flex flex-col justify-center order-2 lg:order-1">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#F47B2A]">
+                PANDEMIC LIVELIHOOD RECOVERY
+              </span>
+              <h2 className="font-heading text-2xl font-extrabold text-[#0B3025]">
+                Helping the community affected by COVID-19:
+              </h2>
+              <p className="font-body text-[#202B26]/85 text-sm sm:text-base leading-relaxed">
+                Swadeep understands the importance of single earning resource which holds the full financial responsibility to feed a full family. During COVID-19 pandemic, small businesses are hit badly. Swadeep is standing strong by them to help them grow. We have provided livelihood resources to 10 people associated with the occupation of vegetable sellers, fruit sellers and cutlery vendors. The number might look small at this moment but for the families of these people, these resources have brought a new hope with a little touch of joy to be financially stabilized again. The ration kits were also distributed to the needy ones at the time of lockdown.
+              </p>
+
+              <div className="flex flex-wrap gap-2 pt-1">
+                {["10 Small Vendors Supported", "Vegetable Sellers", "Fruit Sellers", "Cutlery Vendors", "Lockdown Ration Kits"].map(
+                  (tag) => (
+                    <span
+                      key={tag}
+                      className="px-3 py-1 rounded-full bg-[#F8F7F2] border border-[#DCE7DF] text-xs font-semibold text-[#0B3025]"
+                    >
+                      {tag}
+                    </span>
+                  )
+                )}
+              </div>
+            </div>
+
+            <div className="lg:col-span-5 relative min-h-[240px] lg:min-h-full bg-[#F8F7F2] order-1 lg:order-2">
+              <Image
+                src="/img/best-2025-26/livelihood-community-event.jpg"
+                alt="COVID-19 Community Livelihood Support"
+                fill
+                sizes="(max-width: 1024px) 100vw, 45vw"
+                className="object-cover"
+              />
+            </div>
+          </article>
         </section>
 
         {/* ═══════════════════════════════════════════════════════════════════════

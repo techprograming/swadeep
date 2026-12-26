@@ -439,6 +439,43 @@ export default function EducationProgramPage() {
         </section>
 
         {/* ═══════════════════════════════════════════════════════════════════════
+            SAGAR SHALA
+        ═══════════════════════════════════════════════════════════════════════ */}
+        <section id="sagar-shala" aria-labelledby="sagar-shala-heading" className="scroll-mt-28">
+          <article className="bg-white rounded-3xl overflow-hidden border border-[#DCE7DF] shadow-xs grid grid-cols-1 lg:grid-cols-12">
+            <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-full bg-[#F8F7F2] group overflow-hidden">
+              <Image
+                src="/images/programs/sagar-shala.jpg"
+                alt="Sagar Shala at Tragadi Port"
+                fill
+                sizes="(max-width: 1024px) 100vw, 45vw"
+                className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            </div>
+
+            <div className="lg:col-span-7 p-6 sm:p-10 space-y-5 flex flex-col justify-center">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-[#F47B2A] text-xs font-bold uppercase tracking-wider">
+                  <GraduationCapIcon size={14} />
+                  <span>COASTAL EDUCATION • 120 STUDENTS</span>
+                </span>
+              </div>
+
+              <h2
+                id="sagar-shala-heading"
+                className="font-heading text-2xl sm:text-3xl font-extrabold text-[#0B3025]"
+              >
+                Sagar Shala:
+              </h2>
+
+              <p className="font-body text-[#202B26]/85 text-sm sm:text-base leading-relaxed">
+                Sagarshala is functioning in coordination with Sarva Shiksha Abhiyan for the children of the families of fishermen living on Tragadi port. In which children are taught by teachers for STP class from government education department. Children&rsquo;s educational materials and in-school infrastructure supports are provided by CGPL with the implementation support of Swadeep. Total 120 students are registered in Sagarshala.
+              </p>
+            </div>
+          </article>
+        </section>
+
+        {/* ═══════════════════════════════════════════════════════════════════════
             SECTION 7: OFFICIAL FIELD VIDEOS
         ═══════════════════════════════════════════════════════════════════════ */}
         {programVideos.length > 0 && (
