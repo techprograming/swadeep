@@ -260,24 +260,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
   },
   {
-    "id": 354,
-    "title": "Disaster Management & Relief",
-    "category": "Relief",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Disater/IMG20210520115146.jpg",
-    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
-  },
-  {
-    "id": 356,
-    "title": "Disaster Management & Relief",
-    "category": "Relief",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Disater/IMG20210520133000.jpg",
-    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
-  },
-  {
     "id": 357,
     "title": "Disaster Management & Relief",
     "category": "Relief",
@@ -329,15 +311,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Education/Book.jpg",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
-    "id": 272,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/DSC00087.JPG",
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
@@ -419,15 +392,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Education/IMG_0226.JPG",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
-    "id": 282,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/IMG_0268.JPG",
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
@@ -626,15 +590,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Education/WhatsApp%20Image%202021-12-31%20at%2014.17.39.jpeg",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
-    "id": 307,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/WhatsApp%20Image%202021-12-31%20at%2017.33.31.jpeg",
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
@@ -1016,15 +971,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Rural development through solar street lights, school grounds, and village infrastructure."
   },
   {
-    "id": 196,
-    "title": "Rural Infrastructure",
-    "category": "Infrastructure",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.53%20PM.jpeg",
-    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
-  },
-  {
     "id": 197,
     "title": "Rural Infrastructure",
     "category": "Infrastructure",
@@ -1160,15 +1106,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
   },
   {
-    "id": 212,
-    "title": "Health Initiative",
-    "category": "Health",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.48.57%20PM.jpeg",
-    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
-  },
-  {
     "id": 213,
     "title": "Health Initiative",
     "category": "Health",
@@ -1259,30 +1196,12 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
   },
   {
-    "id": 224,
-    "title": "Health Initiative",
-    "category": "Health",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.51.51%20PM.jpeg",
-    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
-  },
-  {
     "id": 225,
     "title": "Health Initiative",
     "category": "Health",
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.54.06%20PM%20%281%29.jpeg",
-    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
-  },
-  {
-    "id": 226,
-    "title": "Health Initiative",
-    "category": "Health",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.54.06%20PM.jpeg",
     "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
   },
   {
@@ -1601,15 +1520,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Emergency relief, cyclone response, and community rehabilitation work."
   },
   {
-    "id": 262,
-    "title": "Disaster Management",
-    "category": "Relief",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.54.01%20AM.jpeg",
-    "description": "Emergency relief, cyclone response, and community rehabilitation work."
-  },
-  {
     "id": 263,
     "title": "Disaster Management",
     "category": "Relief",
@@ -1661,15 +1571,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.57.20%20AM%20%281%29.jpeg",
-    "description": "Emergency relief, cyclone response, and community rehabilitation work."
-  },
-  {
-    "id": 269,
-    "title": "Disaster Management",
-    "category": "Relief",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.57.20%20AM.jpeg",
     "description": "Emergency relief, cyclone response, and community rehabilitation work."
   },
   {
@@ -1859,16 +1760,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "2025-26",
     "image": "/img/best-2025-26/2025-26-mandvi-47.jpg",
-    "description": "Swadeep 2025-26 field documentation.",
-    "featured": true
-  },
-  {
-    "id": 164,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-sutrapada-48.jpg",
     "description": "Swadeep 2025-26 field documentation.",
     "featured": true
   },
@@ -2109,16 +2000,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "2025-26",
     "image": "/img/best-2025-26/2025-26-victorvelan-20.jpg",
-    "description": "Swadeep 2025-26 field documentation.",
-    "featured": true
-  },
-  {
-    "id": 131,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-victorvelan-21.jpg",
     "description": "Swadeep 2025-26 field documentation.",
     "featured": true
   },
@@ -2393,16 +2274,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": true
   },
   {
-    "id": 93,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/gyanjyot-lrc-activity.jpg",
-    "description": "Learning Resource Centre classroom activity.",
-    "featured": true
-  },
-  {
     "id": 94,
     "title": "Education Initiative",
     "category": "Education",
@@ -2410,16 +2281,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "date": "2025-26",
     "image": "/img/best-2025-26/balsarthi-anganwadi-activity.jpg",
     "description": "Pre-primary Anganwadi learning activity.",
-    "featured": true
-  },
-  {
-    "id": 95,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/udan-classroom-visit.jpg",
-    "description": "Udan classroom learning session.",
     "featured": true
   },
   {
