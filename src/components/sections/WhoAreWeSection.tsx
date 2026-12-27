@@ -17,19 +17,12 @@ export default function WhoAreWeSection() {
     >
       <div className="container-wide max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
-          {/* Left Soft Card: Pill Badge + Editorial Heading */}
+          {/* Left Soft Card: Pill Badge + Photo + Award */}
           <div className="lg:col-span-5 bg-[#F4F5F3] rounded-3xl p-7 sm:p-10 flex flex-col justify-between space-y-6 border border-neutral-200/70">
             <div className="space-y-5">
               <span className="inline-block px-4 py-1.5 rounded-full bg-white border border-neutral-200 text-xs font-semibold text-[#0B3025] shadow-2xs">
                 Who We Are
               </span>
-
-              <h2
-                id="who-are-we-heading"
-                className="font-heading text-3xl sm:text-4xl font-bold text-[#0B3025] tracking-tight leading-[1.15]"
-              >
-                {t("whoAreWeTitle")}
-              </h2>
 
               <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-neutral-200/80 shadow-sm bg-white group">
                 <Image
@@ -56,6 +49,13 @@ export default function WhoAreWeSection() {
 
           {/* Right Clean Editorial Copy */}
           <div className="lg:col-span-7 flex flex-col justify-center space-y-5 py-2 lg:pl-4">
+            <h2
+              id="who-are-we-heading"
+              className="font-heading text-3xl sm:text-4xl font-bold text-[#0B3025] tracking-tight leading-[1.15]"
+            >
+              {t("whoAreWeTitle")}
+            </h2>
+
             <div className="space-y-4 font-body text-[#4B5550] text-sm sm:text-base leading-relaxed">
               <p>{SITE_CONFIG.whoAreWe1}</p>
               <p>{SITE_CONFIG.whoAreWe2}</p>
