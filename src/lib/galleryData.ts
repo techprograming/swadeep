@@ -692,15 +692,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Field documentation and media coverage of Swadeep initiatives."
   },
   {
-    "id": 173,
-    "title": "Media Coverage",
-    "category": "Media",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Media/WhatsApp%20Image%202026-12-16%20at%204.36.00%20AM.jpeg",
-    "description": "Field documentation and media coverage of Swadeep initiatives."
-  },
-  {
     "id": 174,
     "title": "Rural Infrastructure",
     "category": "Infrastructure",
@@ -2151,17 +2142,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": false
   },
   {
-    "id": 11,
-    "title": "Education Initiative",
-    
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/Swadeep-Shikshan-Vikas-Sanstha-Education-15-400x300.jpg",
-    "description": "Swadeep's education programs reach children across 200+ villages in Gujarat, supporting primary schooling, pre-primary ICDS centres, and scholarship initiatives.",
-    "featured": false
-  },
-  {
     "id": 12,
     "title": "Education Initiative",
     
@@ -2224,17 +2204,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Education/Swadeep-Shikshan-Vikas-Sanstha-Education-6-400x267.jpg",
-    "description": "Swadeep's education programs reach children across 200+ villages in Gujarat, supporting primary schooling, pre-primary ICDS centres, and scholarship initiatives.",
-    "featured": false
-  },
-  {
-    "id": 18,
-    "title": "Education Initiative",
-    
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/Swadeep-Shikshan-Vikas-Sanstha-Education-7-400x267.jpg",
     "description": "Swadeep's education programs reach children across 200+ villages in Gujarat, supporting primary schooling, pre-primary ICDS centres, and scholarship initiatives.",
     "featured": false
   },
@@ -2624,17 +2593,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": false
   },
   {
-    "id": 55,
-    "title": "Rural Infrastructure",
-    
-    "category": "Infrastructure",
-    "location": "Rural Gujarat",
-    "date": "Field Documentation",
-    "image": "/img/Rural%20Infastucture/Swadeep-Shikshan-Vikas-Sanstha-Infrastructure-12-400x300.jpg",
-    "description": "Rural development through solar street lights, community infrastructure, and village development initiatives across 40+ villages.",
-    "featured": false
-  },
-  {
     "id": 57,
     "title": "Rural Infrastructure",
     
@@ -2910,17 +2868,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": false
   },
   {
-    "id": 82,
-    "title": "Media Coverage",
-    
-    "category": "Media",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Media/Insulation-Box-Distribution-369x8001.jpg",
-    "description": "Press coverage, awareness camps, and field documentation representing Swadeep Shikshan Vikas Sanstha's grassroots development work.",
-    "featured": false
-  },
-  {
     "id": 83,
     "title": "Media Coverage",
     
@@ -2928,17 +2875,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Media/Sagarshala-Education-Kit-Distribution-369x800.jpg",
-    "description": "Press coverage, awareness camps, and field documentation representing Swadeep Shikshan Vikas Sanstha's grassroots development work.",
-    "featured": false
-  },
-  {
-    "id": 84,
-    "title": "Media Coverage",
-    
-    "category": "Media",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Media/WhatsApp-Image-2021-01-02-at-8.59.20-PM-400x265.jpg",
     "description": "Press coverage, awareness camps, and field documentation representing Swadeep Shikshan Vikas Sanstha's grassroots development work.",
     "featured": false
   },
