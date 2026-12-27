@@ -60,7 +60,7 @@ export default function Hero() {
   return (
     <section
       aria-labelledby="hero-heading"
-      className="relative min-h-[92vh] flex items-center bg-[#071F17] text-white overflow-hidden pt-28 pb-16 sm:pt-32 lg:pt-36 lg:pb-20"
+      className="relative min-h-[92vh] flex items-end bg-[#071F17] text-white overflow-hidden pt-32 pb-8 sm:pt-36 sm:pb-10 lg:pb-12"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
@@ -91,18 +91,18 @@ export default function Hero() {
           );
         })}
 
-        {/* 2. Light Non-Destructive Directional Gradient (Keeps images vivid while text stays legible) */}
-        <div className="absolute inset-0 z-10 bg-gradient-to-r from-black/45 via-black/15 to-transparent pointer-events-none" />
+        {/* 2. Bottom-anchored Gradient (Keeps top & center of photo crystal clear while bottom text stays legible) */}
+        <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
 
-        {/* Top-to-bottom subtle vignette for clean navbar and section transition */}
-        <div className="absolute inset-0 z-10 bg-gradient-to-b from-black/20 via-transparent to-black/25 pointer-events-none" />
+        {/* Subtle top edge scrim for navbar contrast */}
+        <div className="absolute inset-x-0 top-0 h-28 z-10 bg-gradient-to-b from-black/30 to-transparent pointer-events-none" />
       </div>
 
       {/* 3. Hero Content Container */}
       <div className="container-wide section-padding relative z-20 w-full max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          {/* Left Column: Eyebrow, Heading, Description, Action Buttons, Trust Markers */}
-          <div className="lg:col-span-7 text-left space-y-6">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-end">
+          {/* Left Column: Eyebrow, Heading, Action Buttons, Slide Dots */}
+          <div className="lg:col-span-7 text-left space-y-4">
             {/* Top Introductory Badge */}
             <div className="inline-flex items-center space-x-2 bg-black/40 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20 text-xs sm:text-sm font-medium text-white shadow-xs">
               <span className="w-2 h-2 rounded-full bg-[#F47B2A] shrink-0" />
@@ -195,11 +195,11 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Right Column: Visual Glass Information Panel */}
-          <div className="lg:col-span-5 relative mt-6 lg:mt-0">
+          {/* Right Column: Compact Glass Information Panel at Bottom Right */}
+          <div className="lg:col-span-5 relative mt-4 lg:mt-0">
             <div className="relative mx-auto max-w-md lg:max-w-none w-full">
               {/* Semi-transparent Glass Panel letting background photo shine through */}
-              <div className="relative rounded-3xl bg-black/25 backdrop-blur-md border border-white/25 p-5 sm:p-6 shadow-2xl space-y-4 text-white">
+              <div className="relative rounded-2xl bg-black/35 backdrop-blur-md border border-white/25 p-4 shadow-2xl space-y-3 text-white">
                 {/* Header Information */}
                 <div className="space-y-1 border-b border-white/15 pb-4">
                   <div className="flex items-center justify-between">
