@@ -111,7 +111,7 @@ export default function AboutContent() {
                     {SITE_CONFIG.name}
                   </h3>
                   <p className="text-xs sm:text-sm text-cream/90">
-                    {"Ahmedabad, Gujarat – Serving Communities Since 2005"}
+                    {"Bhavnagar, Gujarat – Serving Communities Since 2005"}
                   </p>
                 </div>
               </div>
