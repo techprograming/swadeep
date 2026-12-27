@@ -3,7 +3,6 @@
 import React, { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { SITE_CONFIG } from "@/lib/constants";
 import { useLanguage } from "@/context/LanguageContext";
 import { cn } from "@/lib/utils";
 import {
@@ -19,30 +18,26 @@ const HERO_BACKGROUND_IMAGES = [
     src: "/img/466662985_9406865389340993_2185090257753639784_n.jpg",
     alt: "Swadeep community mobilization and social development in rural Gujarat",
     caption: "Grassroots Community Mobilization",
-    
   },
   {
     src: "/img/466678542_9406865382674327_1595720136936869927_n.jpg",
     alt: "Swadeep educational empowerment and children's classroom initiative",
     caption: "Children's Improved Education & Life Skills",
-    
   },
   {
     src: "/img/475792725_1034820738680952_9169000876501581246_n.jpg",
     alt: "Swadeep health and community welfare program in Bhavnagar district",
     caption: "Health Awareness & Medical Camps",
-    
   },
   {
     src: "/img/476239017_1038367758326250_9107735841149966113_n.jpg",
     alt: "Swadeep women empowerment and livelihood self-reliance program",
     caption: "Livelihood & Women Self-Reliance",
-    
   },
 ] as const;
 
 export default function Hero() {
-  const { t, isGujarati } = useLanguage();
+  const { t } = useLanguage();
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
 
@@ -60,70 +55,35 @@ export default function Hero() {
   return (
     <section
       aria-labelledby="hero-heading"
-      className="relative min-h-[92vh] flex items-end bg-[#071F17] text-white overflow-hidden pt-32 pb-8 sm:pt-36 sm:pb-10 lg:pb-12"
+      className="relative bg-gradient-to-br from-[#071F17] via-[#0B3025] to-[#123D2F] text-white overflow-hidden pt-28 pb-14 sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
-      {/* 1. Enhanced Autoplaying Background Image Carousel (Full Clarity, Rich Colors & Cinematic Ken Burns) */}
-      <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
-        {HERO_BACKGROUND_IMAGES.map((img, idx) => {
-          const isActive = idx === currentSlide;
-          return (
-            <div
-              key={img.src}
-              className={cn(
-                "absolute inset-0 transform-gpu transition-all duration-1000 ease-in-out will-change-transform motion-reduce:transition-none motion-reduce:transform-none",
-                isActive
-                  ? "opacity-100 scale-100"
-                  : "opacity-0 scale-105 pointer-events-none"
-              )}
-            >
-              <Image
-                src={img.src}
-                alt={img.alt}
-                fill
-                priority={idx === 0}
-                quality={100}
-                sizes="100vw"
-                className="object-cover object-[center_30%] filter contrast-[1.05] saturate-[1.12] brightness-[1.08]"
-              />
-            </div>
-          );
-        })}
-
-        {/* 2. Bottom-anchored Gradient (Keeps top & center of photo crystal clear while bottom text stays legible) */}
-        <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
-
-        {/* Subtle top edge scrim for navbar contrast */}
-        <div className="absolute inset-x-0 top-0 h-28 z-10 bg-gradient-to-b from-black/30 to-transparent pointer-events-none" />
-      </div>
-
-      {/* 3. Hero Content Container */}
-      <div className="container-wide section-padding relative z-20 w-full max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-end">
-          {/* Left Column: Eyebrow, Heading, Action Buttons, Slide Dots */}
-          <div className="lg:col-span-7 text-left space-y-4">
+      <div className="container-wide section-padding relative z-10 w-full max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          {/* Left Column: Badge, Heading, Action Buttons & Compact Program Links */}
+          <div className="lg:col-span-6 text-left space-y-6">
             {/* Top Introductory Badge */}
-            <div className="inline-flex items-center space-x-2 bg-black/40 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20 text-xs sm:text-sm font-medium text-white shadow-xs">
+            <div className="inline-flex items-center space-x-2 bg-white/10 px-4 py-1.5 rounded-full border border-white/15 text-xs sm:text-sm font-medium text-white">
               <span className="w-2 h-2 rounded-full bg-[#F47B2A] shrink-0" />
               <span>{"Non-profit organization in Bhavnagar, Gujarat"}</span>
             </div>
 
             {/* Eyebrow & Main Headings */}
-            <div className="space-y-1">
-              <span className="block font-heading text-xs sm:text-sm lg:text-base text-[#F47B2A] font-bold uppercase tracking-wider drop-shadow-sm">
+            <div className="space-y-1.5">
+              <span className="block font-heading text-xs sm:text-sm lg:text-base text-[#F47B2A] font-bold uppercase tracking-wider">
                 {t("heroEyebrow")}
               </span>
               <h1
                 id="hero-heading"
-                className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-[2.75rem] font-extrabold tracking-tight leading-[1.15] text-white drop-shadow-md"
+                className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-[2.75rem] font-extrabold tracking-tight leading-[1.15] text-white"
               >
                 Swadeep Shikshan Vikas Sanstha
               </h1>
             </div>
 
             {/* Two Action Buttons */}
-            <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center space-y-3 sm:space-y-0 sm:space-x-4">
+            <div className="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center space-y-3 sm:space-y-0 sm:space-x-4">
               {/* Primary Button: Explore Our Work */}
               <Link
                 href="/programs"
@@ -146,18 +106,109 @@ export default function Hero() {
                 </svg>
               </Link>
 
-              {/* Secondary Button: Donate Now (Prompt Step 4) */}
+              {/* Secondary Button: Donate Now */}
               <Link
                 href="/donate"
-                className="inline-flex items-center justify-center px-7 sm:px-8 py-3.5 sm:py-4 rounded-full text-sm sm:text-base font-bold text-white bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/40 hover:border-white shadow-sm hover:-translate-y-0.5 active:translate-y-0 active:scale-98 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                className="inline-flex items-center justify-center px-7 sm:px-8 py-3.5 sm:py-4 rounded-full text-sm sm:text-base font-bold text-white bg-white/10 hover:bg-white/20 border border-white/30 hover:border-white shadow-sm hover:-translate-y-0.5 active:translate-y-0 active:scale-98 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
               >
                 <span>{t("donateNow")}</span>
               </Link>
             </div>
 
-            {/* Autoplay Slide Indicator Dots & Pause Button */}
-            <div className="pt-2 flex items-center">
-              <div className="flex items-center space-x-2 bg-black/45 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/20 shadow-md">
+            {/* Compact Impact Highlights & Award Strip */}
+            <div className="pt-2 grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <Link
+                href="/programs/education"
+                className="group/item flex items-center gap-2.5 p-2.5 rounded-2xl bg-white/[0.07] hover:bg-white/15 border border-white/10 hover:border-white/25 transition-all"
+              >
+                <div className="w-8 h-8 rounded-xl bg-white/10 flex items-center justify-center shrink-0 group-hover/item:bg-[#F47B2A] transition-colors">
+                  <BookOpenIcon className="w-4 h-4 text-white" />
+                </div>
+                <div className="min-w-0">
+                  <div className="text-xs font-bold text-white group-hover/item:text-[#F47B2A] transition-colors truncate">
+                    Education
+                  </div>
+                  <div className="text-[11px] text-white/75 truncate">
+                    {t("heroEduStats")}
+                  </div>
+                </div>
+              </Link>
+
+              <Link
+                href="/programs/health"
+                className="group/item flex items-center gap-2.5 p-2.5 rounded-2xl bg-white/[0.07] hover:bg-white/15 border border-white/10 hover:border-white/25 transition-all"
+              >
+                <div className="w-8 h-8 rounded-xl bg-white/10 flex items-center justify-center shrink-0 group-hover/item:bg-[#F47B2A] transition-colors">
+                  <HeartPulseIcon className="w-4 h-4 text-white" />
+                </div>
+                <div className="min-w-0">
+                  <div className="text-xs font-bold text-white group-hover/item:text-[#F47B2A] transition-colors truncate">
+                    Health
+                  </div>
+                  <div className="text-[11px] text-white/75 truncate">
+                    {t("heroHealthStats")}
+                  </div>
+                </div>
+              </Link>
+
+              <Link
+                href="/programs/livelihood"
+                className="group/item flex items-center gap-2.5 p-2.5 rounded-2xl bg-white/[0.07] hover:bg-white/15 border border-white/10 hover:border-white/25 transition-all"
+              >
+                <div className="w-8 h-8 rounded-xl bg-white/10 flex items-center justify-center shrink-0 group-hover/item:bg-[#F47B2A] transition-colors">
+                  <UsersGroupIcon className="w-4 h-4 text-white" />
+                </div>
+                <div className="min-w-0">
+                  <div className="text-xs font-bold text-white group-hover/item:text-[#F47B2A] transition-colors truncate">
+                    Livelihood
+                  </div>
+                  <div className="text-[11px] text-white/75 truncate">
+                    {t("heroLivelihoodStats")}
+                  </div>
+                </div>
+              </Link>
+            </div>
+
+            <div className="inline-flex items-center space-x-2.5 bg-white/10 px-3.5 py-2 rounded-xl border border-white/15 text-xs">
+              <AwardMedalIcon className="w-4 h-4 text-[#F47B2A] shrink-0" />
+              <span className="font-semibold text-white/90">
+                CSR Conclave 2019 Award • Established 2005
+              </span>
+            </div>
+          </div>
+
+          {/* Right Column: Crisp Unobstructed Photo Carousel */}
+          <div className="lg:col-span-6 space-y-3">
+            <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full rounded-3xl overflow-hidden shadow-2xl border border-white/15 bg-[#071F17]">
+              {HERO_BACKGROUND_IMAGES.map((img, idx) => {
+                const isActive = idx === currentSlide;
+                return (
+                  <div
+                    key={img.src}
+                    className={cn(
+                      "absolute inset-0 transform-gpu transition-all duration-700 ease-in-out",
+                      isActive
+                        ? "opacity-100 scale-100"
+                        : "opacity-0 scale-105 pointer-events-none"
+                    )}
+                  >
+                    <Image
+                      src={img.src}
+                      alt={img.alt}
+                      fill
+                      priority={idx === 0}
+                      quality={100}
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      className="object-cover object-center"
+                    />
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* Slide Indicator Dots & Pause Button neatly below the photo */}
+            <div className="flex items-center justify-center">
+              <div className="flex items-center space-x-2 bg-black/35 px-3.5 py-1.5 rounded-full border border-white/15">
                 {HERO_BACKGROUND_IMAGES.map((_, idx) => (
                   <button
                     key={idx}
@@ -191,133 +242,6 @@ export default function Hero() {
                     </svg>
                   )}
                 </button>
-              </div>
-            </div>
-          </div>
-
-          {/* Right Column: Compact Glass Information Panel at Bottom Right */}
-          <div className="lg:col-span-5 relative mt-4 lg:mt-0">
-            <div className="relative mx-auto max-w-md lg:max-w-none w-full">
-              {/* Semi-transparent Glass Panel letting background photo shine through */}
-              <div className="relative rounded-2xl bg-black/35 backdrop-blur-md border border-white/25 p-4 shadow-2xl space-y-3 text-white">
-                {/* Header Information */}
-                <div className="space-y-1 border-b border-white/15 pb-4">
-                  <div className="flex items-center justify-between">
-                    <span className="text-[11px] uppercase tracking-wider font-extrabold text-[#F47B2A] bg-white/10 px-3 py-1 rounded-full border border-white/15 inline-block">
-                      {"ESTABLISHED 2005"}
-                    </span>
-                    <span className="text-xs text-white/70 font-semibold">
-                      Bhavnagar, Gujarat
-                    </span>
-                  </div>
-                  <h2 className="text-base sm:text-lg font-bold font-heading text-white pt-1">
-                    Grassroots Development Impact
-                  </h2>
-                </div>
-
-                {/* 3 Compact Program Cards linking to corresponding pages */}
-                <div className="space-y-2.5">
-                  {/* Program 1: Education */}
-                  <Link
-                    href="/programs/education"
-                    className="group/item flex items-center justify-between p-3 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 hover:border-white/30 transition-all duration-200"
-                  >
-                    <div className="flex items-center space-x-3">
-                      <div className="w-8 h-8 rounded-xl bg-white/15 flex items-center justify-center shrink-0 group-hover/item:bg-[#F47B2A] transition-colors">
-                        <BookOpenIcon className="w-4 h-4 text-white" />
-                      </div>
-                      <div>
-                        <div className="text-sm font-bold text-white group-hover/item:text-[#F47B2A] transition-colors">
-                          {"Education"}
-                        </div>
-                        <div className="text-xs text-white/75">
-                          {t("heroEduStats")}
-                        </div>
-                      </div>
-                    </div>
-                    <svg
-                      className="w-4 h-4 text-white/50 group-hover/item:text-white group-hover/item:translate-x-1 transition-all"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                    >
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                    </svg>
-                  </Link>
-
-                  {/* Program 2: Health */}
-                  <Link
-                    href="/programs/health"
-                    className="group/item flex items-center justify-between p-3 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 hover:border-white/30 transition-all duration-200"
-                  >
-                    <div className="flex items-center space-x-3">
-                      <div className="w-8 h-8 rounded-xl bg-white/15 flex items-center justify-center shrink-0 group-hover/item:bg-[#F47B2A] transition-colors">
-                        <HeartPulseIcon className="w-4 h-4 text-white" />
-                      </div>
-                      <div>
-                        <div className="text-sm font-bold text-white group-hover/item:text-[#F47B2A] transition-colors">
-                          {"Health"}
-                        </div>
-                        <div className="text-xs text-white/75">
-                          {t("heroHealthStats")}
-                        </div>
-                      </div>
-                    </div>
-                    <svg
-                      className="w-4 h-4 text-white/50 group-hover/item:text-white group-hover/item:translate-x-1 transition-all"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                    >
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                    </svg>
-                  </Link>
-
-                  {/* Program 3: Livelihood & Infrastructure */}
-                  <Link
-                    href="/programs/livelihood"
-                    className="group/item flex items-center justify-between p-3 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 hover:border-white/30 transition-all duration-200"
-                  >
-                    <div className="flex items-center space-x-3">
-                      <div className="w-8 h-8 rounded-xl bg-white/15 flex items-center justify-center shrink-0 group-hover/item:bg-[#F47B2A] transition-colors">
-                        <UsersGroupIcon className="w-4 h-4 text-white" />
-                      </div>
-                      <div>
-                        <div className="text-sm font-bold text-white group-hover/item:text-[#F47B2A] transition-colors">
-                          {"Livelihood & Infrastructure"}
-                        </div>
-                        <div className="text-xs text-white/75">
-                          {t("heroLivelihoodStats")}
-                        </div>
-                      </div>
-                    </div>
-                    <svg
-                      className="w-4 h-4 text-white/50 group-hover/item:text-white group-hover/item:translate-x-1 transition-all"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                    >
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                    </svg>
-                  </Link>
-                </div>
-              </div>
-
-              {/* Floating Award Badge at Bottom Right */}
-              <div className="absolute -bottom-4 right-2 sm:-right-3 z-20 shadow-2xl">
-                <div className="flex items-center space-x-3 bg-white text-charcoal px-3.5 py-2 rounded-2xl shadow-xl border border-gray-100 ring-1 ring-black/5">
-                  <div className="w-7 h-7 rounded-lg bg-amber-50 border border-amber-200 flex items-center justify-center shrink-0">
-                    <AwardMedalIcon className="w-4 h-4 text-[#F47B2A]" />
-                  </div>
-                  <div className="leading-tight">
-                    <span className="block text-[9px] font-bold text-[#F47B2A] uppercase tracking-wider">
-                      {"AWARD"}
-                    </span>
-                    <span className="block text-xs font-extrabold text-[#0B3025]">
-                      CSR Conclave 2019
-                    </span>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
