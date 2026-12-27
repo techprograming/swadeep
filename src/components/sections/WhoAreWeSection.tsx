@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { SITE_CONFIG } from "@/lib/constants";
 import { useLanguage } from "@/context/LanguageContext";
 import { AwardMedalIcon } from "@/components/ui/Icons";
@@ -29,6 +30,17 @@ export default function WhoAreWeSection() {
               >
                 {t("whoAreWeTitle")}
               </h2>
+
+              <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-neutral-200/80 shadow-sm bg-white group">
+                <Image
+                  src="/images/swadeep-field-work.jpeg"
+                  alt="Swadeep Shikshan Vikas Sanstha Field Work"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 42vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  quality={95}
+                />
+              </div>
             </div>
 
             <div className="pt-2 flex flex-wrap items-center gap-3">
