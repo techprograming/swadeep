@@ -56,10 +56,6 @@ export default function WhoAreWeSection() {
 
           {/* Right Clean Editorial Copy */}
           <div className="lg:col-span-7 flex flex-col justify-center space-y-5 py-2 lg:pl-4">
-            <p className="font-heading text-xl sm:text-2xl font-semibold text-[#0B3025] leading-snug">
-              {SITE_CONFIG.tagline}
-            </p>
-
             <div className="space-y-4 font-body text-[#4B5550] text-sm sm:text-base leading-relaxed">
               <p>{SITE_CONFIG.whoAreWe1}</p>
               <p>{SITE_CONFIG.whoAreWe2}</p>
