@@ -15,9 +15,24 @@ import {
 // Real Grassroots Photographs from Swadeep's field interventions (from img folder)
 const HERO_BACKGROUND_IMAGES = [
   {
-    src: "/img/466678542_9406865382674327_1595720136936869927_n.jpg",
-    alt: "Swadeep educational empowerment and children's classroom initiative",
-    caption: "Children's Improved Education & Life Skills",
+    src: "/images/hero/hero-1.jpg",
+    alt: "Children in coastal Gujarat supported by Swadeep Shikshan Vikas Sanstha",
+    caption: "Empowering Rural & Coastal Children",
+  },
+  {
+    src: "/images/hero/hero-2.jpg",
+    alt: "Coastal fishermen livelihood support by Swadeep",
+    caption: "Sustainable Fisheries & Livelihood",
+  },
+  {
+    src: "/images/hero/hero-3.jpg",
+    alt: "Joyful schoolgirl on playground swing developed by Swadeep",
+    caption: "Child-Friendly School Infrastructure",
+  },
+  {
+    src: "/images/hero/hero-4.jpg",
+    alt: "Swadeep Shikshan Vikas Sanstha receiving CSR Conclave Award",
+    caption: "CSR Conclave 2019 Recognition",
   },
 ] as const;
 
