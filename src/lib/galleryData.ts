@@ -44,15 +44,6 @@ export const CATEGORY_LABELS: Record<GalleryCategory, { en: string }> = {
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
-    "id": 326,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/IMG20240608140617.jpg",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
     "id": 327,
     "title": "Education & Learning",
     "category": "Education",
@@ -107,15 +98,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
-    "id": 333,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/IMG20241021113821.jpg",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
     "id": 334,
     "title": "Education & Learning",
     "category": "Education",
@@ -131,15 +113,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Education/IMG20241021113932.jpg",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
-    "id": 336,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/IMG20241021114016.jpg",
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
@@ -185,15 +158,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-01-02%20at%203.34.36%20PM.jpg",
-    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
-  },
-  {
-    "id": 342,
-    "title": "Rural Infrastructure",
-    "category": "Infrastructure",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-01-02%20at%203.34.37%20PM.jpg",
     "description": "Rural development through solar street lights, school grounds, and village infrastructure."
   },
   {
@@ -305,15 +269,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
   },
   {
-    "id": 355,
-    "title": "Disaster Management & Relief",
-    "category": "Relief",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Disater/IMG20210520131713.jpg",
-    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
-  },
-  {
     "id": 356,
     "title": "Disaster Management & Relief",
     "category": "Relief",
@@ -356,15 +311,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Disater/IMG20210527160205.jpg",
-    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
-  },
-  {
-    "id": 361,
-    "title": "Disaster Management & Relief",
-    "category": "Relief",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Disater/IMG20210527161303.jpg",
     "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
   },
   {
@@ -611,15 +557,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
-    "id": 297,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/WhatsApp%20Image%202021-12-29%20at%2018.00.58%20%281%29.jpeg",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
     "id": 298,
     "title": "Education & Learning",
     "category": "Education",
@@ -644,15 +581,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Education/WhatsApp%20Image%202021-12-29%20at%2018.11.20.jpeg",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
-    "id": 301,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/WhatsApp%20Image%202021-12-30%20at%2017.12.20.jpeg",
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
@@ -1025,15 +953,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Rural development through solar street lights, school grounds, and village infrastructure."
   },
   {
-    "id": 188,
-    "title": "Rural Infrastructure",
-    "category": "Infrastructure",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.49%20PM%20%281%29.jpeg",
-    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
-  },
-  {
     "id": 189,
     "title": "Rural Infrastructure",
     "category": "Infrastructure",
@@ -1292,15 +1211,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.49.51%20PM.jpeg",
-    "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
-  },
-  {
-    "id": 218,
-    "title": "Health Initiative",
-    "category": "Health",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Helth/WhatsApp%20Image%202026-12-15%20at%2010.50.06%20PM.jpeg",
     "description": "Preventive healthcare, dental hygiene camps, and community wellness drives."
   },
   {
@@ -2003,16 +1913,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": true
   },
   {
-    "id": 169,
-    "title": "Health Program",
-    "category": "Health",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-dental-health-10.jpg",
-    "description": "Dental Health Project 2025-26.",
-    "featured": true
-  },
-  {
     "id": 111,
     "title": "Education Initiative",
     "category": "Education",
@@ -2253,16 +2153,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": true
   },
   {
-    "id": 135,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-mandvi-25.jpg",
-    "description": "Swadeep 2025-26 field documentation.",
-    "featured": true
-  },
-  {
     "id": 136,
     "title": "Education Initiative",
     "category": "Education",
@@ -2349,16 +2239,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "2025-26",
     "image": "/img/best-2025-26/2025-26-dental-health-5.jpg",
-    "description": "Dental Health Project 2025-26.",
-    "featured": true
-  },
-  {
-    "id": 145,
-    "title": "Health Program",
-    "category": "Health",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-dental-health-6.jpg",
     "description": "Dental Health Project 2025-26.",
     "featured": true
   },
@@ -2611,17 +2491,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Education/Swadeep-Shikshan-Vikas-Sanstha-Education-1-700x525.jpg",
-    "description": "Swadeep's education programs reach children across 200+ villages in Gujarat, supporting primary schooling, pre-primary ICDS centres, and scholarship initiatives.",
-    "featured": false
-  },
-  {
-    "id": 6,
-    "title": "Education Initiative",
-    
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/Swadeep-Shikshan-Vikas-Sanstha-Education-10-400x267.jpg",
     "description": "Swadeep's education programs reach children across 200+ villages in Gujarat, supporting primary schooling, pre-primary ICDS centres, and scholarship initiatives.",
     "featured": false
   },
@@ -3161,17 +3030,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Rural Gujarat",
     "date": "Field Documentation",
     "image": "/img/Rural%20Infastucture/Swadeep-Shikshan-Vikas-Sanstha-Infrastructure-12-400x300.jpg",
-    "description": "Rural development through solar street lights, community infrastructure, and village development initiatives across 40+ villages.",
-    "featured": false
-  },
-  {
-    "id": 56,
-    "title": "Rural Infrastructure",
-    
-    "category": "Infrastructure",
-    "location": "Rural Gujarat",
-    "date": "Field Documentation",
-    "image": "/img/Rural%20Infastucture/Swadeep-Shikshan-Vikas-Sanstha-Infrastructure-2-400x267.jpg",
     "description": "Rural development through solar street lights, community infrastructure, and village development initiatives across 40+ villages.",
     "featured": false
   },
