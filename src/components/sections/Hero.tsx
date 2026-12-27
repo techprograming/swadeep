@@ -106,29 +106,21 @@ export default function Hero() {
             {/* Top Introductory Badge */}
             <div className="inline-flex items-center space-x-2 bg-black/40 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20 text-xs sm:text-sm font-medium text-white shadow-xs">
               <span className="w-2 h-2 rounded-full bg-[#F47B2A] shrink-0" />
-              <span>{"Non-profit organization in Ahmedabad, Gujarat"}</span>
+              <span>{"Non-profit organization in Bhavnagar, Gujarat"}</span>
             </div>
 
             {/* Eyebrow & Main Headings */}
-            <div className="space-y-1.5">
-              <span className="block font-heading text-base sm:text-lg lg:text-xl text-[#F47B2A] font-bold uppercase tracking-wider drop-shadow-sm">
+            <div className="space-y-1">
+              <span className="block font-heading text-xs sm:text-sm lg:text-base text-[#F47B2A] font-bold uppercase tracking-wider drop-shadow-sm">
                 {t("heroEyebrow")}
               </span>
               <h1
                 id="hero-heading"
-                className="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15] text-white drop-shadow-md"
+                className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-[2.75rem] font-extrabold tracking-tight leading-[1.15] text-white drop-shadow-md"
               >
                 Swadeep Shikshan Vikas Sanstha
               </h1>
             </div>
-
-            {/* Gujarati Subheading */}
-            
-
-            {/* Professional Mission Statement */}
-            <p className="font-body text-white/95 text-sm sm:text-base md:text-lg max-w-2xl leading-relaxed drop-shadow-sm">
-              {t("heroDesc")}
-            </p>
 
             {/* Two Action Buttons */}
             <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center space-y-3 sm:space-y-0 sm:space-x-4">
