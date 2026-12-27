@@ -188,15 +188,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Rural development through solar street lights, school grounds, and village infrastructure."
   },
   {
-    "id": 346,
-    "title": "Rural Infrastructure",
-    "category": "Infrastructure",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-01-02%20at%205.38.36%20PM%2C.jpg",
-    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
-  },
-  {
     "id": 347,
     "title": "Disaster Management & Relief",
     "category": "Relief",
@@ -221,15 +212,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Disater/IMG-20210522-WA0048.jpg",
-    "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
-  },
-  {
-    "id": 350,
-    "title": "Disaster Management & Relief",
-    "category": "Relief",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Disater/IMG-20210523-WA0012.jpg",
     "description": "Emergency disaster relief, Cyclone Tauktae response, and community rehabilitation across Gujarat."
   },
   {
@@ -359,30 +341,12 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
-    "id": 278,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/IMG-20180330-WA0034.jpg",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
     "id": 279,
     "title": "Education & Learning",
     "category": "Education",
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Education/IMG_0173.JPG",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
-    "id": 280,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/IMG_0179.JPG",
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
@@ -530,15 +494,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
-    "id": 299,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/WhatsApp%20Image%202021-12-29%20at%2018.02.18.jpeg",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
     "id": 300,
     "title": "Education & Learning",
     "category": "Education",
@@ -608,15 +563,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Education/WhatsApp%20Image%202021-12-31%20at%2018.07.31.jpeg",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
-    "id": 310,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/WhatsApp%20Image%202021-12-31%20at%2018.14.28.jpeg",
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
@@ -1674,16 +1620,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": true
   },
   {
-    "id": 155,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-udan-39.jpg",
-    "description": "Swadeep 2025-26 field documentation.",
-    "featured": true
-  },
-  {
     "id": 156,
     "title": "Education Initiative",
     "category": "Education",
@@ -1710,16 +1646,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "2025-26",
     "image": "/img/best-2025-26/2025-26-balsarthi-42.jpg",
-    "description": "Swadeep 2025-26 field documentation.",
-    "featured": true
-  },
-  {
-    "id": 159,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-balsarthi-43.jpg",
     "description": "Swadeep 2025-26 field documentation.",
     "featured": true
   },
@@ -1771,16 +1697,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "date": "2025-26",
     "image": "/img/best-2025-26/2025-26-sutrapada-49.jpg",
     "description": "Swadeep 2025-26 field documentation.",
-    "featured": true
-  },
-  {
-    "id": 166,
-    "title": "Health Program",
-    "category": "Health",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-dental-health-7.jpg",
-    "description": "Dental Health Project 2025-26.",
     "featured": true
   },
   {
@@ -1874,16 +1790,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": true
   },
   {
-    "id": 118,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-gyanjyot-8.jpg",
-    "description": "Swadeep 2025-26 field documentation.",
-    "featured": true
-  },
-  {
     "id": 119,
     "title": "Education Initiative",
     "category": "Education",
@@ -1924,32 +1830,12 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": true
   },
   {
-    "id": 123,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-udan-13.jpg",
-    "description": "Swadeep 2025-26 field documentation.",
-    "featured": true
-  },
-  {
     "id": 124,
     "title": "Education Initiative",
     "category": "Education",
     "location": "Gujarat, India",
     "date": "2025-26",
     "image": "/img/best-2025-26/2025-26-udan-14.jpg",
-    "description": "Swadeep 2025-26 field documentation.",
-    "featured": true
-  },
-  {
-    "id": 125,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-balsarthi-15.jpg",
     "description": "Swadeep 2025-26 field documentation.",
     "featured": true
   },
@@ -2094,16 +1980,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": true
   },
   {
-    "id": 142,
-    "title": "Health Program",
-    "category": "Health",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-dental-health-3.jpg",
-    "description": "Dental Health Project 2025-26.",
-    "featured": true
-  },
-  {
     "id": 143,
     "title": "Health Program",
     "category": "Health",
@@ -2211,16 +2087,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "date": "2025-26",
     "image": "/img/best-2025-26/vidhyajyot-sutrapada-safety-week.jpg",
     "description": "Safety week awareness session at school.",
-    "featured": true
-  },
-  {
-    "id": 87,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/spark-science-fair-bherai.jpg",
-    "description": "Block Level Science Fair under Project SPARK.",
     "featured": true
   },
   {
@@ -2352,17 +2218,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Education/Swadeep-Shikshan-Vikas-Sanstha-Education-1-700x525.jpg",
-    "description": "Swadeep's education programs reach children across 200+ villages in Gujarat, supporting primary schooling, pre-primary ICDS centres, and scholarship initiatives.",
-    "featured": false
-  },
-  {
-    "id": 7,
-    "title": "Education Initiative",
-    
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/Swadeep-Shikshan-Vikas-Sanstha-Education-11-400x267.jpg",
     "description": "Swadeep's education programs reach children across 200+ villages in Gujarat, supporting primary schooling, pre-primary ICDS centres, and scholarship initiatives.",
     "featured": false
   },
