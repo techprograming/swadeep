@@ -1,6 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import Hero from "@/components/sections/Hero";
+import PartnerLogoStrip from "@/components/sections/PartnerLogoStrip";
 import WhoAreWeSection from "@/components/sections/WhoAreWeSection";
 import FocusAreas from "@/components/sections/FocusAreas";
 import ImpactStats from "@/components/sections/ImpactStats";
@@ -60,7 +61,10 @@ export default function HomePage() {
       {/* 1. Hero */}
       <Hero />
 
-      {/* 2. Who Are We? */}
+      {/* 2. Partner Logo Strip */}
+      <PartnerLogoStrip />
+
+      {/* 3. Who Are We? */}
       <WhoAreWeSection />
 
       {/* 3. What We Do — Five Core Programs */}
