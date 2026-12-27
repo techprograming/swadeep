@@ -122,35 +122,6 @@ export default function Hero() {
               );
             })}
 
-            {/* Subtle bottom-left scrim strictly behind the floating stats card */}
-            <div
-              className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent pointer-events-none"
-              aria-hidden="true"
-            />
-
-            {/* Floating Translucent Statistics Card (Bottom-Left) */}
-            <div className="absolute bottom-4 left-4 right-4 sm:right-auto sm:bottom-6 sm:left-6 z-20 sm:w-[340px] rounded-2xl bg-black/45 backdrop-blur-md border border-white/20 p-4 sm:p-5 text-white shadow-xl">
-              <div className="text-[11px] sm:text-xs font-medium text-white/80">
-                Grassroots Impact Since 2005
-              </div>
-              <div className="font-heading text-2xl sm:text-3xl font-extrabold tracking-tight text-white mt-0.5">
-                60,000+ Children
-              </div>
-
-              {/* Accent Progress Bar */}
-              <div className="mt-3 h-1.5 w-full rounded-full bg-white/20 overflow-hidden">
-                <div className="h-full w-[86%] rounded-full bg-[#F47B2A]" />
-              </div>
-
-              <div className="mt-2.5 flex items-center justify-between text-xs font-semibold text-white/95">
-                <span>200+ Villages Covered</span>
-                <span>10+ Districts</span>
-              </div>
-              <p className="mt-1 text-[11px] text-white/75 leading-snug">
-                Education, Health, Livelihood &amp; Rural Infrastructure.
-              </p>
-            </div>
-
             {/* Slide Indicator Dots & Pause Control (Bottom-Right on Desktop) */}
             <div className="hidden sm:flex absolute bottom-6 right-6 z-20 items-center space-x-2 bg-black/40 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/20">
               {HERO_IMAGES.map((_, idx) => (
