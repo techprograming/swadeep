@@ -17,20 +17,21 @@ export default function WhoAreWeSection() {
     >
       <div className="container-wide max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
-          {/* Left Soft Card: Pill Badge + Photo + Award */}
-          <div className="lg:col-span-5 bg-[#F4F5F3] rounded-3xl p-7 sm:p-10 flex flex-col justify-between space-y-6 border border-neutral-200/70">
-            <div className="space-y-5">
+          {/* Left Soft Card: Pill Badge + Full Uncropped Photo + Award */}
+          <div className="lg:col-span-5 bg-[#F4F5F3] rounded-3xl p-5 sm:p-7 flex flex-col justify-between space-y-4 border border-neutral-200/70">
+            <div className="space-y-4">
               <span className="inline-block px-4 py-1.5 rounded-full bg-white border border-neutral-200 text-xs font-semibold text-[#0B3025] shadow-2xs">
                 Who We Are
               </span>
 
-              <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-neutral-200/80 shadow-sm bg-white group">
+              <div className="w-full rounded-2xl overflow-hidden border border-neutral-200/80 shadow-sm bg-white group">
                 <Image
                   src="/images/swadeep-field-work.jpeg"
                   alt="Swadeep Shikshan Vikas Sanstha Field Work"
-                  fill
+                  width={1280}
+                  height={960}
                   sizes="(max-width: 1024px) 100vw, 42vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.03]"
                   quality={95}
                 />
               </div>
