@@ -2593,17 +2593,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": true
   },
   {
-    "id": 1,
-    "title": "Education Initiative",
-    
-    "category": "Education",
-    "location": "Rural Gujarat",
-    "date": "Field Documentation",
-    "image": "/img/466662985_9406865389340993_2185090257753639784_n.jpg",
-    "description": "Swadeep's education programs reach children across 200+ villages in Gujarat, supporting primary schooling, pre-primary ICDS centres, and scholarship initiatives.",
-    "featured": true
-  },
-  {
     "id": 2,
     "title": "Education Initiative",
     
@@ -2612,28 +2601,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "date": "Field Documentation",
     "image": "/img/466678542_9406865382674327_1595720136936869927_n.jpg",
     "description": "Swadeep's education programs reach children across 200+ villages in Gujarat, supporting primary schooling, pre-primary ICDS centres, and scholarship initiatives.",
-    "featured": false
-  },
-  {
-    "id": 3,
-    "title": "Education Initiative",
-    
-    "category": "Education",
-    "location": "Rural Gujarat",
-    "date": "Field Documentation",
-    "image": "/img/475792725_1034820738680952_9169000876501581246_n.jpg",
-    "description": "Swadeep's education programs reach children across 200+ villages in Gujarat, supporting primary schooling, pre-primary ICDS centres, and scholarship initiatives.",
-    "featured": false
-  },
-  {
-    "id": 4,
-    "title": "Media Coverage",
-    
-    "category": "Media",
-    "location": "Rural Gujarat",
-    "date": "Field Documentation",
-    "image": "/img/476239017_1038367758326250_9107735841149966113_n.jpg",
-    "description": "Field documentation and media coverage representing grassroots development programs by Swadeep Shikshan Vikas Sanstha.",
     "featured": false
   },
   {

@@ -15,24 +15,9 @@ import {
 // Real Grassroots Photographs from Swadeep's field interventions (from img folder)
 const HERO_BACKGROUND_IMAGES = [
   {
-    src: "/img/466662985_9406865389340993_2185090257753639784_n.jpg",
-    alt: "Swadeep community mobilization and social development in rural Gujarat",
-    caption: "Grassroots Community Mobilization",
-  },
-  {
     src: "/img/466678542_9406865382674327_1595720136936869927_n.jpg",
     alt: "Swadeep educational empowerment and children's classroom initiative",
     caption: "Children's Improved Education & Life Skills",
-  },
-  {
-    src: "/img/475792725_1034820738680952_9169000876501581246_n.jpg",
-    alt: "Swadeep health and community welfare program in Bhavnagar district",
-    caption: "Health Awareness & Medical Camps",
-  },
-  {
-    src: "/img/476239017_1038367758326250_9107735841149966113_n.jpg",
-    alt: "Swadeep women empowerment and livelihood self-reliance program",
-    caption: "Livelihood & Women Self-Reliance",
   },
 ] as const;
 
@@ -207,6 +192,7 @@ export default function Hero() {
             </div>
 
             {/* Slide Indicator Dots & Pause Button neatly below the photo */}
+            {HERO_BACKGROUND_IMAGES.length > 1 && (
             <div className="flex items-center justify-center">
               <div className="flex items-center space-x-2 bg-black/35 px-3.5 py-1.5 rounded-full border border-white/15">
                 {HERO_BACKGROUND_IMAGES.map((_, idx) => (
@@ -244,6 +230,7 @@ export default function Hero() {
                 </button>
               </div>
             </div>
+            )}
           </div>
         </div>
       </div>
