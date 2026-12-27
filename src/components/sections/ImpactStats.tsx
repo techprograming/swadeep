@@ -1,36 +1,137 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { ACHIEVEMENTS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 type CategoryKey = keyof typeof ACHIEVEMENTS;
 
+function AnimatedStatNumber({
+  value,
+  shouldAnimate,
+  triggerKey,
+}: {
+  value: string;
+  shouldAnimate: boolean;
+  triggerKey: string;
+}) {
+  const [display, setDisplay] = useState(value);
+
+  useEffect(() => {
+    const prefersReduced =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (!shouldAnimate || prefersReduced) {
+      setDisplay(value);
+      return;
+    }
+
+    const match = value.match(/^([\d,]+)(.*)$/);
+    if (!match) {
+      setDisplay(value);
+      return;
+    }
+
+    const rawDigits = match[1].replace(/,/g, "");
+    const target = parseInt(rawDigits, 10);
+    const suffix = match[2] || "";
+    const usesIndianGrouping = /^\d{1,2}(,\d{2})*,\d{3}$/.test(match[1]);
+
+    if (isNaN(target) || target === 0) {
+      setDisplay(value);
+      return;
+    }
+
+    const duration = 900;
+    let startTime: number | null = null;
+    let rafId = 0;
+
+    const formatNumber = (n: number) => {
+      if (!match[1].includes(",")) return String(n);
+      return n.toLocaleString(usesIndianGrouping ? "en-IN" : "en-US");
+    };
+
+    const tick = (now: number) => {
+      if (startTime === null) startTime = now;
+      const elapsed = now - startTime;
+      const progress = Math.min(1, elapsed / duration);
+      // Ease-out cubic
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const current = Math.round(eased * target);
+      setDisplay(`${formatNumber(current)}${suffix}`);
+
+      if (progress < 1) {
+        rafId = requestAnimationFrame(tick);
+      } else {
+        setDisplay(value);
+      }
+    };
+
+    setDisplay(`0${suffix}`);
+    rafId = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(rafId);
+  }, [value, shouldAnimate, triggerKey]);
+
+  return <>{display}</>;
+}
+
 export default function ImpactStats() {
   const [activeTab, setActiveTab] = useState<CategoryKey>("education");
+  const [isVisible, setIsVisible] = useState(false);
+  const [cardsEntered, setCardsEntered] = useState(false);
+  const sectionRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.2 }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!isVisible) return;
+    setCardsEntered(false);
+    const id = requestAnimationFrame(() => {
+      requestAnimationFrame(() => setCardsEntered(true));
+    });
+    return () => cancelAnimationFrame(id);
+  }, [isVisible, activeTab]);
 
   const categories: { key: CategoryKey; label: string }[] = [
-    { key: "education", label: "Education",  },
-    { key: "health", label: "Health",  },
-    { key: "livelihood", label: "Livelihood",  },
-    { key: "infrastructure", label: "Rural Infrastructure",  },
-    { key: "disaster", label: "Disaster Management",  },
+    { key: "education", label: "Education" },
+    { key: "health", label: "Health" },
+    { key: "livelihood", label: "Livelihood" },
+    { key: "infrastructure", label: "Rural Infrastructure" },
+    { key: "disaster", label: "Disaster Management" },
   ];
 
   const currentCategory = ACHIEVEMENTS[activeTab];
 
   return (
     <section
+      ref={sectionRef}
       aria-labelledby="impact-stats-heading"
       className="relative py-12 sm:py-16 md:py-20 lg:py-24 bg-gradient-to-br from-forest-dark via-forest to-forest-900 text-cream overflow-hidden border-y border-forest-800"
     >
       {/* Decorative ambient background glows */}
       <div
-        className="absolute top-1/2 left-1/4 -translate-y-1/2 -translate-x-1/2 w-64 sm:w-96 h-64 sm:h-96 bg-forest-light/30 rounded-full blur-3xl pointer-events-none"
+        className="absolute top-1/2 left-1/4 -translate-y-1/2 -translate-x-1/2 w-64 sm:w-96 h-64 sm:h-96 bg-forest-light/30 rounded-full blur-3xl pointer-events-none motion-safe:animate-pulse"
         aria-hidden="true"
       />
       <div
-        className="absolute top-1/2 right-1/4 -translate-y-1/2 translate-x-1/2 w-60 sm:w-80 h-60 sm:h-80 bg-saffron/10 rounded-full blur-3xl pointer-events-none"
+        className="absolute top-1/2 right-1/4 -translate-y-1/2 translate-x-1/2 w-60 sm:w-80 h-60 sm:h-80 bg-saffron/10 rounded-full blur-3xl pointer-events-none motion-safe:animate-pulse"
         aria-hidden="true"
       />
 
@@ -45,7 +146,12 @@ export default function ImpactStats() {
 
       <div className="container-wide section-padding relative z-10 max-w-6xl mx-auto space-y-6 sm:space-y-10">
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto space-y-2 sm:space-y-3">
+        <div
+          className={cn(
+            "text-center max-w-2xl mx-auto space-y-2 sm:space-y-3 transition-all duration-700 ease-out motion-reduce:transition-none",
+            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+          )}
+        >
           <div className="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-md px-3 py-1 sm:px-4 sm:py-1 rounded-full text-[10px] sm:text-xs font-bold tracking-wider uppercase text-saffron-light border border-white/15">
             <span>VERIFIED IMPACT</span>
           </div>
@@ -62,7 +168,7 @@ export default function ImpactStats() {
           </p>
         </div>
 
-        {/* Tab Buttons — Smooth touch scroll on mobile, flex-wrap centered on desktop */}
+        {/* Tab Buttons */}
         <div className="w-full overflow-x-auto scrollbar-none py-1 -mx-4 px-4 sm:mx-0 sm:px-0">
           <div
             className="flex sm:flex-wrap items-center justify-start sm:justify-center gap-1.5 sm:gap-2.5 min-w-max sm:min-w-0 mx-auto"
@@ -77,10 +183,10 @@ export default function ImpactStats() {
                 aria-controls="panel-achievements"
                 aria-selected={activeTab === cat.key}
                 onClick={() => setActiveTab(cat.key)}
-                className={`whitespace-nowrap px-3 py-1.5 xs:px-3.5 xs:py-2 sm:px-5 sm:py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron shrink-0 ${
+                className={`whitespace-nowrap px-3 py-1.5 xs:px-3.5 xs:py-2 sm:px-5 sm:py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-saffron shrink-0 ${
                   activeTab === cat.key
                     ? "bg-saffron text-white shadow-lg shadow-saffron/30 scale-105"
-                    : "bg-white/10 text-cream/90 hover:bg-white/20 border border-white/15"
+                    : "bg-white/10 text-cream/90 hover:bg-white/20 border border-white/15 hover:-translate-y-0.5"
                 }`}
               >
                 {cat.label}
@@ -96,7 +202,13 @@ export default function ImpactStats() {
           aria-labelledby={`tab-${activeTab}`}
           className="bg-white/5 backdrop-blur-md rounded-2xl sm:rounded-3xl p-3 xs:p-4 sm:p-7 md:p-8 lg:p-10 border border-white/15 shadow-2xl"
         >
-          <div className="text-center mb-4 xs:mb-5 sm:mb-8">
+          <div
+            key={activeTab}
+            className={cn(
+              "text-center mb-4 xs:mb-5 sm:mb-8 transition-all duration-500 ease-out motion-reduce:transition-none",
+              cardsEntered ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2"
+            )}
+          >
             <h3 className="font-heading text-base xs:text-lg sm:text-2xl md:text-3xl font-extrabold text-saffron-light">
               {currentCategory.title}
             </h3>
@@ -105,16 +217,22 @@ export default function ImpactStats() {
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2 xs:gap-2.5 sm:gap-3.5 lg:gap-4 xl:gap-5">
             {currentCategory.items.map((item, idx) => {
               const countLength = item.count.length;
-              const isVeryLong = countLength >= 7; // e.g. "1,00,000"
-              const isMedium = countLength >= 5;   // e.g. "60,000", "14,000"
-              const isLastOddItem = idx === currentCategory.items.length - 1 && currentCategory.items.length % 2 !== 0;
+              const isVeryLong = countLength >= 7;
+              const isMedium = countLength >= 5;
+              const isLastOddItem =
+                idx === currentCategory.items.length - 1 &&
+                currentCategory.items.length % 2 !== 0;
 
               return (
                 <div
-                  key={idx}
+                  key={`${activeTab}-${idx}`}
+                  style={{ transitionDelay: `${idx * 65}ms` }}
                   className={cn(
-                    "bg-white/10 rounded-xl sm:rounded-2xl p-2.5 xs:p-3 sm:p-4 xl:p-5 text-center border border-white/10 hover:border-saffron/50 transition-all duration-200 flex flex-col items-center justify-center min-w-0 overflow-hidden shadow-sm hover:scale-[1.02] hover:bg-white/[0.14] min-h-[82px] xs:min-h-[92px] sm:min-h-[110px] xl:min-h-[120px]",
-                    isLastOddItem ? "col-span-2 sm:col-span-1" : "col-span-1"
+                    "bg-white/10 rounded-xl sm:rounded-2xl p-2.5 xs:p-3 sm:p-4 xl:p-5 text-center border border-white/10 hover:border-saffron/60 transition-all duration-500 ease-out motion-reduce:transition-none flex flex-col items-center justify-center min-w-0 overflow-hidden shadow-sm hover:-translate-y-1.5 hover:bg-white/[0.15] hover:shadow-xl min-h-[82px] xs:min-h-[92px] sm:min-h-[110px] xl:min-h-[120px]",
+                    isLastOddItem ? "col-span-2 sm:col-span-1" : "col-span-1",
+                    cardsEntered
+                      ? "opacity-100 translate-y-0 scale-100"
+                      : "opacity-0 translate-y-4 scale-95"
                   )}
                 >
                   <div
@@ -128,7 +246,11 @@ export default function ImpactStats() {
                     )}
                     title={item.count}
                   >
-                    {item.count}
+                    <AnimatedStatNumber
+                      value={item.count}
+                      shouldAnimate={isVisible}
+                      triggerKey={activeTab}
+                    />
                   </div>
                   <div className="w-full font-body text-[10.5px] xs:text-[11.5px] sm:text-sm text-cream/85 font-medium leading-snug line-clamp-2 mt-1 sm:mt-2 text-center break-words">
                     {item.label}
