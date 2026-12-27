@@ -224,16 +224,9 @@ export default function AboutContent() {
                   "Promoted health, hygiene and safety awareness through preventive education and community-based initiatives for children and families.",
               },
               {
-                category: "STEM EDUCATION",
-                year: "2015",
-                heading: "STEM Spark Programme",
-                description:
-                  "Introduced hands-on STEM learning and teacher training to develop scientific curiosity, creativity, critical thinking and problem-solving skills among students.",
-              },
-              {
                 category: "RURAL INFRASTRUCTURE",
                 year: "2017",
-                heading: "Rural Development & Basic Facilities",
+                heading: "Rural Infrastructure & Basic Facilities",
                 description:
                   "Improved rural schools, Anganwadis and communities through better educational, health and basic infrastructure, including classrooms, libraries, computer labs, drinking water, sanitation, roads, solar lights and healthcare facilities.",
               },
@@ -252,9 +245,16 @@ export default function AboutContent() {
                   "Promoted digital education for students in Classes 6–12 through Smart Classrooms, Libraries and Computer Labs.",
               },
               {
+                category: "STEM EDUCATION",
+                year: "2020",
+                heading: "STEM Spark Programme",
+                description:
+                  "Introduced hands-on STEM learning and teacher training to develop scientific curiosity, creativity, critical thinking and problem-solving skills among students.",
+              },
+              {
                 category: "DENTAL HEALTH & AWARENESS",
                 year: "2020",
-                heading: "Mahuva & Rajula",
+                heading: "Dental Health & Awareness",
                 description:
                   "Conducted dental awareness, check-ups and treatment across 100 villages, schools and Anganwadi Centres, improving oral health among children and communities.",
               },
