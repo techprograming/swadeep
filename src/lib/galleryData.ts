@@ -80,15 +80,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
-    "id": 331,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/IMG20241010121621.jpg",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
     "id": 332,
     "title": "Education & Learning",
     "category": "Education",
@@ -104,15 +95,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Education/IMG20241021113837.jpg",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
-    "id": 335,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/IMG20241021113932.jpg",
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
@@ -374,15 +356,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Education/IMG_20180118_121150.jpg",
-    "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
-  },
-  {
-    "id": 285,
-    "title": "Education & Learning",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Education/IMG_20180222_144908.jpg",
     "description": "Engaging children with activity-based learning, science experiments, and Anganwadi support."
   },
   {
@@ -782,15 +755,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Rural development through solar street lights, school grounds, and village infrastructure."
   },
   {
-    "id": 180,
-    "title": "Rural Infrastructure",
-    "category": "Infrastructure",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%2010.19.37%20PM%20%284%29.jpeg",
-    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
-  },
-  {
     "id": 181,
     "title": "Rural Infrastructure",
     "category": "Infrastructure",
@@ -824,15 +788,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "Field Documentation",
     "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%2010.19.38%20PM.jpeg",
-    "description": "Rural development through solar street lights, school grounds, and village infrastructure."
-  },
-  {
-    "id": 185,
-    "title": "Rural Infrastructure",
-    "category": "Infrastructure",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Rural%20Infastucture/WhatsApp%20Image%202026-12-15%20at%209.41.45%20PM.jpeg",
     "description": "Rural development through solar street lights, school grounds, and village infrastructure."
   },
   {
@@ -1277,15 +1232,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "description": "Emergency relief, cyclone response, and community rehabilitation work."
   },
   {
-    "id": 241,
-    "title": "Disaster Management",
-    "category": "Relief",
-    "location": "Gujarat, India",
-    "date": "Field Documentation",
-    "image": "/img/Disater/WhatsApp%20Image%202026-12-16%20at%204.39.52%20AM%20%281%29.jpeg",
-    "description": "Emergency relief, cyclone response, and community rehabilitation work."
-  },
-  {
     "id": 242,
     "title": "Disaster Management",
     "category": "Relief",
@@ -1610,16 +1556,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": true
   },
   {
-    "id": 154,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-udan-38.jpg",
-    "description": "Swadeep 2025-26 field documentation.",
-    "featured": true
-  },
-  {
     "id": 156,
     "title": "Education Initiative",
     "category": "Education",
@@ -1656,16 +1592,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Gujarat, India",
     "date": "2025-26",
     "image": "/img/best-2025-26/2025-26-victorvelan-44.jpg",
-    "description": "Swadeep 2025-26 field documentation.",
-    "featured": true
-  },
-  {
-    "id": 161,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-victorvelan-45.jpg",
     "description": "Swadeep 2025-26 field documentation.",
     "featured": true
   },
@@ -1890,16 +1816,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": true
   },
   {
-    "id": 132,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/2025-26-victorvelan-22.jpg",
-    "description": "Swadeep 2025-26 field documentation.",
-    "featured": true
-  },
-  {
     "id": 133,
     "title": "Education Initiative",
     "category": "Education",
@@ -2080,16 +1996,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "featured": true
   },
   {
-    "id": 110,
-    "title": "Education Initiative",
-    "category": "Education",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/vidhyajyot-sutrapada-safety-week.jpg",
-    "description": "Safety week awareness session at school.",
-    "featured": true
-  },
-  {
     "id": 88,
     "title": "Education Initiative",
     "category": "Education",
@@ -2157,16 +2063,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "date": "2025-26",
     "image": "/img/best-2025-26/vidhyajyot-mandvi-children.jpg",
     "description": "Vidhyajyot Mandvi children activity.",
-    "featured": true
-  },
-  {
-    "id": 97,
-    "title": "Health Program",
-    "category": "Health",
-    "location": "Gujarat, India",
-    "date": "2025-26",
-    "image": "/img/best-2025-26/health-adolescent-awareness-1.jpg",
-    "description": "Adolescent health awareness camp.",
     "featured": true
   },
   {
@@ -2504,17 +2400,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "location": "Coastal Gujarat",
     "date": "Field Documentation",
     "image": "/img/Helth/Shikshan-Vikas-SansthaBest-of-Swadeep-Health-Programs-6-400x267.jpg",
-    "description": "Community health checkups, dental camps, eye care, and health awareness drives benefiting thousands of rural families across coastal Gujarat.",
-    "featured": false
-  },
-  {
-    "id": 34,
-    "title": "Health Program",
-    
-    "category": "Health",
-    "location": "Coastal Gujarat",
-    "date": "Field Documentation",
-    "image": "/img/Helth/Shikshan-Vikas-SansthaBest-of-Swadeep-Health-Programs-7-400x267.jpg",
     "description": "Community health checkups, dental camps, eye care, and health awareness drives benefiting thousands of rural families across coastal Gujarat.",
     "featured": false
   },
